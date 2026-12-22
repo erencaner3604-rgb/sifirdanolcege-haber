@@ -1,5 +1,11 @@
 [
  {
+  "baslik": "Sürdürülebilir turizmde yeni kan: TUSMAD faaliyetlerine başladı",
+  "link": "https://www.izgazete.net/surdurulebilir-turizmde-yeni-kan-tusmad-faaliyetlerine-basladi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T14:40:00+00:00"
+ },
+ {
   "baslik": "İZMİR ELEKTRİK KESİNTİSİ 23 ARALIK | GDZ ELEKTRİK DUYURDU: İZMİR'İN 19 İLÇESİNDE ELEKTRİK KESİNTİSİ",
   "link": "https://www.yeniasir.com.tr/izmir/2026/12/22/izmir-elektrik-kesintisi-23-aralik-gdz-elektrik-duyurdu-izmirin-19-ilcesinde-elektrik-kesintisi",
   "kaynak": "Yeni Asır",
@@ -7,6 +13,12 @@
   "ilgili": false,
   "kategori": "ege",
   "puan": 1
+ },
+ {
+  "baslik": "Yapay zeka videosundaki doktoru aramak için Müge Anlı'ya gelen kadın gündem oldu!",
+  "link": "https://www.izgazete.net/yapay-zeka-videosundaki-doktoru-aramak-icin-muge-anliya-gelen-kadin-gundem-oldu",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T13:15:00+00:00"
  },
  {
   "baslik": "Uludağ Enerji’den şebekeye 5,5 milyar TL’lik yatırım",
@@ -2149,23 +2161,5 @@
   "ilgili": true,
   "kategori": "yapay-zeka",
   "puan": 4
- },
- {
-  "baslik": "Click House, 25 milyar dolar değerleme üzerinden 500 milyon dolar yatırım aldı",
-  "link": "https://webrazzi.com/2026/12/15/click-house-25-milyar-dolar-degerleme-uzerinden-500-milyon-dolar-yatirim-aldi/",
-  "kaynak": "Webrazzi",
-  "tarih": "2026-12-15T14:30:00+00:00",
-  "ilgili": true,
-  "kategori": "yatirim",
-  "puan": 3
- },
- {
-  "baslik": "Antares, 4 milyar dolar değerleme üzerinden 465 milyon dolar yatırım aldı",
-  "link": "https://webrazzi.com/2026/12/15/antares-4-milyar-dolar-degerleme-uzerinden-465-milyon-dolar-yatirim-aldi/",
-  "kaynak": "Webrazzi",
-  "tarih": "2026-12-15T14:00:00+00:00",
-  "ilgili": true,
-  "kategori": "yatirim",
-  "puan": 3
  }
 ]
