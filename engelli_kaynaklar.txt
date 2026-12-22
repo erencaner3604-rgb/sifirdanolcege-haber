@@ -1,0 +1,3 @@
+# Hiç görmek istemediğin kaynaklar. Her satıra bir tane yaz:
+#   - Sitede görünen adı (örnek: Yeni Asır) ya da adresi (örnek: yeniasir.com.tr)
+# "#" ile başlayan satırlar dikkate alınmaz.

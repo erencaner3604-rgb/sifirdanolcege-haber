@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sıfırdan Ölçeğe Haber</title>
+<meta name="description" content="Girişimcilik, yatırım, yapay zekâ ve Ege iş dünyasından seçilmiş, kısa haber özetleri.">
+<meta property="og:title" content="Sıfırdan Ölçeğe Haber">
+<meta property="og:description" content="Girişimcilik, yatırım, yapay zekâ ve Ege iş dünyasından seçilmiş, kısa haber özetleri.">
+<meta property="og:url" content="{{site}}/">
+<meta property="og:image" content="{{site}}/gorsel/yatirim.png">
+<meta name="theme-color" content="#0d1019">
+<link rel="icon" href="gorsel/yatirim.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<header class="sar">
+<h1 class="ad">Sıfırdan Ölçeğe <span>Haber</span></h1>
+<p>Son güncelleme: {{guncelleme}}</p>
+</header>
+<nav aria-label="Kategoriler"><div class="sar filtre">
+<button type="button" data-f="" aria-pressed="true">Tümü</button>
+<button type="button" data-f="yatirim" aria-pressed="false">Yatırım</button>
+<button type="button" data-f="yapay-zeka" aria-pressed="false">Yapay Zekâ</button>
+<button type="button" data-f="ege" aria-pressed="false">Ege İş Dünyası</button>
+<button type="button" data-f="kurucu" aria-pressed="false">Kurucu Hikâyeleri</button>
+</div></nav>
+<main class="sar">
+<ul id="liste">
+{{{haberler}}}
+</ul>
+<p id="bos" role="status" hidden>{{bos}}</p>
+<button type="button" id="daha" hidden>Daha fazla göster</button>
+</main>
+{{{alt}}}
+<script>
+const satirlar=[...document.querySelectorAll('#liste li')],dugmeler=[...document.querySelectorAll('[data-f]')],
+daha=document.getElementById('daha'),bos=document.getElementById('bos'),ADIM=40;
+let filtre='',sinir=ADIM;
+function goster(){
+  let n=0;
+  for(const s of satirlar){
+    const uygun=!filtre||s.dataset.k===filtre;
+    if(uygun)n++;
+    s.hidden=!uygun||n>sinir;
+  }
+  daha.hidden=n<=sinir;bos.hidden=n>0;
+}
+for(const d of dugmeler)d.addEventListener('click',()=>{
+  filtre=d.dataset.f;sinir=ADIM;
+  dugmeler.forEach(x=>x.setAttribute('aria-pressed',x===d));
+  goster();
+  const ust=document.querySelector('main').offsetTop-document.querySelector('nav').offsetHeight;
+  if(scrollY>ust)scrollTo(0,ust);
+});
+daha.addEventListener('click',()=>{sinir+=ADIM;goster()});
+goster();
+</script>
+</body>
+</html>

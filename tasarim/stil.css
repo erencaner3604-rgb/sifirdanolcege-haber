@@ -1,0 +1,47 @@
+:root{--zemin:#0d1019;--altin:#C59D58;--metin:#F5EFE0;--soluk:#aaa598;--cizgi:#262a36;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--metin);font:400 1rem/1.5 Montserrat,system-ui,sans-serif;-webkit-text-size-adjust:100%}
+.sar{max-width:44rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--altin)}
+:focus-visible{outline:2px solid var(--altin);outline-offset:2px}
+[hidden]{display:none!important}
+
+/* ana sayfa */
+header.sar{padding-top:2rem;padding-bottom:1rem}
+.ad{margin:0;font-size:clamp(1.6rem,7vw,2.4rem);line-height:1.15;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
+.ad span{color:var(--altin)}
+header p{margin:.6rem 0 0;color:var(--soluk);font-size:.8rem}
+nav{position:sticky;top:0;background:var(--zemin);border-bottom:1px solid var(--cizgi);z-index:1}
+.filtre{display:flex;flex-wrap:wrap;gap:.4rem;padding-top:.6rem;padding-bottom:.6rem}
+button{font:600 .82rem/1 Montserrat,system-ui,sans-serif;color:var(--metin);background:none;border:1px solid var(--cizgi);border-radius:.5rem;min-height:2.75rem;padding:0 .8rem;white-space:nowrap;cursor:pointer}
+button[aria-pressed=true]{background:var(--altin);border-color:var(--altin);color:var(--zemin)}
+#liste{list-style:none;margin:0;padding:0}
+#liste li{border-bottom:1px solid var(--cizgi)}
+#liste a{display:grid;grid-template-columns:5.5rem 1fr;gap:1rem;align-items:start;padding:1.1rem 0;color:inherit;text-decoration:none}
+#liste img{display:block;width:100%;height:auto}
+#liste h2{margin:0;font-size:1.02rem;line-height:1.35;font-weight:600;overflow-wrap:anywhere}
+#liste p{margin:.4rem 0 0;font-size:.88rem;line-height:1.5;color:var(--soluk)}
+#liste a:hover h2{color:var(--altin)}
+#daha{display:block;width:100%;margin:1.25rem 0 0}
+#bos{color:var(--soluk);padding:2rem 0}
+
+/* haber sayfası */
+.ust{padding-top:1rem;padding-bottom:1rem}
+.ust a{display:inline-block;padding:.6rem 0;color:var(--metin);font-weight:700;text-decoration:none}
+.ust span{color:var(--altin)}
+article img{display:block;width:8.5rem;height:auto;margin:.5rem 0 1.25rem}
+.kategori{margin:0 0 .5rem;color:var(--altin);font-size:.85rem;font-weight:600}
+article h1{margin:0 0 1.1rem;font-size:clamp(1.45rem,6vw,2.1rem);line-height:1.22;font-weight:700;letter-spacing:-.015em;text-wrap:balance;overflow-wrap:anywhere}
+.ozet{margin:0;font-size:1.06rem;line-height:1.65;max-width:38rem}
+.anlam{margin:1.75rem 0;padding:1.1rem 1.2rem;border:1px solid var(--altin);border-radius:.5rem}
+.anlam h2{margin:0 0 .35rem;font-size:.95rem;color:var(--altin)}
+.anlam p{margin:0}
+.kaynak{list-style:none;margin:0;padding:0;border-top:1px solid var(--cizgi);font-size:.9rem}
+.kaynak li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 1rem;padding:.35rem 0;border-bottom:1px solid var(--cizgi)}
+.kaynak time{color:var(--soluk);margin-left:.4rem}
+.kaynak a{padding:.6rem 0;font-weight:600}
+
+footer.sar{padding-top:2.5rem;padding-bottom:3rem;font-size:.82rem;color:var(--soluk)}
+footer p{margin:0;max-width:34rem}
+footer .ig{display:inline-block;padding:.6rem 0;font-weight:700;font-size:1.05rem;text-decoration:none}
+@media(max-width:23rem){.sar{padding-inline:1rem}#liste a{grid-template-columns:4.5rem 1fr;gap:.8rem}}

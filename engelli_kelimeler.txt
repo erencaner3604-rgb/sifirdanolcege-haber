@@ -1,0 +1,6 @@
+# Sitede görmek istemediğin haberler için liste. Her satıra bir şey yaz:
+#   - Kelime ya da ifade: başlığında geçen bütün haberler kaybolur.
+#     Kelimenin başına bakılır: "bitcoin" yazarsan "Bitcoin'de" de engellenir.
+#   - Haberin bağlantısı (https://...): yalnızca o haber kaybolur.
+# Çok kısa kelimelerden kaçın: "al" yazarsan "alan", "altın" da engellenir.
+# "#" ile başlayan satırlar dikkate alınmaz.

@@ -1,0 +1,63 @@
+name: Haberleri güncelle ve yayınla
+
+on:
+  schedule:
+    # Her saatin 7. dakikası. Tam saat başları GitHub'da en yoğun andır ve
+    # zamanlanmış işler o sırada gecikebilir ya da atlanabilir.
+    # Yapay zekânın 09:00, 14:00 ve 19:00 kararı haber.py içindedir (YZ_SAATLERI).
+    - cron: "7 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths-ignore: ["veri/**", "README.md"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: yayinla
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      # Kaynakların RSS özetleri depoya değil, geçici önbelleğe konur.
+      - uses: actions/cache/restore@v6
+        with:
+          path: gecici
+          key: ozetler-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: ozetler-
+      - name: RSS'leri oku, haberleri süz ve özetle, siteyi üret
+        run: python3 haber.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+      - uses: actions/cache/save@v6
+        with:
+          path: gecici
+          key: ozetler-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Kararları ve kendi özetlerimizi kaydet
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add veri
+          git diff --cached --quiet && exit 0
+          git commit -m "Haberleri güncelle"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
+        id: yayin

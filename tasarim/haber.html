@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{baslik}} | Sıfırdan Ölçeğe Haber</title>
+<meta name="description" content="{{kisa}}">
+<link rel="canonical" href="{{adres}}">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Sıfırdan Ölçeğe Haber">
+<meta property="og:title" content="{{baslik}}">
+<meta property="og:description" content="{{kisa}}">
+<meta property="og:url" content="{{adres}}">
+<meta property="og:image" content="{{site}}/gorsel/{{kategori}}.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d1019">
+<link rel="icon" href="../gorsel/yatirim.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../stil.css">
+</head>
+<body>
+<div class="sar ust"><a href="../">Sıfırdan Ölçeğe <span>Haber</span></a></div>
+<main class="sar">
+<article>
+<img src="../gorsel/{{kategori}}.svg" alt="" width="136" height="136">
+<p class="kategori">{{kategori_adi}}</p>
+<h1>{{baslik}}</h1>
+<p class="ozet">{{ozet}}</p>
+<section class="anlam">
+<h2>Bu ne demek?</h2>
+<p>{{anlam}}</p>
+</section>
+<ul class="kaynak" aria-label="Kaynaklar">
+{{{kaynaklar}}}
+</ul>
+</article>
+</main>
+{{{alt}}}
+</body>
+</html>
