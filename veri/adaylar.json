@@ -1,5 +1,149 @@
 [
  {
+  "baslik": "İZMİR ELEKTRİK KESİNTİSİ 23 ARALIK | GDZ ELEKTRİK DUYURDU: İZMİR'İN 19 İLÇESİNDE ELEKTRİK KESİNTİSİ",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/22/izmir-elektrik-kesintisi-23-aralik-gdz-elektrik-duyurdu-izmirin-19-ilcesinde-elektrik-kesintisi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-22T13:17:29+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Uludağ Enerji’den şebekeye 5,5 milyar TL’lik yatırım",
+  "link": "https://www.ekonomim.com/sehirler/uludag-enerjiden-sebekeye-55-milyar-tllik-yatirim-haberi-939152",
+  "kaynak": "Ekonomim",
+  "tarih": "2026-12-22T13:14:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 2
+ },
+ {
+  "baslik": "Manisa’da kaçak ve sahte alkol operasyonu: 3 ton etil yakalandı!",
+  "link": "https://www.izgazete.net/manisada-kacak-ve-sahte-alkol-operasyonu-3-ton-etil-yakalandi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T13:12:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Susuz Yaz evine gelmedi… En azından Namahrem Urla’da çekilecek",
+  "link": "https://www.izgazete.net/susuz-yaz-evine-gelmedi-en-azindan-namahrem-urlada-cekilecek",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T13:09:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Torbalı'da uyuşturucu operasyonu… 1 şüpheli tutuklandı",
+  "link": "https://www.izgazete.net/torbalida-uyusturucu-operasyonu-1-supheli-tutuklandi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T13:07:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İZMİR'DE DEPREME DAYANIKLI 2 İLÇESİ | İzmir'de ev alacaklar dikkat! İzmir'de deprem riski en az olan 2 ilçe...",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/22/izmirde-depreme-dayanikli-2-ilce-izmirde-ev-alacaklar-dikkat-izmirde-deprem-riski-en-az-olan-2-ilce",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-22T12:57:29+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "TİM Başkanı Gültepe'den Made in EU çıkışı: Adil rekabet istiyoruz",
+  "link": "https://www.bloomberght.com/tim-baskani-gultepe-den-made-in-eu-degerlendirmesi-adil-rekabet-istiyoruz-3798506",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-22T12:45:36+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 4
+ },
+ {
+  "baslik": "İzmir Otogarı'nda 28 yıl sonra dönüşüm! Yeni dönemde neler değişecek?",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/22/izmir-otogarinda-28-yil-sonra-donusum-yeni-donemde-neler-degisecek",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-22T12:40:03+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 3
+ },
+ {
+  "baslik": "Yapay zekada işlem gücü hırsızlığı büyüyor",
+  "link": "https://www.bloomberght.com/yapay-zekada-islem-gucu-hirsizligi-buyuyor-3798503",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-22T12:37:22+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "Meta'nın korsan kitap arşivi ortaya çıktı: Yapay zekayı eğitmek için kullandı",
+  "link": "https://www.donanimhaber.com/meta-nin-korsan-kitap-arsivi-ortaya-cikti-82-tb-veri--214511",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-22T12:28:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "Özel’in 2024’teki Menemen sözleri gündem oldu… O günden bugüne AKP’nin rozet sayısı arttı",
+  "link": "https://www.izgazete.net/ozelin-2024teki-menemen-sozleri-gundem-oldu-o-gunden-bugune-akpnin-rozet-sayisi-artti",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T12:13:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Kariyerini yapay zekaya taşımak isteyenlere 200 bin dolara kadar destek",
+  "link": "https://www.dunya.com/dunya/kariyerini-yapay-zekaya-tasimak-isteyenlere-200-bin-dolara-kadar-destek-haberi-851851",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-22T12:08:00+00:00",
+  "ilgili": true,
+  "kategori": "yatirim",
+  "puan": 4
+ },
+ {
+  "baslik": "Alışverişte yeni dönem: Tüketici indirim için bekliyor",
+  "link": "https://www.egedesonsoz.com/alisveriste-yeni-donem-tuketici-indirim-icin-bekliyor",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-22T12:06:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
+ },
+ {
+  "baslik": "Menemen’de 38 düzensiz göçmen yakalandı",
+  "link": "https://www.izgazete.net/menemende-38-duzensiz-gocmen-yakalandi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T12:01:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "EVLİLİK KREDİSİ BAŞVURU EKRANI | Evlilik kredisi başvurusu nasıl yapılır? 2027 E-Devlet evlilik kredisi başvuru ekranı",
+  "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/22/evlilik-kredisi-basvuru-ekrani-evlilik-kredisi-basvurusu-nasil-yapilir",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-22T11:50:28+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
+  "baslik": "TAB Gıda'ya ISO Çevre Yönetim Sistemi sertifikası",
+  "link": "https://www.ekonomim.com/sirketler/tab-gidaya-iso-cevre-yonetim-sistemi-sertifikasi-haberi-939123",
+  "kaynak": "Ekonomim",
+  "tarih": "2026-12-22T11:48:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 2
+ },
+ {
   "baslik": "Hong Kong’da birincilik eden yerli girişim MYTH AI, Alibaba ile deneme sürecine hazırlanıyor",
   "link": "https://egirisim.com/2026/12/22/hong-kongda-birincilik-eden-yerli-girisim-myth-ai-alibaba-ile-deneme-surecine-hazirlaniyor/",
   "kaynak": "Egirişim",
@@ -2023,23 +2167,5 @@
   "ilgili": true,
   "kategori": "yatirim",
   "puan": 3
- },
- {
-  "baslik": "TİM Başkanı Gültepe: Türkiye'nin Made in Europe dışında bırakılması Avrupa için büyük hata olur",
-  "link": "https://www.ekonomim.com/is-dunyasi/tim-baskani-gultepe-turkiyenin-made-in-europe-disinda-birakilmasi-avrupa-icin-buyuk-hata-olur-haberi-937695",
-  "kaynak": "Ekonomim",
-  "tarih": "2026-12-15T12:26:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 2
- },
- {
-  "baslik": "Şehirden bağlara, Monreve Group ile yeni yıl",
-  "link": "https://ticaretgazetesi.com.tr/2026/12/15/sehirden-baglara-monreve-group-ile-yeni-yil/",
-  "kaynak": "Ticaret Gazetesi",
-  "tarih": "2026-12-15T12:00:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
  }
 ]

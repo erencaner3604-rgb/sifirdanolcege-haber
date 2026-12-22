@@ -150,7 +150,7 @@
     "tarih": "2026-12-21T20:08:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "donanimhaber.com/google-kabul-etti-arama-daki-yapay-zeka-tiklamalari-azaltti--214486",
@@ -456,7 +456,7 @@
     "tarih": "2026-12-19T03:50:27+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "ekonomim.com/sirketler/39-ulkede-faaliyet-gosteren-uraw-kozmetik-turkiyede-magazalasmayi-planliyor-haberi-938479",
@@ -604,7 +604,11 @@
     "tarih": "2026-12-17T14:00:00+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Finans teknolojisi girişimi Ramp yeni turda 3 milyar dolar fon topladı",
+  "kisa": "Coatue Management liderliğindeki yatırım turunda ABD merkezli şirketin değerlemesi 78 milyar dolara ulaştı.",
+  "ozet": "Kurumsal harcama yönetimi platformu Ramp, Coatue Management ile Thrive Capital, Founders Fund ve TPG liderliğinde 3 milyar dolar yatırım aldı. Değerlemesi 78 milyar dolara çıkan ABD merkezli şirket, bu kaynağı finansal yazılımını ve Router, Glass, Inspect gibi yapay zekâ araçlarını geliştirmek için kullanacak. 2019 yılında kurulan firma, yeni fonla dünya genelinde daha fazla işletmeye ulaşmayı hedefliyor.",
+  "anlam": "ABD'deki bu büyük yatırım günlük işini doğrudan etkilemez ama şirketlerin fatura ve harcama takibini yapay zekâ araçlarıyla hızlandırmaya odaklandığını görmek kendi düzenini gözden geçirmeni sağlayabilir.",
+  "sayfa": "finans-teknolojisi-girisimi-ramp-yeni-turda-3-milyar-dolar-f-907935"
  },
  {
   "id": "ekonomim.com/sirketler/halkbank-hubrica-girisimcilik-ve-inovasyon-merkezi-acildi-haberi-938223",
@@ -695,7 +699,7 @@
     "tarih": "2026-12-17T08:00:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "webrazzi.com/2026/12/16/goodfire-2-1-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi",
@@ -848,5 +852,58 @@
   "ozet": "Moda ve tekstil sektörüne yönelik yapay zekâ teknolojileri geliştiren MYTH AI, Hong Kong'daki yarışmada birinci oldu. Ödülün ardından şirket, e-ticaret alanında Alibaba ile deneme sürecine başlamaya hazırlanıyor. Geliştirdiği stüdyo çözümleriyle markaların prodüksiyon maliyetlerini düşürmeyi hedefleyen girişim, uluslararası pazar ağını genişletiyor.",
   "anlam": "Tekstilciysen ürün çekimlerine ne harcadığını bir hesapla; bu tür yapay zekâ araçları o masrafı azaltabilir.",
   "sayfa": "myth-ai-hong-kong-daki-birinciligin-ardindan-alibaba-ile-den-4852d2"
+ },
+ {
+  "id": "bloomberght.com/tim-baskani-gultepe-den-made-in-eu-degerlendirmesi-adil-rekabet-istiyoruz-3798506",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-22T12:45:36+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "TİM Başkanı Gültepe'den Made in EU çıkışı: Adil rekabet istiyoruz",
+    "link": "https://www.bloomberght.com/tim-baskani-gultepe-den-made-in-eu-degerlendirmesi-adil-rekabet-istiyoruz-3798506",
+    "tarih": "2026-12-22T12:45:36+00:00"
+   }
+  ],
+  "baslik": "TİM Başkanı Mustafa Gültepe AB düzenlemelerinde adil rekabet talep ediyor",
+  "kisa": "Mustafa Gültepe, Made in EU düzenlemelerinin Türkiye ile olan 30 yıllık ticari ortaklığa zarar vermemesi gerektiğini belirtti.",
+  "ozet": "Türkiye İhracatçılar Meclisi Başkanı Mustafa Gültepe, Avrupa Birliği'nin Made in EU düzenlemesinde Türkiye'ye ayrımcılık yapılmasına karşı çıktı. Türkiye'nin Avrupa sanayisi için tedarik ve üretimde vazgeçilmez bir paydaş olduğunu vurgulayan Gültepe, Gümrük Birliği ortaklığının ruhuna uygun, eşit muamele beklediklerini ifade etti. Yanlış adımların Avrupa'nın kendi rekabet gücünü de olumsuz etkileyeceğini savunan Gültepe, tasarı yasalaşmadan önce adil bir yaklaşım sergilenmesi gerektiğini dile getirdi.",
+  "anlam": "Eğer Avrupa pazarında iş yapıyorsan veya Avrupalı ortakların varsa, bu tür yeni kuralların senin sevkiyatlarını ve maliyetlerini nasıl etkileyeceğini şimdiden takip etmen faydalı olur.",
+  "sayfa": "tim-baskani-mustafa-gultepe-ab-duzenlemelerinde-adil-rekabet-503269"
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/22/izmir-otogarinda-28-yil-sonra-donusum-yeni-donemde-neler-degisecek",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-22T12:40:03+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir Otogarı'nda 28 yıl sonra dönüşüm! Yeni dönemde neler değişecek?",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/22/izmir-otogarinda-28-yil-sonra-donusum-yeni-donemde-neler-degisecek",
+    "tarih": "2026-12-22T12:40:03+00:00"
+   }
+  ],
+  "baslik": "İzmir Büyükşehir Belediyesi İzmir Otogarı'nda kapsamlı iyileştirme çalışmalarını başlattı",
+  "kisa": "İzmir Büyükşehir Belediyesi, devraldığı otogarın hijyen, güvenlik ve fiziki altyapısını yenilemek için harekete geçti.",
+  "ozet": "İzmir Büyükşehir Belediyesi, otogarın işletmesini devralmasının ardından ilk etapta temizlik, güvenlik ve aydınlatma sorunlarına odaklandı. Güvenlik için 70 kişilik bir ekip görevlendirilirken tuvaletler tadilata alındı, çatı sızıntıları için izolasyon çalışmaları başlatıldı. Ayrıca trafik yoğunluğunu azaltmak amacıyla otopark düzenlemeleri yapılırken, girişlere X-ray cihazları ve kapı dedektörleri yerleştirilmesi hedefleniyor. Çalışmalarla otogarın daha modern ve güvenli bir ulaşım merkezine dönüştürülmesi amaçlanıyor.",
+  "anlam": "İzmir'de ulaşım veya turizm alanında faaliyet gösteren bir işletme sahibiysen, otogardaki bu dönüşümün yolcu trafiğini ve müşteri deneyimini nasıl değiştireceğini takip ederek hizmetlerini buna göre güncelleyebilirsin.",
+  "sayfa": "izmir-buyuksehir-belediyesi-izmir-otogari-nda-kapsamli-iyile-a44c44"
+ },
+ {
+  "id": "dunya.com/dunya/kariyerini-yapay-zekaya-tasimak-isteyenlere-200-bin-dolara-kadar-destek-haberi-851851",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-22T12:08:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Kariyerini yapay zekaya taşımak isteyenlere 200 bin dolara kadar destek",
+    "link": "https://www.dunya.com/dunya/kariyerini-yapay-zekaya-tasimak-isteyenlere-200-bin-dolara-kadar-destek-haberi-851851",
+    "tarih": "2026-12-22T12:08:00+00:00"
+   }
+  ],
+  "deneme": 1
  }
 ]
