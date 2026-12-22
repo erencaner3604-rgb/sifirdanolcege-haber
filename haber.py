@@ -117,7 +117,7 @@ Her yeni haber için şunları ver:
    HAYIR: ünlü magazini, spor, siyaset, suç, kaza, hava durumu; borsa, altın, kripto al-sat ve kişisel finans
    tavsiyesi; genel makro ekonomi (dolar, faiz, enflasyon, bütçe, büyüme verisi); teknik yapay zekâ modeli
    haberleri (yeni model/sürüm tanıtımı, performans testi, model erişimi), telefon ve ürün tanıtımları;
-   ülkeler arası çip ve ticaret siyaseti; belediye, baraj, su, imar, deprem, ihale, yol haberleri; turizm ve
+   ülkeler arası çip ve ticaret siyaseti; belediye hizmetleri, otogar ve ulaşım, baraj, su, imar, deprem, ihale, yol haberleri; turizm ve
    mekân tanıtımı; anma, ödül, ziyaret, toplantı, eğitim ve oda/dernek açıklaması; Ege dışındaki illerin
    yerel haberleri; büyük şirketlerin olağan kredi, atama ve kurumsal tanıtım haberleri; reklam ve sponsorlu içerik.
    Kararsızsan HAYIR.
@@ -160,7 +160,7 @@ Alanlar:
 - kisa: Ana sayfa için tek cümle, en çok 20 kelime. Başlığı tekrar etmesin, ona bilgi eklesin.
 - ozet: 3-4 cümle, en çok 75 kelime. Kim, ne yaptı, ne kadar, neden önemli.
 - anlam: "Bu ne demek?" sorusunun yanıtı. İş kurmak isteyen bir gence ya da Ege'deki bir aile işletmesinin
-  sahibine, çay içerken anlatır gibi yaz. Tek cümle, en çok 28 kelime.
+  sahibine, çay içerken anlatır gibi yaz. Tek ve kısa cümle, en çok 20 kelime.
   "Sen" diye seslen, günlük kelimeler kullan; mümkünse bugün yapabileceği küçük, somut bir şey söyle.
   Haber okuru doğrudan etkilemiyorsa bunu dürüstçe söyle, zorlama bir ders çıkarma.
   Yatırım tavsiyesi verme, kesin gelecek vaadi yazma, şaka ve argo yapma. İşten çıkarma gibi üzücü
@@ -169,6 +169,8 @@ Alanlar:
   İyi: "Manisa'da ambalaj ya da nakliye işi yapıyorsan büyüyen bu fabrika yeni müşterin olabilir; tanışmak için iyi zaman."
   Kötü: "Yatırımcı seçimi uzun vadeli sürdürülebilirlik açısından stratejik önem taşır."
   İyi: "Paraya sıkıştığında gelen her teklif iyi teklif değildir; kiminle ortak olduğun, aldığın para kadar önemli."
+  Kötü: "Sektörde faaliyet gösteren bir işletme sahibiysen bu dönüşümü takip ederek hizmetlerini güncelleyebilirsin."
+  İyi: "Avrupa'ya mal satıyorsan alıcına şimdiden sor: yeni kural çıkarsa siparişim etkilenir mi?"
   Örnekleri kopyalama, her habere kendi cümlesini yaz.
 
 Kurallar:
@@ -597,7 +599,7 @@ def denetle(s, kaynaklar, metin):
     """Özetin kurallara uymayan yanlarını listeler; boş liste = yayınlanabilir."""
     hata = []
     say = {a: len(s[a].split()) for a in ("baslik", "kisa", "ozet", "anlam")}
-    for a, sinir in (("baslik", 15), ("kisa", 26), ("ozet", 80), ("anlam", 36)):
+    for a, sinir in (("baslik", 15), ("kisa", 26), ("ozet", 80), ("anlam", 25)):
         if not say[a]:
             hata.append(f"{a} boş")
         elif say[a] > sinir:
