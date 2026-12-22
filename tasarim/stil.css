@@ -37,9 +37,9 @@ article h1{margin:0 0 1.1rem;font-size:clamp(1.45rem,6vw,2.1rem);line-height:1.2
 .anlam h2{margin:0 0 .35rem;font-size:.95rem;color:var(--altin)}
 .anlam p{margin:0}
 .kaynak{list-style:none;margin:0;padding:0;border-top:1px solid var(--cizgi);font-size:.9rem}
-.kaynak li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 1rem;padding:.35rem 0;border-bottom:1px solid var(--cizgi)}
-.kaynak time{color:var(--soluk);margin-left:.4rem}
-.kaynak a{padding:.6rem 0;font-weight:600}
+.kaynak li{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.6rem 0;border-bottom:1px solid var(--cizgi)}
+.kaynak time{display:block;color:var(--soluk)}
+.kaynak a{padding:.6rem 0;font-weight:600;white-space:nowrap}
 
 footer.sar{padding-top:2.5rem;padding-bottom:3rem;font-size:.82rem;color:var(--soluk)}
 footer p{margin:0;max-width:34rem}
