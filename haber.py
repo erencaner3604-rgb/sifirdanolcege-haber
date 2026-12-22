@@ -47,6 +47,7 @@ YZ_MODELLER = ("gemini-helium", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini
                "gemini-3.5-flash-lite", "gemini-3.1-flash-lite")
 YZ_PARTI = 50                      # bir istekte en fazla haber
 YZ_EN_COK_ISTEK = 8                # bir çalışmada en fazla süzgeç isteği
+YZ_SURE = 12 * 60                  # bir çalışmada yapay zekâya ayrılan süre (saniye)
 OZET_PARTI = 4                     # bir istekte en fazla özet
 OZET_EN_COK = 40                   # bir çalışmada en fazla özet
 OZET_DENEME = 3                    # denetimden geçemeyen haber kaç çalışmada denenir
@@ -374,6 +375,13 @@ def yz_zamani_mi(simdi, son):
     return datetime.fromisoformat(son) < max(t for t in gecen if t <= yerel)
 
 
+class SureDoldu(Exception):
+    """Ayrılan süre bitti; yapılanlar kaydedilir, kalanı sonraki saatte sürer."""
+
+
+_basla = time.monotonic()
+
+
 def gemini(anahtar_, talimat, sema, metin):
     govde = json.dumps({
         "systemInstruction": {"parts": [{"text": talimat}]},
@@ -385,12 +393,16 @@ def gemini(anahtar_, talimat, sema, metin):
     for bekle in (0, 20, 45):
         time.sleep(bekle)
         for model in YZ_MODELLER:
+            if time.monotonic() - _basla > YZ_SURE:
+                raise SureDoldu("süre doldu, kalanı sonraki saatte tamamlanacak")
+            t0 = time.monotonic()
             istek = urllib.request.Request(
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                 data=govde, headers={"Content-Type": "application/json", "x-goog-api-key": anahtar_})
             try:
-                with urllib.request.urlopen(istek, timeout=120) as y:
+                with urllib.request.urlopen(istek, timeout=90) as y:
                     yanit = json.load(y)
+                print(f"  {model}: {time.monotonic() - t0:.0f} sn")
                 break
             except urllib.error.HTTPError as e:
                 hata = f"{model} HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}"
