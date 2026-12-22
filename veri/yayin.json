@@ -150,7 +150,7 @@
     "tarih": "2026-12-21T20:08:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "donanimhaber.com/google-kabul-etti-arama-daki-yapay-zeka-tiklamalari-azaltti--214486",
@@ -456,7 +456,11 @@
     "tarih": "2026-12-19T03:50:27+00:00"
    }
   ],
-  "deneme": 2
+  "baslik": "Aydın ilindeki süt üreticilerine yüz altı milyon lira ödeme yapıldı",
+  "kisa": "Temmuz, ağustos ve eylül aylarına ait çiğ süt ödemeleri hak sahiplerinin banka hesaplarına yattı.",
+  "ozet": "Aydın bölgesindeki sekiz bin sekiz yüz sekiz üreticiye çiğ süt ödemeleri ulaştırıldı. Bu kapsamda yüz kırk milyon litreden fazla ürün için yüz altı milyon liranın üzerinde kaynak aktarıldı. Vekil Seda Sarıbaş, hayvansal üretimi büyütmek adına benzer yardımların süreceğini belirtti. Bu ödemelerle tarımsal faaliyetlerin güçlendirilmesi hedefleniyor.",
+  "anlam": "Aydın'da hayvancılıkla uğraşıyorsan hesabını kontrol et; bu ödemeyi işletme masrafların için kullanabilirsin.",
+  "sayfa": "aydin-ilindeki-sut-ureticilerine-yuz-alti-milyon-lira-odeme-ed7c04"
  },
  {
   "id": "ekonomim.com/sirketler/39-ulkede-faaliyet-gosteren-uraw-kozmetik-turkiyede-magazalasmayi-planliyor-haberi-938479",
@@ -699,7 +703,7 @@
     "tarih": "2026-12-17T08:00:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "webrazzi.com/2026/12/16/goodfire-2-1-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi",
@@ -904,6 +908,46 @@
     "tarih": "2026-12-22T12:08:00+00:00"
    }
   ],
+  "deneme": 2
+ },
+ {
+  "id": "dunya.com/sektorler/bilim-ve-teknoloji/anthropicten-yapay-zekanin-gelecegine-iliskin-carpici-ongoru-haberi-851902",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-22T20:26:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Anthropic'ten yapay zekanın geleceğine ilişkin çarpıcı öngörü",
+    "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/anthropicten-yapay-zekanin-gelecegine-iliskin-carpici-ongoru-haberi-851902",
+    "tarih": "2026-12-22T20:26:00+00:00"
+   },
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "FT: Anthropic, 2027'de kendi kendini geliştiren yapay zeka bekliyor",
+    "link": "https://www.bloomberght.com/ft-anthropic-2027-de-kendi-kendini-gelistiren-yapay-zeka-bekliyor-3798549",
+    "tarih": "2026-12-22T20:37:56+00:00"
+   }
+  ],
   "deneme": 1
+ },
+ {
+  "id": "donanimhaber.com/enerji-depolamada-ai-veri-merkezlerinin-rolu-artiyor--214523",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-22T17:03:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Enerji depolamada AI veri merkezlerinin rolü artıyor",
+    "link": "https://www.donanimhaber.com/enerji-depolamada-ai-veri-merkezlerinin-rolu-artiyor--214523",
+    "tarih": "2026-12-22T17:03:00+00:00"
+   }
+  ],
+  "baslik": "Yapay zekâ veri merkezleri küresel enerji depolama pazarını büyütüyor",
+  "kisa": "Yeni nesil bilgi işlem tesislerinin artan elektrik ihtiyacı, enerji depolama yatırımlarını hızla yukarı çekiyor.",
+  "ozet": "Yayınlanan yeni sektör raporuna göre, bilgi işlem tesislerinin enerji depolama talebindeki payı önümüzdeki yıllarda belirgin biçimde artacak. Sürekli çalışma zorunluluğu bulunan bu büyük tesisler, şebekelerde yük oluşturduğu için depolama sistemlerine yöneliyor. Küresel kurulumların gelecek 10 yılda katlanarak büyümesi beklenirken, kesintisiz güç kaynağı finansal kayıpları önlemede kritik rol oynuyor.",
+  "anlam": "Enerji veya elektrik altyapısı işindeysen bu tesislerin artan ihtiyaçlarını yakından takip ederek yeni müşteriler bulabilirsin.",
+  "sayfa": "yapay-zeka-veri-merkezleri-kuresel-enerji-depolama-pazarini-94baa5"
  }
 ]

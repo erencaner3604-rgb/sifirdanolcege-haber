@@ -1,9 +1,129 @@
 [
  {
+  "baslik": "FT: Anthropic, 2027'de kendi kendini geliştiren yapay zeka bekliyor",
+  "link": "https://www.bloomberght.com/ft-anthropic-2027-de-kendi-kendini-gelistiren-yapay-zeka-bekliyor-3798549",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-22T20:37:56+00:00",
+  "ilgili": true,
+  "kategori": "yapay-zeka",
+  "puan": 3
+ },
+ {
+  "baslik": "Anthropic'ten yapay zekanın geleceğine ilişkin çarpıcı öngörü",
+  "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/anthropicten-yapay-zekanin-gelecegine-iliskin-carpici-ongoru-haberi-851902",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-22T20:26:00+00:00",
+  "ilgili": true,
+  "kategori": "yapay-zeka",
+  "puan": 3
+ },
+ {
+  "baslik": "DİSK'ten asgari ücret için ilk yorum!",
+  "link": "https://www.egedesonsoz.com/diskten-asgari-ucret-icin-ilk-yorum",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-22T17:55:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir Emek ve Demokrasi Güçleri'nden Tayfun Kahraman çağrısı: AYM kararlarını uygulayın",
+  "link": "https://www.izgazete.net/izmir-emek-ve-demokrasi-guclerinden-tayfun-kahraman-cagrisi-aym-kararlarini-uygulayin",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T17:08:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Enerji depolamada AI veri merkezlerinin rolü artıyor",
+  "link": "https://www.donanimhaber.com/enerji-depolamada-ai-veri-merkezlerinin-rolu-artiyor--214523",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-22T17:03:00+00:00",
+  "ilgili": true,
+  "kategori": "yapay-zeka",
+  "puan": 3
+ },
+ {
+  "baslik": "Nvidia sayesinde Intel’e gün doğdu: Çin’den rekor yapay zeka çipi siparişi",
+  "link": "https://www.donanimhaber.com/intel-cin-den-rekor-miktarda-yapay-zeka-cipi-siparisi-aldi--214529",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-22T16:21:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "İzmir'de yok çöktü! O yol trafiğe kapatıldı...",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/22/izmirde-yok-coktu-o-yol-trafige-kapatildi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-22T16:17:57+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Huang'dan ABD için yapay zekada yüzde 90 pay hedefi",
+  "link": "https://www.bloomberght.com/huang-dan-abd-icin-yapay-zekada-yuzde-90-pay-hedefi-3798524",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-22T16:15:02+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "Aydın'da camide pes dedirten hırsızlık! Aynı camiye ikinci kez girdi",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/22/aydinda-camide-pes-dedirten-hirsizlik-ayni-camiye-ikinci-kez-girdi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-22T16:01:39+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Aydın'daki cami hırsızı tutuklandı: 8 suç kaydı çıktı",
+  "link": "https://www.izgazete.net/aydindaki-cami-hirsizi-tutuklandi-8-suc-kaydi-cikti",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T15:53:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Süper Lig'de Göztepe dahil 6 takım PFDK'ya sevk edildi",
+  "link": "https://www.izgazete.net/super-ligde-goztepe-dahil-6-takim-pfdkya-sevk-edildi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-22T15:44:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir'de binlerce yasaklı madde ele geçirildi!",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/22/izmirde-binlerce-yasakli-madde-ele-gecirildi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-22T15:37:21+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Suudi Arabistan'dan enerji piyasalarında istikrar mesajı",
+  "link": "https://www.bloomberght.com/suudi-arabistan-dan-enerji-piyasalarinda-istikrar-mesaji-3798522",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-22T15:36:38+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
   "baslik": "Sürdürülebilir turizmde yeni kan: TUSMAD faaliyetlerine başladı",
   "link": "https://www.izgazete.net/surdurulebilir-turizmde-yeni-kan-tusmad-faaliyetlerine-basladi",
   "kaynak": "İz Gazete",
-  "tarih": "2026-12-22T14:40:00+00:00"
+  "tarih": "2026-12-22T14:40:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
  },
  {
   "baslik": "İZMİR ELEKTRİK KESİNTİSİ 23 ARALIK | GDZ ELEKTRİK DUYURDU: İZMİR'İN 19 İLÇESİNDE ELEKTRİK KESİNTİSİ",
@@ -18,7 +138,10 @@
   "baslik": "Yapay zeka videosundaki doktoru aramak için Müge Anlı'ya gelen kadın gündem oldu!",
   "link": "https://www.izgazete.net/yapay-zeka-videosundaki-doktoru-aramak-icin-muge-anliya-gelen-kadin-gundem-oldu",
   "kaynak": "İz Gazete",
-  "tarih": "2026-12-22T13:15:00+00:00"
+  "tarih": "2026-12-22T13:15:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 1
  },
  {
   "baslik": "Uludağ Enerji’den şebekeye 5,5 milyar TL’lik yatırım",
