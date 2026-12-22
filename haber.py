@@ -41,7 +41,8 @@ GUN = 7                            # ana sayfada kaç günlük haber durur
 SAYFA_GUN = 365                    # haber sayfaları (paylaşılan linkler) kaç gün yaşar
 EN_AZ_PUAN = 3
 YZ_SAATLERI = (9, 14, 19)          # Türkiye saati
-YZ_MODEL = "gemini-3.5-flash-lite"
+# Hepsinin ücretsiz katmanı var; ilki yoğunsa sıradaki denenir.
+YZ_MODELLER = ("gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-helium")
 YZ_PARTI = 50                      # bir istekte en fazla haber
 YZ_EN_COK_ISTEK = 8                # bir çalışmada en fazla süzgeç isteği
 OZET_PARTI = 4                     # bir istekte en fazla özet
@@ -332,19 +333,28 @@ def gemini(anahtar_, talimat, sema, metin):
         "generationConfig": {"responseMimeType": "application/json",
                              "responseJsonSchema": sema},
     }).encode()
-    istek = urllib.request.Request(
-        f"https://generativelanguage.googleapis.com/v1beta/models/{YZ_MODEL}:generateContent",
-        data=govde, headers={"Content-Type": "application/json", "x-goog-api-key": anahtar_})
-    for deneme in range(3):
-        try:
-            with urllib.request.urlopen(istek, timeout=120) as y:
-                yanit = json.load(y)
+    yanit = None
+    for bekle in (0, 20, 45):
+        time.sleep(bekle)
+        for model in YZ_MODELLER:
+            istek = urllib.request.Request(
+                f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                data=govde, headers={"Content-Type": "application/json", "x-goog-api-key": anahtar_})
+            try:
+                with urllib.request.urlopen(istek, timeout=120) as y:
+                    yanit = json.load(y)
+                break
+            except urllib.error.HTTPError as e:
+                hata = f"{model} HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}"
+                if e.code not in (404, 429, 500, 502, 503, 504):
+                    raise RuntimeError(hata) from None
+            except OSError as e:
+                hata = f"{model}: {type(e).__name__}: {e}"
+            print(f"  yanıt alınamadı, sıradaki model denenecek: {' '.join(hata.split())[:160]}")
+        if yanit:
             break
-        except urllib.error.HTTPError as e:
-            ayrinti = e.read().decode("utf-8", "replace")[:300]
-            if e.code not in (429, 500, 502, 503, 504) or deneme == 2:
-                raise RuntimeError(f"Gemini HTTP {e.code}: {ayrinti}") from None
-            time.sleep(20 * (deneme + 1))
+    else:
+        raise RuntimeError(hata)
     aday = (yanit.get("candidates") or [{}])[0]
     if aday.get("finishReason") != "STOP":
         raise RuntimeError(f"Gemini yanıtı tamamlanmadı: {aday.get('finishReason')} "
