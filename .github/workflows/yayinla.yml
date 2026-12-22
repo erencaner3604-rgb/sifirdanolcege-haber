@@ -2,10 +2,10 @@ name: Haberleri güncelle ve yayınla
 
 on:
   schedule:
-    # Her saatin 7. dakikası. Tam saat başları GitHub'da en yoğun andır ve
+    # Her saatin 23. dakikası. Tam saat başları GitHub'da en yoğun andır ve
     # zamanlanmış işler o sırada gecikebilir ya da atlanabilir.
     # Yapay zekânın 09:00, 14:00 ve 19:00 kararı haber.py içindedir (YZ_SAATLERI).
-    - cron: "7 * * * *"
+    - cron: "23 * * * *"
   workflow_dispatch:
   push:
     branches: [main]
