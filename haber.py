@@ -47,7 +47,7 @@ YZ_MODELLER = ("gemini-helium", "gemini-4-hydrogen", "gemini-3.8-flash", "gemini
                "gemini-3.5-flash-lite", "gemini-3.1-flash-lite")
 YZ_PARTI = 50                      # bir istekte en fazla haber
 YZ_EN_COK_ISTEK = 8                # bir çalışmada en fazla süzgeç isteği
-YZ_SURE = 12 * 60                  # bir çalışmada yapay zekâya ayrılan süre (saniye)
+YZ_SURE = 22 * 60                  # bir çalışmada yapay zekâya ayrılan süre (saniye)
 OZET_PARTI = 4                     # bir istekte en fazla özet
 OZET_EN_COK = 40                   # bir çalışmada en fazla özet
 OZET_DENEME = 3                    # denetimden geçemeyen haber kaç çalışmada denenir
@@ -380,6 +380,7 @@ class SureDoldu(Exception):
 
 
 _basla = time.monotonic()
+_mola = {}   # model -> yeniden deneneceği an (yoğun model bir süre atlanır)
 
 
 def gemini(anahtar_, talimat, sema, metin):
@@ -392,7 +393,8 @@ def gemini(anahtar_, talimat, sema, metin):
     yanit = None
     for bekle in (0, 20, 45):
         time.sleep(bekle)
-        for model in YZ_MODELLER:
+        simdi = time.monotonic()
+        for model in [m for m in YZ_MODELLER if _mola.get(m, 0) <= simdi] or YZ_MODELLER:
             if time.monotonic() - _basla > YZ_SURE:
                 raise SureDoldu("süre doldu, kalanı sonraki saatte tamamlanacak")
             t0 = time.monotonic()
@@ -400,15 +402,17 @@ def gemini(anahtar_, talimat, sema, metin):
                 f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                 data=govde, headers={"Content-Type": "application/json", "x-goog-api-key": anahtar_})
             try:
-                with urllib.request.urlopen(istek, timeout=90) as y:
+                with urllib.request.urlopen(istek, timeout=60) as y:
                     yanit = json.load(y)
                 print(f"  {model}: {time.monotonic() - t0:.0f} sn")
                 break
             except urllib.error.HTTPError as e:
+                _mola[model] = time.monotonic() + (60 if e.code == 429 else 240)
                 hata = f"{model} HTTP {e.code}: {e.read().decode('utf-8', 'replace')[:300]}"
                 if e.code in (401, 403):
                     raise RuntimeError(hata) from None
             except OSError as e:
+                _mola[model] = time.monotonic() + 240
                 hata = f"{model}: {type(e).__name__}: {e}"
             print(f"  yanıt alınamadı, sıradaki model denenecek: {' '.join(hata.split())[:160]}")
         if yanit:
@@ -586,6 +590,9 @@ def denetle(s, kaynaklar, metin):
             hata.append(f"{a} boş")
         elif say[a] > sinir:
             hata.append(f"{a} çok uzun ({say[a]} kelime)")
+    kelimeler = [w for w in s["baslik"].split() if w[0].isalpha()]
+    if len(kelimeler) >= 6 and sum(w[0].isupper() for w in kelimeler) >= 0.8 * len(kelimeler):
+        hata.append("baslikta yalnızca ilk kelime ve özel adlar büyük harfle başlamalı")
     kaynak_basliklari = [k["baslik"] for k in kaynaklar]
     for b in kaynak_basliklari:
         if en_uzun_ortak(s["baslik"], b) >= min(6, max(3, round(say["baslik"] * 0.75))):
