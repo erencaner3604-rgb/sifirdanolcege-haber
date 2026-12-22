@@ -59,5 +59,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site
+      # GitHub bazen az önce yüklenen paketi göremiyor; o zaman bir kez daha denenir.
       - uses: actions/deploy-pages@v5
         id: yayin
+        continue-on-error: true
+      - if: steps.yayin.outcome == 'failure'
+        run: sleep 30
+      - if: steps.yayin.outcome == 'failure'
+        uses: actions/deploy-pages@v5
