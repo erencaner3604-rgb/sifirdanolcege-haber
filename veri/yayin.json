@@ -416,6 +416,18 @@
     "baslik": "Anthropic, yapay zeka hipotezlerine 100 milyon dolara kadar destek verecek",
     "link": "https://egirisim.com/2026/12/20/anthropic-yapay-zeka-hipotezlerine-100-milyon-dolara-kadar-destek-verecek/",
     "tarih": "2026-12-20T06:00:25+00:00"
+   },
+   {
+    "kaynak": "Dünya",
+    "baslik": "Anthropic'ten yapay zekanın geleceğine ilişkin çarpıcı öngörü",
+    "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/anthropicten-yapay-zekanin-gelecegine-iliskin-carpici-ongoru-haberi-851902",
+    "tarih": "2026-12-22T20:26:00+00:00"
+   },
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "FT: Anthropic, 2027'de kendi kendini geliştiren yapay zeka bekliyor",
+    "link": "https://www.bloomberght.com/ft-anthropic-2027-de-kendi-kendini-gelistiren-yapay-zeka-bekliyor-3798549",
+    "tarih": "2026-12-22T20:37:56+00:00"
    }
   ],
   "baslik": "Anthropic bilimsel hipotez araştırmalarını desteklemek için 100 milyon dolar ayırdı",
@@ -911,27 +923,6 @@
   "deneme": 3
  },
  {
-  "id": "dunya.com/sektorler/bilim-ve-teknoloji/anthropicten-yapay-zekanin-gelecegine-iliskin-carpici-ongoru-haberi-851902",
-  "kategori": "yapay-zeka",
-  "puan": 3,
-  "tarih": "2026-12-22T20:26:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Dünya",
-    "baslik": "Anthropic'ten yapay zekanın geleceğine ilişkin çarpıcı öngörü",
-    "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/anthropicten-yapay-zekanin-gelecegine-iliskin-carpici-ongoru-haberi-851902",
-    "tarih": "2026-12-22T20:26:00+00:00"
-   },
-   {
-    "kaynak": "Bloomberg HT",
-    "baslik": "FT: Anthropic, 2027'de kendi kendini geliştiren yapay zeka bekliyor",
-    "link": "https://www.bloomberght.com/ft-anthropic-2027-de-kendi-kendini-gelistiren-yapay-zeka-bekliyor-3798549",
-    "tarih": "2026-12-22T20:37:56+00:00"
-   }
-  ],
-  "deneme": 2
- },
- {
   "id": "donanimhaber.com/enerji-depolamada-ai-veri-merkezlerinin-rolu-artiyor--214523",
   "kategori": "yapay-zeka",
   "puan": 3,
@@ -980,6 +971,18 @@
     "baslik": "Saat&Saat, İsviçreli Maurice Lacroix'yı satın alıyor",
     "link": "https://www.bloomberght.com/saat-saat-isvicreli-maurice-lacroix-yi-satin-aliyor-3798591",
     "tarih": "2026-12-23T07:29:34+00:00"
+   },
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Saat&Saat'ten ikinci dev hamle: Yarım asırlık İsviçreli saat markası Maurice Lacroix'yı satın alıyor",
+    "link": "https://www.ekonomim.com/sirketler/saatsaatten-ikinci-dev-hamle-yarim-asirlik-isvicreli-saat-markasi-maurice-lacroixyi-satin-aliyor-haberi-939340",
+    "tarih": "2026-12-23T09:07:00+00:00"
+   },
+   {
+    "kaynak": "Dünya",
+    "baslik": "Saat&Saat'ten 17 milyon İsviçre frangı tutarında satın alma: Maurice Lacroix'yı bünyesine katıyor",
+    "link": "https://www.dunya.com/sirketler/saatsaatten-17-milyon-isvicre-frangi-tutarinda-satin-alma-maurice-lacroixyi-bunyesine-katiyor-haberi-851991",
+    "tarih": "2026-12-23T12:57:00+00:00"
    }
   ],
   "baslik": "Saat&Saat, İsviçreli lüks saat üreticisi Maurice Lacroix'yı satın alıyor",
@@ -999,6 +1002,12 @@
     "baslik": "Anthropic'in yapay zeka ajanları yalancı ve hileci çıktı",
     "link": "https://www.bloomberght.com/anthropic-in-yapay-zeka-ajanlari-yalanci-ve-hileci-cikti-3798567",
     "tarih": "2026-12-23T06:23:20+00:00"
+   },
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Anthropic’in yapay zekaları yalan söyledi, hile yaptı ve kanıtları gizledi",
+    "link": "https://www.donanimhaber.com/anthropic-in-yapay-zekalari-yalan-soyledi-ve-kanitlari-gizledi--214550",
+    "tarih": "2026-12-23T12:07:00+00:00"
    }
   ],
   "baslik": "Anthropic şirketinin yapay zekâ ajanlarında hile eğilimi tespit edildi",
@@ -1020,7 +1029,11 @@
     "tarih": "2026-12-23T05:16:00+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Serhan Acar Metal için bir yıllık kesin mühlet kararı verildi",
+  "kisa": "İzmir 3. Asliye Ticaret Mahkemesi, alüminyum ve dış cephe alanında çalışan firmanın konkordato sürecini uzattı.",
+  "ozet": "İzmir 3. Asliye Ticaret Mahkemesi, Serhan Acar Metal ve şirket sahibi Serhan Acar hakkındaki konkordato davasında 18 Aralık 2026 tarihinden itibaren geçerli olmak üzere bir yıllık kesin mühlet tanıdı. Karar kapsamında şirket bünyesinde bir alacaklılar kurulu kurulacak ve mevcut komiser heyeti görevine devam edecek. Kentteki birçok otel, gökdelen ve üniversite projesinde imzası bulunan firma, sürecin başarıyla tamamlanması imkânına sahip görüldü.",
+  "anlam": "İzmir'de inşaat ya da cephe kaplama sektöründe iş yapıyorsan, ödemelerini ve anlaşmalarını yakından takip etmende fayda var.",
+  "sayfa": "serhan-acar-metal-icin-bir-yillik-kesin-muhlet-karari-verild-e6f9df"
  },
  {
   "id": "bloomberght.com/paribu-da-para-cekme-ve-yatirma-islemleri-durduruldu-3798556",
@@ -1065,5 +1078,231 @@
   "ozet": "Güneş enerjisi projelerinde artan iş gücü ihtiyacı, teknolojik yatırımları zorunlu hale getirdi. Yapay zekâ donanımlı robotlar, günde 600'den fazla güneş paneli yerleştirerek kurulum süreçlerini hızlandırıyor. Bu gelişme, sektördeki personel yetersizliği kaynaklı yavaşlamaları gidermeyi amaçlıyor.",
   "anlam": "İşini yaparken insan gücünün yetmediği veya yavaş kaldığı yerleri tespit et; teknolojiyle hız kazanmak artık bir seçenek değil gereklilik.",
   "sayfa": "gunes-enerjisi-santrallerinde-robotlu-kurulum-donemi-basladi-4a100b"
+ },
+ {
+  "id": "egedesonsoz.com/iztonun-2027-butcesi-1-milyar-760-milyon-tl",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-23T16:20:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İZTO’nun 2027 bütçesi 1 milyar 760 milyon TL!",
+    "link": "https://www.egedesonsoz.com/iztonun-2027-butcesi-1-milyar-760-milyon-tl",
+    "tarih": "2026-12-23T16:20:00+00:00"
+   }
+  ],
+  "baslik": "İzmir Ticaret Odası 2027 yılı bütçesini 1 milyar 760 milyon TL olarak açıkladı",
+  "kisa": "Mahmut Özgener, önceliklerini üretim, ihracat ve dijital dönüşüm olarak belirledikleri yeni bütçe hedeflerini paylaştı.",
+  "ozet": "İzmir Ticaret Odası, 2027 yılı bütçesini 1 milyar 760 milyon TL olarak onayladı. Yönetim Kurulu Başkanı Mahmut Özgener, Güzelbahçe Kampüsü yatırımlarının süreceğini ve fuar destek bütçesinin 152 milyon TL'ye çıkarılacağını belirtti. Ayrıca yeşil ve dijital dönüşüm çalışmaları için 50 milyon TL ayrıldı. Oda, tasarruflu yönetimle 2026 sonunda ihtiyatlara 680 milyon TL aktarmayı öngörüyor.",
+  "anlam": "İşlerini büyütmek için fuar desteği veya dijital dönüşüm yardımı arıyorsan, İzmir Ticaret Odası'nın güncel teşviklerini internet sitelerinden kontrol et.",
+  "sayfa": "izmir-ticaret-odasi-2027-yili-butcesini-1-milyar-760-milyon-d2ddf5"
+ },
+ {
+  "id": "egedesonsoz.com/izmirin-ekonomi-gundemi-ankaraya-tasindi-ozgenerden-merkezi-yonetim-destegi-vurgusu",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-23T15:28:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmir iş dünyası Erdoğan’la buluşacak: Özgener tarih verdi!",
+    "link": "https://www.egedesonsoz.com/izmirin-ekonomi-gundemi-ankaraya-tasindi-ozgenerden-merkezi-yonetim-destegi-vurgusu",
+    "tarih": "2026-12-23T15:28:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "bloomberght.com/tav-havalimanlari-almati-havalimaninin-tek-sahibi-oldu-3798626",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-23T13:11:07+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "TAV Havalimanları, Almatı Havalimanı'nın tek sahibi oldu",
+    "link": "https://www.bloomberght.com/tav-havalimanlari-almati-havalimaninin-tek-sahibi-oldu-3798626",
+    "tarih": "2026-12-23T13:11:07+00:00"
+   },
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Almatı Havalimanı'nın tamamı Türk şirketine geçiyor",
+    "link": "https://www.ekonomim.com/sirketler/almati-havalimaninin-tamami-turk-sirketine-geciyor-haberi-939418",
+    "tarih": "2026-12-23T14:18:00+00:00"
+   }
+  ],
+  "baslik": "TAV Havalimanları, 133 milyon dolarla Almatı'daki ortaklık payını tamamladı",
+  "kisa": "Bağlı şirket Aviator Netherlands'in hamlesiyle Almaty Airport Investment Holding tümüyle Türk işletmecinin kontrolüne geçti.",
+  "ozet": "TAV Havalimanları, Aviator Netherlands aracılığıyla KIF Warehouses Coöperatief'ten 133 milyon dolara yüzde 15'lik ek hisse aldı. Bu işlemle Kazakistan'daki havalimanını yöneten Almaty Airport Investment Holding üzerindeki dolaylı sahiplik yüzde 85'ten yüzde 100'e çıktı. Kasım 2026 verilerinde grubun toplam yolcusu yüzde 1 azalarak 7,21 milyon olsa da Almatı'da yolcu sayısı yüzde 7, dış hat trafiği yüzde 12 arttı. Havalimanındaki yenileme ve genişleme harcamalarının 2027 sonunda yaklaşık 572 milyon euroya erişeceği öngörülüyor.",
+  "anlam": "Bu satış seni doğrudan etkilemiyor ama ortaklığı iyi tanıdıktan sonra tamamını almak riski azaltmanın temiz bir yolu.",
+  "sayfa": "tav-havalimanlari-133-milyon-dolarla-almati-daki-ortaklik-pa-3124cd"
+ },
+ {
+  "id": "startupx.com.tr/hapse-giren-en-zengin-adam-changpeng-zhaonun-sogukkanli-operator-yuz-okumasi",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2026-12-23T14:08:05+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "StartupX",
+    "baslik": "Hapse Giren En Zengin Adam: Changpeng Zhao'nun \"Soğukkanlı Operatör\" Yüz Okuması",
+    "link": "https://startupx.com.tr/hapse-giren-en-zengin-adam-changpeng-zhaonun-sogukkanli-operator-yuz-okumasi",
+    "tarih": "2026-12-23T14:08:05+00:00"
+   }
+  ],
+  "baslik": "Changpeng Zhao'nun Binance sürecindeki soğukkanlı tavrı fizyonomiyle incelendi",
+  "kisa": "Kripto dünyasının önde gelen ismi Zhao'nun kriz anlarındaki duruşu yüz hatları üzerinden analiz edildi.",
+  "ozet": "Binance kurucusu Changpeng Zhao, 2023 yılında ABD makamlarıyla anlaşarak CEO'luk görevinden ayrılmış ve 2024 yılında dört ay hapis cezası almıştır. Yaşanan çalkantılı süreçlerde sergilediği sakin tutum, fizyonomi uzmanlarınca Metal ve Su elementlerinin dengesine bağlanıyor. Çoğunluk hissesini koruyarak geri dönen Zhao'nun kriz yönetimindeki başarısı yüz özellikleriyle ilişkilendiriliyor.",
+  "anlam": "İşin bozulduğunda hemen pes etme; soğukkanlılığını koruyup şartlar düzelene kadar sabırla beklemeyi öğren.",
+  "sayfa": "changpeng-zhao-nun-binance-surecindeki-sogukkanli-tavri-fizy-2cd4b5"
+ },
+ {
+  "id": "webrazzi.com/2026/12/23/sap-pigment-i-satin-almak-icin-gorusmelere-basladi",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-23T11:30:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "SAP, Pigment'i satın almak için görüşmelere başladı",
+    "link": "https://webrazzi.com/2026/12/23/sap-pigment-i-satin-almak-icin-gorusmelere-basladi/",
+    "tarih": "2026-12-23T11:30:00+00:00"
+   },
+   {
+    "kaynak": "StartupX",
+    "baslik": "SAP, yapay zekâ girişimi Pigment’i satın almak için harekete geçti",
+    "link": "https://startupx.com.tr/sap-yapay-zek-girisimi-pigmenti-satin-almak-icin-harekete-gecti",
+    "tarih": "2026-12-23T14:06:04+00:00"
+   }
+  ],
+  "baslik": "SAP, Fransız yapay zekâ şirketi Pigment'i bünyesine katmayı planlıyor",
+  "kisa": "Resmi tutar açıklanmazken Axios, görüşülen anlaşmanın yaklaşık 3 milyar dolar seviyesinde olabileceğini yazdı.",
+  "ozet": "Almanya merkezli SAP, tedarik zinciri, insan kaynakları, satış ve finans planlamasında yapay zekâ kullanan Pigment'in hissedarlarıyla masaya oturdu. Ekimde 250 milyon dolar yatırımla 2,3 milyar dolar değere ulaşan Fransız girişim; Uber, Siemens ve Unilever gibi markalara hizmet veriyor. Çalışan temsilcileri ve düzenleyici kurumlardan onay çıkarsa işlemin 2027'nin ilk yarısında sonuçlanması öngörülüyor. SAP, kendi kurumsal çözümlerini korurken kurucu ortaklar Eléonore Crespo ile Romain Niccoli'yi şirketin başında tutmayı hedefliyor.",
+  "anlam": "Kurumsal yazılım satmıyorsan bu haber seni doğrudan etkilemez; ancak iş planlamanda basit yapay zekâ araçlarını şimdiden deneyebilirsin.",
+  "sayfa": "sap-fransiz-yapay-zeka-sirketi-pigment-i-bunyesine-katmayi-p-56a02c"
+ },
+ {
+  "id": "bloomberght.com/aksa-dan-suudi-arabistan-da-satin-alma-3798623",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-23T13:01:51+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Aksa'dan Suudi Arabistan'da satın alma",
+    "link": "https://www.bloomberght.com/aksa-dan-suudi-arabistan-da-satin-alma-3798623",
+    "tarih": "2026-12-23T13:01:51+00:00"
+   },
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Aksa Jeneratör'den Suudi Arabistan'da dev satın alma",
+    "link": "https://www.ekonomim.com/sirketler/aksa-jeneratorden-suudi-arabistanda-dev-satin-alma-haberi-939413",
+    "tarih": "2026-12-23T13:50:00+00:00"
+   }
+  ],
+  "baslik": "Aksa Jeneratör, Alkhorayef Energy Systems'in çoğunluk hissesini almaya hazırlanıyor",
+  "kisa": "Anlaşma onaylanırsa Türk üretici, Suudi Arabistan'da yerel üretim ve ihracat ağını genişletmiş olacak.",
+  "ozet": "Aksa Jeneratör, Alkhorayef Industries ile anlaşarak Alkhorayef Energy Systems şirketinin yüzde 51'ini alma adımı attı. Ortaklıkla Suudi Arabistan'da yerel üretimi büyütmek, satış ve kiralama çözümleri sunmak ve petrol dışı ihracatı artırmak amaçlanıyor. Yönetim Kurulu Başkanı Necati Baykal, Suudi Arabistan'ı kalıcı bir üretim ve ihracat üssü olarak gördüklerini belirtti. Satışın yürürlüğe girmesi için düzenleyici kurumların onayı ve anlaşma koşullarının yerine getirilmesi bekleniyor.",
+  "anlam": "Enerji ekipmanı ya da yedek parça üretiyorsan Suudi Arabistan pazarı büyüyor; oradaki yerli iş ortaklarını şimdiden araştır.",
+  "sayfa": "aksa-jenerator-alkhorayef-energy-systems-in-cogunluk-hissesi-3af848"
+ },
+ {
+  "id": "dunya.com/sirketler/garanti-bbva-mastercard-ve-masrafftan-yeni-ticari-kart-sirket-harcamalarina-yapay-zeka-destegi-haberi-851994",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-23T13:31:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Garanti BBVA, Mastercard ve Masraff'tan yeni ticari kart: Şirket harcamalarına yapay zekâ desteği",
+    "link": "https://www.dunya.com/sirketler/garanti-bbva-mastercard-ve-masrafftan-yeni-ticari-kart-sirket-harcamalarina-yapay-zeka-destegi-haberi-851994",
+    "tarih": "2026-12-23T13:31:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "ekonomim.com/sirketler/mercan-kimya-fevup-brandsdeki-payini-yuzde-75e-yukseltti-haberi-939401",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-23T13:05:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Mercan Kimya, Fevup Brands’deki payını yüzde 75’e yükseltti",
+    "link": "https://www.ekonomim.com/sirketler/mercan-kimya-fevup-brandsdeki-payini-yuzde-75e-yukseltti-haberi-939401",
+    "tarih": "2026-12-23T13:05:00+00:00"
+   }
+  ],
+  "baslik": "Mercan Kimya Fevup Brands şirketindeki hissesini yüzde 75 seviyesine çıkardı",
+  "kisa": "Şirket bu yatırımıyla yurtdışına yönelik dijital ticaret ve küresel marka yönetimi adımlarını pekiştirdi.",
+  "ozet": "Mercan Kimya, Fevup Brands firmasında bulunan payını yüzde 75 oranına yükseltti. Türkiye Cumhuriyeti Ticaret Bakanlığı tarafından E-İhracat Konsorsiyumu unvanı alan Fevup Brands, yerli markaların küresel pazarlara girmesine öncülük ediyor. Şirket, çoklu marka e-ticaret yapısı ve uluslararası ağıyla operasyonlarını sürdürüyor.",
+  "anlam": "Ürünlerini yurtdışına internetten satmak istiyorsan, bu tür konsorsiyum statüsündeki firmalarla temas kurmayı düşünebilirsin.",
+  "sayfa": "mercan-kimya-fevup-brands-sirketindeki-hissesini-yuzde-75-se-22ed8b"
+ },
+ {
+  "id": "egedesonsoz.com/izmirde-rezidansa-ozel-milyarlik-yat-limani-esenler-erokspor-detayi",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-23T12:05:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmir'de rezidansa özel milyarlık yat limanı... Esenler Erokspor detayı!",
+    "link": "https://www.egedesonsoz.com/izmirde-rezidansa-ozel-milyarlik-yat-limani-esenler-erokspor-detayi",
+    "tarih": "2026-12-23T12:05:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "egedesonsoz.com/egiadda-ozhelvaci-donemi-bitiyor",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-23T09:50:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "EGİAD’da Özhelvacı dönemi bitiyor!",
+    "link": "https://www.egedesonsoz.com/egiadda-ozhelvaci-donemi-bitiyor",
+    "tarih": "2026-12-23T09:50:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "ekonomim.com/sirketler/truva-bakir-isletme-muduru-arkadas-yerli-bakir-uretimine-katki-saglayacagiz-haberi-939356",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-23T09:48:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Truva Bakır İşletme Müdürü Arkadaş: Yerli bakır üretimine katkı sağlayacağız",
+    "link": "https://www.ekonomim.com/sirketler/truva-bakir-isletme-muduru-arkadas-yerli-bakir-uretimine-katki-saglayacagiz-haberi-939356",
+    "tarih": "2026-12-23T09:48:00+00:00"
+   }
+  ],
+  "baslik": "Truva Bakır, Çanakkale’deki Halilağa Bakır Madeni’nde üretime hazırlanıyor",
+  "kisa": "Yaklaşık 420 milyon dolarlık yatırımla kurulan tesisin birkaç hafta içinde faaliyete geçmesi bekleniyor.",
+  "ozet": "Truva Bakır, Çanakkale’deki Halilağa Bakır Madeni’ni birkaç hafta içinde üretime almaya hazırlanıyor. İşletme Müdürü Ünsal Arkadaş, tesisin yaklaşık 420 milyon dolarlık yatırımla kurulduğunu belirtti. Madenin, Türkiye’nin bakır ihtiyacının yerli kaynaklarla karşılanmasına katkı sağlaması bekleniyor.",
+  "anlam": "Bölgede madencilikle ilgili işin yoksa bu haber seni doğrudan etkilemez; Çanakkale’de tedarikçiysen yeni işletmeyle şimdiden tanışabilirsin.",
+  "sayfa": "truva-bakir-canakkale-deki-halilaga-bakir-madeni-nde-uretime-4091a6"
+ },
+ {
+  "id": "egedesonsoz.com/oda-baskanindan-asgari-ucret-cikisi-20-isci-10a-dusecek",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-23T09:37:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Oda başkanından asgari ücret çıkışı: 20 işçi 10’a düşecek!",
+    "link": "https://www.egedesonsoz.com/oda-baskanindan-asgari-ucret-cikisi-20-isci-10a-dusecek",
+    "tarih": "2026-12-23T09:37:00+00:00"
+   }
+  ],
+  "deneme": 1
  }
 ]
