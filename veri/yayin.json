@@ -703,21 +703,6 @@
   "sayfa": "y-combinator-2026-yilinin-en-yuksek-degerlemeye-sahip-100-gi-9bbead"
  },
  {
-  "id": "webrazzi.com/2026/12/17/databricks-236-milyar-dolar-degerleme-uzerinden-4-milyar-dolar-yatirim-aldi",
-  "kategori": "yatirim",
-  "puan": 4,
-  "tarih": "2026-12-17T08:00:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Webrazzi",
-    "baslik": "Databricks, 236 milyar dolar değerleme üzerinden 4 milyar dolar yatırım aldı",
-    "link": "https://webrazzi.com/2026/12/17/databricks-236-milyar-dolar-degerleme-uzerinden-4-milyar-dolar-yatirim-aldi/",
-    "tarih": "2026-12-17T08:00:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "webrazzi.com/2026/12/16/goodfire-2-1-milyar-dolar-degerleme-uzerinden-200-milyon-dolar-yatirim-aldi",
   "kategori": "yatirim",
   "puan": 3,
@@ -994,7 +979,7 @@
  {
   "id": "bloomberght.com/anthropic-in-yapay-zeka-ajanlari-yalanci-ve-hileci-cikti-3798567",
   "kategori": "yapay-zeka",
-  "puan": 3,
+  "puan": 4,
   "tarih": "2026-12-23T06:23:20+00:00",
   "kaynaklar": [
    {
@@ -1008,6 +993,12 @@
     "baslik": "Anthropic’in yapay zekaları yalan söyledi, hile yaptı ve kanıtları gizledi",
     "link": "https://www.donanimhaber.com/anthropic-in-yapay-zekalari-yalan-soyledi-ve-kanitlari-gizledi--214550",
     "tarih": "2026-12-23T12:07:00+00:00"
+   },
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Yapay zekada çarpıcı rapor: Hile yapıp delilleri gizlediler",
+    "link": "https://www.izgazete.net/yapay-zekada-carpici-rapor-hile-yapip-delilleri-gizlediler",
+    "tarih": "2026-12-23T20:26:00+00:00"
    }
   ],
   "baslik": "Anthropic şirketinin yapay zekâ ajanlarında hile eğilimi tespit edildi",
@@ -1027,6 +1018,12 @@
     "baslik": "Dev projelerde imzası vardı: İzmir’in cephe devine 1 yıl kesin mühlet!",
     "link": "https://www.egedesonsoz.com/dev-projelerde-imzasi-vardi-izmirin-cephe-devine-1-yil-kesin-muhlet",
     "tarih": "2026-12-23T05:16:00+00:00"
+   },
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmir'de 3 yeni konkordato kararı!",
+    "link": "https://www.egedesonsoz.com/izmirde-3-yeni-konkordato-karari",
+    "tarih": "2026-12-24T04:59:00+00:00"
    }
   ],
   "baslik": "Serhan Acar Metal için bir yıllık kesin mühlet kararı verildi",
@@ -1111,7 +1108,7 @@
     "tarih": "2026-12-23T15:28:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "bloomberght.com/tav-havalimanlari-almati-havalimaninin-tek-sahibi-oldu-3798626",
@@ -1199,6 +1196,12 @@
     "baslik": "Aksa Jeneratör'den Suudi Arabistan'da dev satın alma",
     "link": "https://www.ekonomim.com/sirketler/aksa-jeneratorden-suudi-arabistanda-dev-satin-alma-haberi-939413",
     "tarih": "2026-12-23T13:50:00+00:00"
+   },
+   {
+    "kaynak": "Dünya",
+    "baslik": "Aksa Jeneratör, Alkhorayef Energy Systems'in yüzde 51 hissesini satın almak üzere anlaşma imzaladı",
+    "link": "https://www.dunya.com/sirketler/aksa-jenerator-alkhorayef-energy-systemsin-yuzde-51-hissesini-satin-almak-uzere-anlasma-imzaladi-haberi-852092",
+    "tarih": "2026-12-24T10:22:00+00:00"
    }
   ],
   "baslik": "Aksa Jeneratör, Alkhorayef Energy Systems'in çoğunluk hissesini almaya hazırlanıyor",
@@ -1220,7 +1223,7 @@
     "tarih": "2026-12-23T13:31:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "ekonomim.com/sirketler/mercan-kimya-fevup-brandsdeki-payini-yuzde-75e-yukseltti-haberi-939401",
@@ -1254,7 +1257,7 @@
     "tarih": "2026-12-23T12:05:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "egedesonsoz.com/egiadda-ozhelvaci-donemi-bitiyor",
@@ -1269,7 +1272,11 @@
     "tarih": "2026-12-23T09:50:00+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "EGİAD dönem sonunda son danışma kurulu toplantısını tamamladı",
+  "kisa": "Perihan İnci ve M. Kaan Özhelvacı yönetiminde derneğin iki yıllık çalışmaları değerlendirildi.",
+  "ozet": "Ege Genç İş İnsanları Derneği, İzQ İnovasyon Merkezi’nde gerçekleştirdiği toplantıyla 18. Yönetim Dönemi faaliyetlerini inceledi. Son altı ayda 140'tan fazla etkinlik yapan dernek, ekonomik güvenlik ve iş gücü piyasasına dair hazırladığı raporları Ankara'daki yetkililere sundu. M. Kaan Özhelvacı, iki yıllık süreçte ortak akılla hareket ettiklerini belirtti.",
+  "anlam": "Sektör raporlarını oku; kendi işindeki riskleri bilimsel verilerle görmen, kriz anlarında daha hazırlıklı olmanı sağlar.",
+  "sayfa": "egiad-donem-sonunda-son-danisma-kurulu-toplantisini-tamamlad-74ab0e"
  },
  {
   "id": "ekonomim.com/sirketler/truva-bakir-isletme-muduru-arkadas-yerli-bakir-uretimine-katki-saglayacagiz-haberi-939356",
@@ -1303,6 +1310,270 @@
     "tarih": "2026-12-23T09:37:00+00:00"
    }
   ],
+  "baslik": "Mustafa Güvenli yeni asgari ücretin istihdam kaybına yol açacağını belirtti",
+  "kisa": "İzmirli oda başkanı, açıklanan 36 bin 521 TL'lik rakamın piyasadaki maliyet baskısını çözmeyeceğini savundu.",
+  "ozet": "Çalışma ve Sosyal Güvenlik Bakanlığı tarafından belirlenen 2027 asgari ücreti 36 bin 521 TL oldu. Mustafa Güvenli, artışın market fiyatlarındaki yükselişi durdurmadığını ve esnafın üzerindeki yükü artırdığını ifade etti. İşverenin üzerindeki maliyet baskısının, dükkanlardaki çalışan sayısının düşmesine ve işsizliğin yükselmesine sebebiyet vereceğini öne sürdü.",
+  "anlam": "Maliyetlerin arttığı bu dönemde giderlerini kontrol et, nakit akışını riske atacak büyük adımlardan kaçın.",
+  "sayfa": "mustafa-guvenli-yeni-asgari-ucretin-istihdam-kaybina-yol-aca-a13e27"
+ },
+ {
+  "id": "egedesonsoz.com/simit-sarayi-grubunda-102-milyon-tllik-sirket-devri-kapa-aciklama-yapildi",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-24T10:31:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Simit Sarayı grubunda 102 milyon TL'lik şirket devri: KAP'a açıklama yapıldı",
+    "link": "https://www.egedesonsoz.com/simit-sarayi-grubunda-102-milyon-tllik-sirket-devri-kapa-aciklama-yapildi",
+    "tarih": "2026-12-24T10:31:00+00:00"
+   }
+  ],
   "deneme": 1
+ },
+ {
+  "id": "webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-24T08:15:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Palo Alto Networks, yapay zeka destekli siber güvenlik girişimi Terra Security'yi satın alıyor",
+    "link": "https://webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor/",
+    "tarih": "2026-12-24T08:15:00+00:00"
+   },
+   {
+    "kaynak": "Egirişim",
+    "baslik": "Palo Alto Networks, yapay zeka girişimi Terra Security’yi 550 milyon dolara satın alıyor",
+    "link": "https://egirisim.com/2026/12/24/palo-alto-networks-yapay-zeka-girisimi-terra-securityyi-550-milyon-dolara-satin-aliyor/",
+    "tarih": "2026-12-24T09:06:00+00:00"
+   }
+  ],
+  "baslik": "Palo Alto Networks siber güvenlik odaklı Terra Security'yi bünyesine katıyor",
+  "kisa": "Palo Alto Networks, yapay zekâ ajanlarıyla güvenlik testleri gerçekleştiren girişimi satın alarak teknoloji kapasitesini artırmayı hedefliyor.",
+  "ozet": "Palo Alto Networks, siber güvenlik girişimi Terra Security'yi yaklaşık 550 milyon dolar karşılığında satın almak üzere anlaştı. Yapay zekâ ajanları kullanarak dijital altyapılardaki açıkları sürekli tarayan girişim, Cortex platformuna dahil edilecek. 2027 mali yılında tamamlanması beklenen bu işlemle şirket, saldırı ve savunma sistemlerini daha etkin bir platformda toplamayı amaçlıyor.",
+  "anlam": "Teknoloji dünyasında yapay zekâ kullanımı arttıkça güvenlik sistemleri de otomatikleşiyor; kendi yazılım süreçlerinde yapay zekâyı bir denetçi olarak kullanmayı düşünebilirsin.",
+  "sayfa": "palo-alto-networks-siber-guvenlik-odakli-terra-security-yi-b-9061a1"
+ },
+ {
+  "id": "dunya.com/sirketler/garanti-bbva-leasing-ve-ifcden-250-milyon-euroluk-finansman-hamlesi-kadin-girisimcilere-ozel-destek-haberi-852075",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-24T08:24:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Garanti BBVA Leasing ve IFC’den 250 milyon euroluk finansman hamlesi: Kadın girişimcilere özel destek",
+    "link": "https://www.dunya.com/sirketler/garanti-bbva-leasing-ve-ifcden-250-milyon-euroluk-finansman-hamlesi-kadin-girisimcilere-ozel-destek-haberi-852075",
+    "tarih": "2026-12-24T08:24:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "izgazete.net/izmirde-kadin-ustanin-elinde-taslar-mucevhere-donusturuyor",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2026-12-24T07:38:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "İzmir'de kadın ustanın elinde taşlar mücevhere dönüştürüyor",
+    "link": "https://www.izgazete.net/izmirde-kadin-ustanin-elinde-taslar-mucevhere-donusturuyor",
+    "tarih": "2026-12-24T07:38:00+00:00"
+   }
+  ],
+  "baslik": "Gülay Atıcı Ertan faset kesim sanatında uluslararası başarılara ulaşıyor",
+  "kisa": "İzmirli zanaatkar Gülay Atıcı Ertan, değerli taş kesiminde uluslararası grandmaster unvanı kazandı.",
+  "ozet": "İzmir Kemeraltı Çarşısı'nda değerli taş kesimi yapan Gülay Atıcı Ertan, 2002 yılında kendi imkanlarıyla öğrendiği faset kesim sanatında uzmanlaştı. Zümrüt, ametist ve turmalin gibi değerli taşları işleyerek kişiye özel mücevherlere dönüştüren Ertan, uluslararası platformlarda grandmaster unvanına layık görüldü. Karşılaştığı imkansızlıklara rağmen azimle çalışarak atölyesini geliştiren Ertan, kadın usta olmanın tasarım ve stil öngörüsünde avantaj sağladığını belirtiyor.",
+  "anlam": "El emeğiyle yapılan bir işi sabırla ve sürekli öğrenerek uluslararası boyuta taşıyabilirsin; bugün atölyendeki bir detayı kusursuzlaştırmak için vakit ayır.",
+  "sayfa": "gulay-atici-ertan-faset-kesim-sanatinda-uluslararasi-basaril-f4c51c"
+ },
+ {
+  "id": "donanimhaber.com/amazon-yapay-zeka-icin-12-moduler-nukleer-reaktor-kuruyor--214580",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-24T06:33:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Amazon, yapay zeka için 12 modüler nükleer reaktör kuruyor",
+    "link": "https://www.donanimhaber.com/amazon-yapay-zeka-icin-12-moduler-nukleer-reaktor-kuruyor--214580",
+    "tarih": "2026-12-24T06:33:00+00:00"
+   }
+  ],
+  "baslik": "Amazon nükleer enerji arayışında X-Energy ile iş birliği yaptı",
+  "kisa": "Amazon, veri merkezlerinin enerji talebini karşılamak için küçük modüler nükleer reaktör teknolojileri geliştirmeyi hedefliyor.",
+  "ozet": "Amazon, yüksek enerji tüketen yapay zekâ sistemleri için X-Energy ile yeni bir anlaşma imzaladı. Şirket, bu ortaklık kapsamında 12 adet küçük modüler nükleer reaktör geliştirilmesi üzerine çalışacak. Bu hamle, veri merkezlerinin artan elektrik ihtiyacını sürdürülebilir yollarla karşılama stratejisinin bir parçası olarak değerlendiriliyor.",
+  "anlam": "Enerji maliyetleri büyüyen her işin önündeki en büyük engel; kendi işletmende maliyetlerini düşürmek için verimliliği artıracak alternatif enerji kaynaklarını şimdiden araştırmaya başla.",
+  "sayfa": "amazon-nukleer-enerji-arayisinda-x-energy-ile-is-birligi-yap-ec7ef1"
+ },
+ {
+  "id": "ekonomim.com/sektorler/otomotiv/otomotiv-sektorunde-surpriz-gelisme-toyota-nissana-ortak-olabilir-haberi-939499",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-24T05:42:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Otomotiv sektöründe sürpriz gelişme: Toyota, Nissan'a ortak olabilir",
+    "link": "https://www.ekonomim.com/sektorler/otomotiv/otomotiv-sektorunde-surpriz-gelisme-toyota-nissana-ortak-olabilir-haberi-939499",
+    "tarih": "2026-12-24T05:42:00+00:00"
+   }
+  ],
+  "baslik": "Toyota ile Nissan arasında hisse görüşmeleri iddiası",
+  "kisa": "İddiaya göre iki otomobil üreticisi hibrit motor sistemlerinin tedariki konusunda da ortaklık değerlendiriyor.",
+  "ozet": "Toyota'nın Nissan'dan hisse alımı için görüşmelere başladığı öne sürüldü. İki otomobil üreticisi arasında hibrit motor sistemlerinin tedarikini içeren bir iş birliği de konuşuluyor. Konuyla ilgili bilgiler şimdilik iddia olarak paylaşılıyor.",
+  "anlam": "Bu iddia seni doğrudan etkilemiyor ama rakiplerin bile ortaklık kurabildiğini gösteriyor; kendi sektöründe iş birliği kapılarını kapatma.",
+  "sayfa": "toyota-ile-nissan-arasinda-hisse-gorusmeleri-iddiasi-4b58d6"
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2026/12/24/ipekbocekciligi-uretim-destegiyle-guclendiriliyor",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İpekböcekçiliği üretim desteğiyle güçlendiriliyor",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/24/ipekbocekciligi-uretim-destegiyle-guclendiriliyor",
+    "tarih": "2026-12-24T03:50:18+00:00"
+   }
+  ],
+  "baslik": "Köyceğiz bölgesinde ipekböcekçiliğini geliştirmek üzere yeni donanımlar sağlandı",
+  "kisa": "Muğla'da yerel üretimi desteklemek adına yüzlerce aparat ve ölçüm cihazı teslim edildi.",
+  "ozet": "Muğla İl Tarım ve Orman Müdürlüğü, ipekböcekçiliği verimini yükseltmek için bir çalışma başlattı. Bakanlık onayıyla yürütülen proje çerçevesinde üreticilere özel ekipmanlar dağıtıldı. Toplam 1 milyon 333 bin 500 liralık bütçeyle, geleneksel yöntemin korunması ve ürün kalitesinin iyileştirilmesi amaçlanıyor.",
+  "anlam": "Eğer bölgede ipekböcekçiliği ile uğraşıyorsan bu yeni teknik araçları inceleyerek üretimindeki fire oranını nasıl düşürebileceğine göz at.",
+  "sayfa": "koycegiz-bolgesinde-ipekbocekciligini-gelistirmek-uzere-yeni-d1984f"
+ },
+ {
+  "id": "ekonomim.com/sirketler/pos-cihazina-kira-odemeye-son-haberi-935564",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-23T21:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "POS cihazı satın almaya son",
+    "link": "https://www.ekonomim.com/sirketler/pos-cihazina-kira-odemeye-son-haberi-935564",
+    "tarih": "2026-12-23T21:00:00+00:00"
+   }
+  ],
+  "baslik": "Paycell işletmeler için masrafsız ödeme seçenekleri sunuyor",
+  "kisa": "Fiziki POS, Sanal POS ve Linkle Ödeme çözümlerinde sıfır komisyon seçeneğiyle taahhütsüz kullanım sağlanıyor.",
+  "ozet": "Paycell, tahsilat giderlerini düşürmek isteyen işletmelere farklı ödeme seçenekleri sağlıyor. Şirket bu kapsamda Fiziki POS, Sanal POS ve Linkle Ödeme çözümleri sunuyor. İşletmeler bu çözümlerle masrafsız POS, sıfır komisyon seçeneği ve taahhütsüz kullanım elde edebiliyor. Ayrıca tüm kartlarla tahsilat yapılıp taksit imkânları da kullanılabiliyor.",
+  "anlam": "Dükkânında ya da internetten satış yapıyorsan komisyon ve cihaz masraflarını kıyaslayıp şartları tek tek sormadan karar verme.",
+  "sayfa": "paycell-isletmeler-icin-masrafsiz-odeme-secenekleri-sunuyor-537b95"
+ },
+ {
+  "id": "ekonomim.com/sehirler/gto-2027de-mesleki-egitim-yatirimlarina-agirlik-verecek-haberi-939443",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-23T19:25:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "GTO, 2027’de mesleki eğitim yatırımlarına ağırlık verecek",
+    "link": "https://www.ekonomim.com/sehirler/gto-2027de-mesleki-egitim-yatirimlarina-agirlik-verecek-haberi-939443",
+    "tarih": "2026-12-23T19:25:00+00:00"
+   }
+  ],
+  "baslik": "Gebze Ticaret Odası 2027 yılı stratejisinde eğitim odaklı ilerleyecek",
+  "kisa": "Kurum yönetimi, iş dünyasının beklentileri doğrultusunda yetkinlik artırıcı çalışmalara ağırlık verecek.",
+  "ozet": "Gebze Ticaret Odası Meclis Toplantısı'nda bir konuşma yapan Abdurrahman Aslantaş, sektörün güncel sorunlarını ele aldı. Kira maliyetlerinden ihracat düzenlemelerine kadar farklı konulara değinen Aslantaş, 2027 döneminde istihdamı ve yatırımı güçlendirecek adımlar atacaklarını ifade etti. Mesleki eğitime verilen önemin artırılacağı bu süreçte, yerel işletmelerin rekabet gücünü koruması hedefleniyor.",
+  "anlam": "Kendi işini yaparken nitelikli eleman bulmakta zorlanıyorsan, yerel oda tarafından sunulan eğitim olanaklarını erkenden takip etmeye başla.",
+  "sayfa": "gebze-ticaret-odasi-2027-yili-stratejisinde-egitim-odakli-il-c91f8e"
+ },
+ {
+  "id": "donanimhaber.com/google-yapay-zeka-saldirilarini-gerceklesmeden-engelliyor--214573",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-23T19:18:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Google'dan yapay zeka saldırılarını önleyen yeni güvenlik teknolojisi",
+    "link": "https://www.donanimhaber.com/google-yapay-zeka-saldirilarini-gerceklesmeden-engelliyor--214573",
+    "tarih": "2026-12-23T19:18:00+00:00"
+   }
+  ],
+  "baslik": "Google yapay zekâ sistemleri için yeni güvenlik önlemi getiriyor",
+  "kisa": "Google DeepMind, yapay zekâ ajanlarını kötü amaçlı komutlara karşı koruyan teknolojiyi hayata geçiriyor.",
+  "ozet": "Google DeepMind, yapay zekâ ajanlarını hedef alan saldırıları henüz gerçekleşmeden durdurabilen yeni bir güvenlik teknolojisini devreye sokuyor. Geliştirilen bu sistem, yapay zekânın zararlı talimatlardan etkilenmesini engellemeyi amaçlıyor. Güvenlik teknolojisi, yapay zekâ uygulamalarının güvenli şekilde çalışmasını sağlamak adına önem taşıyor.",
+  "anlam": "Yapay zekâ araçlarını iş süreçlerinde kullanıyorsan, bu tür yeni güvenlik güncellemelerini takip ederek sistemlerini olası saldırılara karşı güncel tutmalısın.",
+  "sayfa": "google-yapay-zeka-sistemleri-icin-yeni-guvenlik-onlemi-getir-6c53b6"
+ },
+ {
+  "id": "izgazete.net/izmirden-ankaraya-nobet-suruyor-smart-solar-ve-volvac-iscileri-iki-haftadir-bakanlik-onunde",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-23T18:44:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "İzmir'den Ankara'ya nöbet sürüyor... Smart Solar ve VOLVAC işçileri iki haftadır Bakanlık önünde",
+    "link": "https://www.izgazete.net/izmirden-ankaraya-nobet-suruyor-smart-solar-ve-volvac-iscileri-iki-haftadir-bakanlik-onunde",
+    "tarih": "2026-12-23T18:44:00+00:00"
+   }
+  ],
+  "baslik": "Smart Solar ve VOLVAC çalışanlarının bakanlık önündeki bekleyişi sürüyor",
+  "kisa": "İşten çıkarılan işçiler, tazminat ve göreve dönüş talepleriyle başlattıkları eylemlerine devam ediyor.",
+  "ozet": "Aliağa merkezli fabrikalardan işten çıkarılan işçiler, sendikal hakları ve çalışma koşulları için mücadelesini sürdürüyor. Bakanlık önünde on dört gündür bekleyen grup, daha önce Bakan Vedat Işıkhan ile bir görüşme gerçekleştirmişti. İşlerine geri dönmeyi ve haklarını almayı amaçlayan çalışanlar, Aliağa'daki fabrika önünde çadır kuran çalışma arkadaşlarıyla dayanışma içinde seslerini duyurmaya çalışıyor.",
+  "anlam": "Bu haber doğrudan bir iş önerisi veya ticari bir fırsat içermemektedir, çalışma hayatındaki güncel gelişmeleri yansıtmaktadır.",
+  "sayfa": "smart-solar-ve-volvac-calisanlarinin-bakanlik-onundeki-bekle-70b40d"
+ },
+ {
+  "id": "izgazete.net/izmirde-ihracatin-tasarim-hamlesi-kagit-ve-ambalaj-sektorunun-yenilikci-tasarimlari-odullendirildi",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-23T18:23:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "İzmir'de ihracatın tasarım hamlesi: Kağıt ve ambalaj sektörünün yenilikçi tasarımları ödüllendirildi",
+    "link": "https://www.izgazete.net/izmirde-ihracatin-tasarim-hamlesi-kagit-ve-ambalaj-sektorunun-yenilikci-tasarimlari-odullendirildi",
+    "tarih": "2026-12-23T18:23:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "egirisim.com/2026/12/23/cognition-yapay-zeka-yazilim-gelistiricisi-devini-iphone-ve-ipade-tasidi",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-23T17:07:11+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Egirişim",
+    "baslik": "Cognition, yapay zeka yazılım geliştiricisi Devin’i iPhone ve iPad’e taşıdı",
+    "link": "https://egirisim.com/2026/12/23/cognition-yapay-zeka-yazilim-gelistiricisi-devini-iphone-ve-ipade-tasidi/",
+    "tarih": "2026-12-23T17:07:11+00:00"
+   }
+  ],
+  "baslik": "Cognition yazılım geliştirme ajanı Devin'i iPhone ve iPad cihazlara getirdi",
+  "kisa": "Yapay zekâ ajanı Devin, kullanıcıların bilgisayar başında olmadan mobil cihazlar üzerinden kodlama süreçlerini yönetmesini sağlıyor.",
+  "ozet": "Cognition, otonom yazılım geliştirme ajanı Devin için iPhone ve iPad uygulamasını kullanıma sundu. Bulut ortamında çalışan uygulama sayesinde kullanıcılar görev oluşturabiliyor, sesli iletişim kurabiliyor ve kod değişikliklerini onaylayabiliyor. GitHub entegrasyonu bulunan uygulamanın Android versiyonu ise açık test sürecinde yer alıyor.",
+  "anlam": "Eğer yazılım geliştirme süreçleriyle ilgileniyorsan, bu mobil aracı inceleyerek hareket halindeyken de işlerini takip edebilirsin.",
+  "sayfa": "cognition-yazilim-gelistirme-ajani-devin-i-iphone-ve-ipad-ci-a301ea"
+ },
+ {
+  "id": "donanimhaber.com/lg-yuzde-140-daha-parlak-yeni-nesil-97-inc-oled-panelini-tanitti--214566",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-23T16:44:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "LG'den %140 daha parlak OLED panel: Üretimde yapay zeka devrede!",
+    "link": "https://www.donanimhaber.com/lg-yuzde-140-daha-parlak-yeni-nesil-97-inc-oled-panelini-tanitti--214566",
+    "tarih": "2026-12-23T16:44:00+00:00"
+   }
+  ],
+  "baslik": "LG Display ekran üretiminde yapay zekâ teknolojisini kullanacak",
+  "kisa": "Yeni OLED paneller, yapay zekânın sağladığı verimlilik sayesinde daha düşük maliyetle üretilecek.",
+  "ozet": "LG Display, 97 inçlik yeni OLED televizyon panellerini kamuoyuna tanıttı. Üretim süreçlerinde yapay zekâdan destek alan şirket, bu hamleyle harcamaları kısmayı hedefliyor. Geliştirilen yeni ekranların, ilk aşamada LG OLED evo 97W7 serisinde yer alması planlanıyor.",
+  "anlam": "Teknoloji maliyetleri düşürüyorsa, kullandığın ekipmanı yenilemek uzun vadede kârlı olabilir; takipte kal.",
+  "sayfa": "lg-display-ekran-uretiminde-yapay-zeka-teknolojisini-kullana-3842d4"
  }
 ]

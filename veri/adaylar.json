@@ -1,93 +1,750 @@
 [
  {
+  "baslik": "OpenAI'ın yapay zekaları kontrolden çıktı: Aşık olup evlendiler",
+  "link": "https://www.donanimhaber.com/openai-in-yapay-zekalari-kontrolden-cikti-asik-olup-evlendiler--214598",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-24T10:32:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 1
+ },
+ {
+  "baslik": "Simit Sarayı grubunda 102 milyon TL'lik şirket devri: KAP'a açıklama yapıldı",
+  "link": "https://www.egedesonsoz.com/simit-sarayi-grubunda-102-milyon-tllik-sirket-devri-kapa-aciklama-yapildi",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-24T10:31:00+00:00",
+  "ilgili": true,
+  "kategori": "yatirim",
+  "puan": 3
+ },
+ {
+  "baslik": "Bursa sanayisinde teknoloji ve markalaşma önceliği",
+  "link": "https://www.ekonomim.com/sehirler/bursa-sanayisinde-teknoloji-ve-markalasma-onceligi-haberi-939593",
+  "kaynak": "Ekonomim",
+  "tarih": "2026-12-24T10:22:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Aksa Jeneratör, Alkhorayef Energy Systems'in yüzde 51 hissesini satın almak üzere anlaşma imzaladı",
+  "link": "https://www.dunya.com/sirketler/aksa-jenerator-alkhorayef-energy-systemsin-yuzde-51-hissesini-satin-almak-uzere-anlasma-imzaladi-haberi-852092",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-24T10:22:00+00:00",
+  "ilgili": true,
+  "kategori": "yatirim",
+  "puan": 4
+ },
+ {
+  "baslik": "İzmir'de korkunç son: Çöp kamyonunun sürüklediği kadın hayatını kaybetti",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirde-korkunc-son-cop-kamyonunun-surukledigi-kadin-hayatini-kaybetti",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T10:17:16+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "EVA Air'den Boeing'e 6,76 milyar dolarlık uçak alımı kararı",
+  "link": "https://www.ekonomim.com/sirketler/eva-airden-boeinge-676-milyar-dolarlik-ucak-alimi-karari-haberi-939588",
+  "kaynak": "Ekonomim",
+  "tarih": "2026-12-24T10:03:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
+  "baslik": "Bakan Kacır: Türkiye'nin otomotiv sektörü \"Made in EU\"ya hazır",
+  "link": "https://www.egedesonsoz.com/bakan-kacir-turkiyenin-otomotiv-sektoru-made-in-euya-hazir",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-24T09:57:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Uzundere’de ev sevinci borç engeline takıldı: ‘AK Parti belediyeciliğini görmek istiyoruz!’",
+  "link": "https://www.egedesonsoz.com/uzunderede-ev-sevinci-borc-engeline-takildi-ak-parti-belediyeciligini-gormek-istiyoruz",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-24T09:23:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "KOBİ’ler Türkiye’deki işletmelerin yüzde 99,7’sini oluşturdu",
+  "link": "https://www.izgazete.net/kobiler-turkiyedeki-isletmelerin-yuzde-997sini-olusturdu",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T09:21:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
+ },
+ {
+  "baslik": "Aydın'da TOKİ hak sahipleri evlerine kavuşacakları günü bekliyor! Çalışmalar yüzde 90'ı aştı",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/24/aydinda-toki-hak-sahipleri-evlerine-kavusacaklari-gunu-bekliyor-calismalar-yuzde-90i-asti",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T09:17:33+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Muğla'da korkunç görüntü! Yol kenarında ölü bulundu",
+  "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/24/muglada-korkunc-goruntu-yol-kenarinda-olu-bulundu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T09:07:04+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Palo Alto Networks, yapay zeka girişimi Terra Security’yi 550 milyon dolara satın alıyor",
+  "link": "https://egirisim.com/2026/12/24/palo-alto-networks-yapay-zeka-girisimi-terra-securityyi-550-milyon-dolara-satin-aliyor/",
+  "kaynak": "Egirişim",
+  "tarih": "2026-12-24T09:06:00+00:00",
+  "ilgili": true,
+  "kategori": "yatirim",
+  "puan": 4
+ },
+ {
+  "baslik": "TÜİK açıkladı: Yatırım harcamalarında 2025’te en yüksek pay makine ve teçhizatın",
+  "link": "https://www.izgazete.net/tuik-acikladi-yatirim-harcamalarinda-2025te-en-yuksek-pay-makine-ve-techizatin",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T08:53:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Muğla’da gizemli ölüm! İngilizce öğretmeni Erva Özdemir’in ölümünde kahreden detay: Okula gitmeyince…",
+  "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/24/muglada-gizemli-olum-ingilizce-ogretmeni-erva-ozdemirin-olumunde-kahreden-detay-okula-gitmeyince",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T08:49:39+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Hafriyatçılar isyanda!",
+  "link": "https://www.egedesonsoz.com/hafriyatcilar-isyanda",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-24T08:47:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir’de estetik ameliyatta ölüm… Doktora dava açıldı",
+  "link": "https://www.izgazete.net/izmirde-estetik-ameliyatta-olum-doktora-dava-acildi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T08:37:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Yapay zeka hırsızlığı… Sanatçının sesi çalındı",
+  "link": "https://www.izgazete.net/yapay-zeka-hirsizligi-sanatcinin-sesi-calindi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T08:37:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "Japonya'da faiz 31 yılın zirvesinde: Merkez bankasından yapay zekâ uyarısı",
+  "link": "https://www.dunya.com/finans/haberler/japonyada-faiz-31-yilin-zirvesinde-merkez-bankasindan-yapay-zeka-uyarisi-haberi-852081",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-24T08:35:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 1
+ },
+ {
+  "baslik": "SON DAKİKA: İzmir Büyükşehir'den minibüs kararı! Nakit dönem resmen bitiyor: Artık İzmirim Kart geçecek",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/son-dakika-izmir-buyuksehirden-minibus-karari-nakit-donem-resmen-bitiyor-artik-izmirim-kart-gececek",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T08:34:26+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Otokar’dan Ankara’da elektrikli araç yatırımı: Öğrenciler batarya teknolojilerini uygulamalı öğrenecek",
+  "link": "https://www.dunya.com/sirketler/otokardan-ankarada-elektrikli-arac-yatirimi-ogrenciler-batarya-teknolojilerini-uygulamali-ogrenecek-haberi-852078",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-24T08:29:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 2
+ },
+ {
+  "baslik": "Garanti BBVA Leasing ve IFC’den 250 milyon euroluk finansman hamlesi: Kadın girişimcilere özel destek",
+  "link": "https://www.dunya.com/sirketler/garanti-bbva-leasing-ve-ifcden-250-milyon-euroluk-finansman-hamlesi-kadin-girisimcilere-ozel-destek-haberi-852075",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-24T08:24:00+00:00",
+  "ilgili": true,
+  "kategori": "yatirim",
+  "puan": 3
+ },
+ {
+  "baslik": "Çin'den Japon şirketine rekor ceza: 66 milyon dolarlık yaptırım",
+  "link": "https://www.ekonomim.com/sirketler/cinden-japon-sirketine-rekor-ceza-66-milyon-dolarlik-yaptirim-haberi-939560",
+  "kaynak": "Ekonomim",
+  "tarih": "2026-12-24T08:20:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
+  "baslik": "Trendyol’un Yapay Zeka Zirvesi 9 Ocak’ta: Günde 3 milyar karara imza atan sistemler anlatılacak",
+  "link": "https://www.dunya.com/sirketler/trendyolun-yapay-zeka-zirvesi-9-ocakta-gunde-3-milyar-karara-imza-atan-sistemler-anlatilacak-haberi-852072",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-24T08:20:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "İzmir'de operasyon! Kilolarca uyuşturucu ele geçirildi",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirde-operasyon-kilolarca-uyusturucu-ele-gecirildi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T08:18:37+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Ankara'da sağlık sanayisine 64,66 milyon metrekarelik alan: Yatırım şartları belli oldu",
+  "link": "https://www.dunya.com/ekonomi/ankarada-saglik-sanayisine-6466-milyon-metrekarelik-alan-yatirim-sartlari-belli-oldu-haberi-852073",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-24T08:18:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
+  "baslik": "Halkbank Genel Müdürü Özdil dezenflasyon sürecinde hızlanma bekliyor",
+  "link": "https://www.bloomberght.com/halkbank-genel-muduru-ozdil-dezenflasyon-surecinde-hizlanma-bekliyor-3798718",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-24T08:15:30+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
+  "baslik": "Palo Alto Networks, yapay zeka destekli siber güvenlik girişimi Terra Security'yi satın alıyor",
+  "link": "https://webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor/",
+  "kaynak": "Webrazzi",
+  "tarih": "2026-12-24T08:15:00+00:00",
+  "ilgili": true,
+  "kategori": "yatirim",
+  "puan": 4
+ },
+ {
+  "baslik": "İzmir'de uyuşturucu operasyonu: Hap imalathanesinde 2 kişiye gözaltı",
+  "link": "https://www.izgazete.net/izmirde-uyusturucu-operasyonu-hap-imalathanesinde-2-kisiye-gozalti",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T08:09:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İnşaat malzemesi ihracatı ekimde 2,95 milyar dolar oldu",
+  "link": "https://www.dunya.com/ekonomik-veriler/insaat-malzemesi-ihracati-ekimde-295-milyar-dolar-oldu-haberi-851733",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-24T08:01:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Trendyol, beşinci Yapay Zeka Zirvesi'nde teknoloji dünyasını buluşturuyor",
+  "link": "https://www.ekonomim.com/sirketler/trendyol-besinci-yapay-zeka-zirvesinde-teknoloji-dunyasini-bulusturuyor-haberi-939550",
+  "kaynak": "Ekonomim",
+  "tarih": "2026-12-24T07:55:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "Karşıyaka’da gençler girişimcilerle buluştu",
+  "link": "https://www.izgazete.net/karsiyakada-gencler-girisimcilerle-bulustu",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T07:51:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
+ },
+ {
+  "baslik": "Asgari ücret İzmir’de neye yeter? Kişi başı öğün bütçesi: Bir ekmek parası",
+  "link": "https://www.izgazete.net/asgari-ucret-izmirde-neye-yeter-kisi-basi-ogun-butcesi-bir-ekmek-parasi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T07:42:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir'de kadın ustanın elinde taşlar mücevhere dönüştürüyor",
+  "link": "https://www.izgazete.net/izmirde-kadin-ustanin-elinde-taslar-mucevhere-donusturuyor",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T07:38:00+00:00",
+  "ilgili": true,
+  "kategori": "kurucu",
+  "puan": 3
+ },
+ {
+  "baslik": "İZMİR'İN NE KADAR SUYU KALDI? İZSU PAYLAŞTI: 24 ARALIK İZMİR BARAJLARI DOLULUK ORANLARI",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirin-ne-kadar-suyu-kaldi-izsu-paylasti-24-aralik-izmir-barajlari-doluluk-oranlari",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T07:35:15+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Kilo vermek için ameliyat oldu hayatını kaybetti! İzmir'deki skandalda istenen ceza belli oldu",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/kilo-vermek-icin-ameliyat-oldu-hayatini-kaybetti-izmirdeki-skandalda-istenen-ceza-belli-oldu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T07:31:42+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu",
+  "link": "https://www.bloomberght.com/2025-te-turkiye-deki-girisimlerin-yuzde-99-7-sini-kobi-ler-olusturdu-3798711",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-24T07:06:47+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
+ },
+ {
+  "baslik": "İZSU KESİNTİ 24 ARALIK | İZSU DUYURDU: İZMİR'DE 5 SAAT SULAR AKMAYACAK",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izsu-kesinti-24-aralik-izsu-duyurdu-izmirde-5-saat-sular-akmayacak",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T07:06:02+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Japonya'nın faiz politikasında yapay zeka dönemi",
+  "link": "https://www.bloomberght.com/yapay-zeka-japonyanin-faiz-rotasini-etkiliyor-3798710",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-24T07:05:56+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 1
+ },
+ {
+  "baslik": "Kültürpark’ta yeni yıl dileği: Kirayı çıkarabilmek!",
+  "link": "https://www.egedesonsoz.com/kulturparkta-yeni-yil-dilegi-kirayi-cikarabilmek",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-24T06:54:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Yatırımlarda sanayinin payı yeniden yükselişte",
+  "link": "https://www.bloomberght.com/sanayi-ve-hizmet-3798705",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-24T06:53:16+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Basmane’de dayanışma! İzmir Büyükşehir Belediyesi’nden kadınlara üretim desteği",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/basmanede-dayanisma-izmir-buyuksehir-belediyesinden-kadinlara-uretim-destegi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T06:33:15+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Amazon, yapay zeka için 12 modüler nükleer reaktör kuruyor",
+  "link": "https://www.donanimhaber.com/amazon-yapay-zeka-icin-12-moduler-nukleer-reaktor-kuruyor--214580",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-24T06:33:00+00:00",
+  "ilgili": true,
+  "kategori": "yapay-zeka",
+  "puan": 3
+ },
+ {
+  "baslik": "İzmir'de beklenen proje başladı! Çile bitiyor, açılış tarihi belli oldu!",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirde-beklenen-proje-basladi-cile-bitiyor-acilis-tarihi-belli-oldu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T06:30:52+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Pompa fiyatlarına yansıdı… Benzine 2,40 TL zam",
+  "link": "https://www.izgazete.net/pompa-fiyatlarina-yansidi-benzine-240-tl-zam",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-24T06:23:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "GPT-6.3 Astra, el yazısını yalnızca kalem sesinden çözmeyi başardı",
+  "link": "https://www.donanimhaber.com/gpt-6-3-astra-el-yazisini-kalem-seslerinden-cozmeyi-basardi--214588",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-24T06:11:52+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "SON DAKİKA: BENZİNE ZAM GELDİ! BENZİN, MOTORİN GÜNCEL AKARYAKIT FİYATLARI (24 ARALIK 2026 PERŞEMBE)",
+  "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/24/son-dakika-benzine-zam-geldi-benzin-motorin-guncel-akaryakit-fiyatlari-24-aralik-2026-persembe",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T06:08:47+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "GRAM VE ÇEYREK ALTIN NE KADAR OLDU? | ALTINDA HAREKETLİLİK SÜRÜYOR: 24 ARALIK ALTIN FİYATLARI...",
+  "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/24/gram-ve-ceyrek-altin-ne-kadar-oldu-altinda-hareketlilik-suruyor-24-aralik-altin-fiyatlari",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T06:03:24+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Oda başkanı yorumladı: Konfeksiyonda en kötü yıl!",
+  "link": "https://www.egedesonsoz.com/oda-baskani-yorumladi-konfeksiyonda-en-kotu-yil",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-24T06:01:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
+ },
+ {
+  "baslik": "Otomotiv sektöründe sürpriz gelişme: Toyota, Nissan'a ortak olabilir",
+  "link": "https://www.ekonomim.com/sektorler/otomotiv/otomotiv-sektorunde-surpriz-gelisme-toyota-nissana-ortak-olabilir-haberi-939499",
+  "kaynak": "Ekonomim",
+  "tarih": "2026-12-24T05:42:00+00:00",
+  "ilgili": true,
+  "kategori": "yatirim",
+  "puan": 3
+ },
+ {
+  "baslik": "İZMİR'E SAĞANAK YAĞIŞ GELİYOR | İZMİR HAVA DURUMU",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmire-saganak-yagis-geliyor-izmir-hava-durumu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T05:40:05+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Otomotivde büyük birleşme yeniden canlandı",
+  "link": "https://www.bloomberght.com/otomotivde-buyuk-birlesme-yeniden-canlandi-3798693",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-24T05:31:35+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
+  "baslik": "Çin'den ABD'ye çip kısıtlamaları nedeniyle misilleme tehdidi",
+  "link": "https://www.bloomberght.com/cinden-abdye-cip-kisitlamalari-nedeniyle-misilleme-tehdidi-3798692",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-24T05:22:40+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 1
+ },
+ {
+  "baslik": "OpenAI CEO'su Altman'dan yapay zekaya federal düzenleme çağrısı",
+  "link": "https://www.bloomberght.com/openai-ceo-su-altman-dan-yapay-zekaya-federal-duzenleme-cagrisi-3798690",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-24T05:12:38+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "İzmir'de 3 yeni konkordato kararı!",
+  "link": "https://www.egedesonsoz.com/izmirde-3-yeni-konkordato-karari",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2026-12-24T04:59:00+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 4
+ },
+ {
+  "baslik": "İzmirliler her gün önünden geçiyor! Meğer bir zamanlar...",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirliler-her-gun-onunden-geciyor-meger-bir-zamanlar",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T04:52:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "W Group’un yıllık değerlendirmesine göre kripto kullanıcıları 2026’da temkinli ve planlı davrandı",
+  "link": "https://www.ekonomim.com/sirketler/w-groupun-yillik-degerlendirmesine-gore-kripto-kullanicilari-2026da-temkinli-ve-planli-davrandi-haberi-939536",
+  "kaynak": "Ekonomim",
+  "tarih": "2026-12-24T04:30:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 1
+ },
+ {
+  "baslik": "İpekböcekçiliği üretim desteğiyle güçlendiriliyor",
+  "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/24/ipekbocekciligi-uretim-destegiyle-guclendiriliyor",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 3
+ },
+ {
+  "baslik": "İzmir'de fırsatçılara göz açtırılmadı! Etiketler mercek altında...",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirde-firsatcilara-goz-actirilmadi-etiketler-mercek-altinda",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir'de UFO gizemi yeniden gündemde! Gözler gökyüzünde...",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirde-ufo-gizemi-yeniden-gundemde-gozler-gokyuzunde",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir’in kemikleri sızlıyordu",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirin-kemikleri-sizliyordu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Şebnem Bursalı Aksoy'dan sert çıkış: İzmir'de hesap sorulacak biri varsa o da Özel'dir",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/sebnem-bursali-aksoydan-sert-cikis-izmirde-hesap-sorulacak-biri-varsa-o-da-ozeldir",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Cemil Tugay’dan Çin ile yeni iş birliği ve kardeş kent mesajı",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/cemil-tugaydan-cin-ile-yeni-is-birligi-ve-kardes-kent-mesaji",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
+ },
+ {
+  "baslik": "Aydın'da Rüzgar’ın tek dileği yürümek!",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/24/aydinda-ruzgarin-tek-dilegi-yurumek",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Gençlik Merkezi gönüllüleri miniklerle bir araya geldi",
+  "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/24/genclik-merkezi-gonulluleri-miniklerle-bir-araya-geldi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Kazanın hesabı Uğurcan’a kesildi",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/24/kazanin-hesabi-ugurcana-kesildi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Otomobili tamir ederken kamyonetin çarptığı genç öldü",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/24/otomobili-tamir-ederken-kamyonetin-carptigi-genc-oldu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Aydın'da 8’inci kattan düşen kadın öldü",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/24/aydinda-8inci-kattan-dusen-kadin-oldu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Akaryakıt istasyonunda dehşet: Silahla alıkoyup ateş açtılar",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/24/akaryakit-istasyonunda-dehset-silahla-alikoyup-ates-actilar",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-24T03:50:18+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
   "baslik": "İzmir'de 56,5 yıla hükümlü firari yakalandı",
   "link": "https://www.yeniasir.com.tr/izmir/2026/12/23/izmirde-565-yila-hukumlu-firari-yakalandi",
   "kaynak": "Yeni Asır",
-  "tarih": "2026-12-23T21:17:12+00:00"
+  "tarih": "2026-12-23T21:17:12+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "POS cihazı satın almaya son",
   "link": "https://www.ekonomim.com/sirketler/pos-cihazina-kira-odemeye-son-haberi-935564",
   "kaynak": "Ekonomim",
-  "tarih": "2026-12-23T21:00:00+00:00"
+  "tarih": "2026-12-23T21:00:00+00:00",
+  "ilgili": true,
+  "kategori": "yatirim",
+  "puan": 3
  },
  {
   "baslik": "Tatil ve yatırımı buluşturan proje",
   "link": "https://www.dunya.com/sektorler/emlak/tatil-ve-yatirimi-bulusturan-proje-haberi-852013",
   "kaynak": "Dünya",
-  "tarih": "2026-12-23T21:00:00+00:00"
+  "tarih": "2026-12-23T21:00:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Antalya ihracatında kur baskısı ve tarımda gelir kaybı sürüyor",
   "link": "https://www.dunya.com/ekonomi/antalya-ihracatinda-kur-baskisi-ve-tarimda-gelir-kaybi-suruyor-haberi-852019",
   "kaynak": "Dünya",
-  "tarih": "2026-12-23T21:00:00+00:00"
+  "tarih": "2026-12-23T21:00:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Yapay zekada çarpıcı rapor: Hile yapıp delilleri gizlediler",
   "link": "https://www.izgazete.net/yapay-zekada-carpici-rapor-hile-yapip-delilleri-gizlediler",
   "kaynak": "İz Gazete",
-  "tarih": "2026-12-23T20:26:00+00:00"
+  "tarih": "2026-12-23T20:26:00+00:00",
+  "ilgili": true,
+  "kategori": "yapay-zeka",
+  "puan": 4
  },
  {
   "baslik": "Irak'tan petrol ihracatı açıklaması: Sevkiyatlar kesintisiz sürüyor",
   "link": "https://www.dunya.com/dunya/iraktan-petrol-ihracati-aciklamasi-sevkiyatlar-kesintisiz-suruyor-haberi-852030",
   "kaynak": "Dünya",
-  "tarih": "2026-12-23T19:41:00+00:00"
+  "tarih": "2026-12-23T19:41:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
  },
  {
   "baslik": "GTO, 2027’de mesleki eğitim yatırımlarına ağırlık verecek",
   "link": "https://www.ekonomim.com/sehirler/gto-2027de-mesleki-egitim-yatirimlarina-agirlik-verecek-haberi-939443",
   "kaynak": "Ekonomim",
-  "tarih": "2026-12-23T19:25:00+00:00"
+  "tarih": "2026-12-23T19:25:00+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 3
  },
  {
   "baslik": "Google'dan yapay zeka saldırılarını önleyen yeni güvenlik teknolojisi",
   "link": "https://www.donanimhaber.com/google-yapay-zeka-saldirilarini-gerceklesmeden-engelliyor--214573",
   "kaynak": "Donanım Haber",
-  "tarih": "2026-12-23T19:18:00+00:00"
+  "tarih": "2026-12-23T19:18:00+00:00",
+  "ilgili": true,
+  "kategori": "yapay-zeka",
+  "puan": 3
  },
  {
   "baslik": "İzmir'den Ankara'ya nöbet sürüyor... Smart Solar ve VOLVAC işçileri iki haftadır Bakanlık önünde",
   "link": "https://www.izgazete.net/izmirden-ankaraya-nobet-suruyor-smart-solar-ve-volvac-iscileri-iki-haftadir-bakanlik-onunde",
   "kaynak": "İz Gazete",
-  "tarih": "2026-12-23T18:44:00+00:00"
+  "tarih": "2026-12-23T18:44:00+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 3
  },
  {
   "baslik": "İzmir'de ihracatın tasarım hamlesi: Kağıt ve ambalaj sektörünün yenilikçi tasarımları ödüllendirildi",
   "link": "https://www.izgazete.net/izmirde-ihracatin-tasarim-hamlesi-kagit-ve-ambalaj-sektorunun-yenilikci-tasarimlari-odullendirildi",
   "kaynak": "İz Gazete",
-  "tarih": "2026-12-23T18:23:00+00:00"
+  "tarih": "2026-12-23T18:23:00+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 3
  },
  {
   "baslik": "Aydın'da ev yangını: 4 kişi hastaneye kaldırıldı",
   "link": "https://www.izgazete.net/aydinda-ev-yangini-4-kisi-hastaneye-kaldirildi",
   "kaynak": "İz Gazete",
-  "tarih": "2026-12-23T17:52:00+00:00"
+  "tarih": "2026-12-23T17:52:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Sam Altman felakete mi hazırlanıyor? Yeni evine sığınak kurdurması dikkat çeki",
   "link": "https://www.donanimhaber.com/sam-altman-felaket-icin-hazirlik-yapiyor-olabilir--214569",
   "kaynak": "Donanım Haber",
-  "tarih": "2026-12-23T17:50:00+00:00"
+  "tarih": "2026-12-23T17:50:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 1
  },
  {
   "baslik": "Özgener'den asgari ücrette enflasyon vurgusu: Fiyat istikrarı sağlanmalı",
   "link": "https://www.izgazete.net/ozgenerden-asgari-ucrette-enflasyon-vurgusu-fiyat-istikrari-saglanmali",
   "kaynak": "İz Gazete",
-  "tarih": "2026-12-23T17:14:00+00:00"
+  "tarih": "2026-12-23T17:14:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
  },
  {
   "baslik": "Cognition, yapay zeka yazılım geliştiricisi Devin’i iPhone ve iPad’e taşıdı",
   "link": "https://egirisim.com/2026/12/23/cognition-yapay-zeka-yazilim-gelistiricisi-devini-iphone-ve-ipade-tasidi/",
   "kaynak": "Egirişim",
-  "tarih": "2026-12-23T17:07:11+00:00"
+  "tarih": "2026-12-23T17:07:11+00:00",
+  "ilgili": true,
+  "kategori": "yapay-zeka",
+  "puan": 3
  },
  {
   "baslik": "LG'den %140 daha parlak OLED panel: Üretimde yapay zeka devrede!",
   "link": "https://www.donanimhaber.com/lg-yuzde-140-daha-parlak-yeni-nesil-97-inc-oled-panelini-tanitti--214566",
   "kaynak": "Donanım Haber",
-  "tarih": "2026-12-23T16:44:00+00:00"
+  "tarih": "2026-12-23T16:44:00+00:00",
+  "ilgili": true,
+  "kategori": "yapay-zeka",
+  "puan": 3
  },
  {
   "baslik": "Muğla'da Figen Çoban yakılarak katledilmişti! O davada şaşırtan karar...",
@@ -3183,51 +3840,6 @@
   "tarih": "2026-12-17T11:05:34+00:00",
   "ilgili": false,
   "kategori": "kurucu",
-  "puan": 1
- },
- {
-  "baslik": "Yeni nesil medya girişimi Heepimiz, 10 melek yatırımcı ile ilk turunu tamamladı",
-  "link": "https://egirisim.com/2026/12/17/yeni-nesil-medya-girisimi-heepimiz-10-melek-yatirimci-ile-ilk-turunu-tamamladi/",
-  "kaynak": "Egirişim",
-  "tarih": "2026-12-17T10:17:16+00:00",
-  "ilgili": true,
-  "kategori": "yatirim",
-  "puan": 4
- },
- {
-  "baslik": "Y Combinator, 2026 yılının en değerli 100 girişimini açıkladı",
-  "link": "https://egirisim.com/2026/12/17/y-combinator-2026-yilinin-en-degerli-100-girisimini-acikladi/",
-  "kaynak": "Egirişim",
-  "tarih": "2026-12-17T08:44:37+00:00",
-  "ilgili": true,
-  "kategori": "yatirim",
-  "puan": 3
- },
- {
-  "baslik": "Metal sanayisinde toparlanma kesintiye uğradı, birim fiyatlar yatay seyretti",
-  "link": "https://www.ekonomim.com/sektorler/metal-sanayisinde-toparlanma-kesintiye-ugradi-birim-fiyatlar-yatay-seyretti-haberi-938132",
-  "kaynak": "Ekonomim",
-  "tarih": "2026-12-17T08:28:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 2
- },
- {
-  "baslik": "Databricks, 236 milyar dolar değerleme üzerinden 4 milyar dolar yatırım aldı",
-  "link": "https://webrazzi.com/2026/12/17/databricks-236-milyar-dolar-degerleme-uzerinden-4-milyar-dolar-yatirim-aldi/",
-  "kaynak": "Webrazzi",
-  "tarih": "2026-12-17T08:00:00+00:00",
-  "ilgili": true,
-  "kategori": "yatirim",
-  "puan": 4
- },
- {
-  "baslik": "Türk gıda sektörü Avrupa ve Asya’da yeni kapılar açacak",
-  "link": "https://www.ekonomim.com/sektorler/turk-gida-sektoru-avrupa-ve-asyada-yeni-kapilar-acacak-haberi-938110",
-  "kaynak": "Ekonomim",
-  "tarih": "2026-12-17T07:20:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
   "puan": 1
  }
 ]
