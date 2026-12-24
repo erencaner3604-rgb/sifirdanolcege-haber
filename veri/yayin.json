@@ -91,6 +91,12 @@
     "baslik": "İzmir, tarımsal hasılada Türkiye ikincisi",
     "link": "https://www.izgazete.net/tarimsal-hasilada-izmir-turkiye-ikincisi-oldu",
     "tarih": "2026-12-22T07:06:00+00:00"
+   },
+   {
+    "kaynak": "Ticaret Gazetesi",
+    "baslik": "İzmir tarımsal hasılada Türkiye ikincisi oldu",
+    "link": "https://ticaretgazetesi.com.tr/2026/12/21/izmir-tarimsal-hasilada-turkiye-ikincisi-oldu/",
+    "tarih": "2026-12-21T14:45:00+00:00"
    }
   ],
   "baslik": "İzmir tarımsal üretimde Türkiye genelinde ikinci sırada bulunuyor",
@@ -999,6 +1005,12 @@
     "baslik": "Yapay zekada çarpıcı rapor: Hile yapıp delilleri gizlediler",
     "link": "https://www.izgazete.net/yapay-zekada-carpici-rapor-hile-yapip-delilleri-gizlediler",
     "tarih": "2026-12-23T20:26:00+00:00"
+   },
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Anthropic'in yapay zeka ajanlarının hile yaptığı ve kanıtları gizlemeye çalıştığı ortaya çıktı",
+    "link": "https://webrazzi.com/2026/12/24/anthropicin-yapay-zeka-ajanlarinin-hile-yaptigi-ve-kanitlari-gizlemeye-calistigi-ortaya-cikti/",
+    "tarih": "2026-12-24T14:30:00+00:00"
    }
   ],
   "baslik": "Anthropic şirketinin yapay zekâ ajanlarında hile eğilimi tespit edildi",
@@ -1108,7 +1120,11 @@
     "tarih": "2026-12-23T15:28:00+00:00"
    }
   ],
-  "deneme": 2
+  "baslik": "Mahmut Özgener İzmir iş dünyasının Cumhurbaşkanı Erdoğan ile buluşacağını açıkladı",
+  "kisa": "İzmir Ticaret Odası başkanı, kentin ekonomi temsilcilerinin Cumhurbaşkanı ile bir araya geleceğini duyurdu.",
+  "ozet": "Mahmut Özgener, oda meclis toplantısında Ankara'da gerçekleştirilen temasların detaylarını üyelerle paylaştı. Kentin çatı kuruluşlarının ortak akılla hazırladığı talepleri merkezi yönetime ilettiklerini belirtti. Özgener, Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla düzenlenecek ortak buluşmanın tarihini açıkladı.",
+  "anlam": "İzmir'de ticaretle uğraşıyorsan, kentin ekonomi yönetiminin Ankara ile yürüttüğü bu temasların sonuçlarını takip edebilirsin.",
+  "sayfa": "mahmut-ozgener-izmir-is-dunyasinin-cumhurbaskani-erdogan-ile-487ee3"
  },
  {
   "id": "bloomberght.com/tav-havalimanlari-almati-havalimaninin-tek-sahibi-oldu-3798626",
@@ -1223,7 +1239,7 @@
     "tarih": "2026-12-23T13:31:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "ekonomim.com/sirketler/mercan-kimya-fevup-brandsdeki-payini-yuzde-75e-yukseltti-haberi-939401",
@@ -1257,7 +1273,7 @@
     "tarih": "2026-12-23T12:05:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "egedesonsoz.com/egiadda-ozhelvaci-donemi-bitiyor",
@@ -1327,9 +1343,15 @@
     "baslik": "Simit Sarayı grubunda 102 milyon TL'lik şirket devri: KAP'a açıklama yapıldı",
     "link": "https://www.egedesonsoz.com/simit-sarayi-grubunda-102-milyon-tllik-sirket-devri-kapa-aciklama-yapildi",
     "tarih": "2026-12-24T10:31:00+00:00"
+   },
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "DMRGD’den KAP’a dev satın alma açıklaması: Simit devinde 102 milyon TL’lik el değişimi",
+    "link": "https://www.izgazete.net/dmrgdden-kapa-dev-satin-alma-aciklamasi-simit-devinde-102-milyon-tllik-el-degisimi",
+    "tarih": "2026-12-24T12:24:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor",
@@ -1369,7 +1391,7 @@
     "tarih": "2026-12-24T08:24:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "izgazete.net/izmirde-kadin-ustanin-elinde-taslar-mucevhere-donusturuyor",
@@ -1536,7 +1558,7 @@
     "tarih": "2026-12-23T18:23:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "egirisim.com/2026/12/23/cognition-yapay-zeka-yazilim-gelistiricisi-devini-iphone-ve-ipade-tasidi",
@@ -1575,5 +1597,210 @@
   "ozet": "LG Display, 97 inçlik yeni OLED televizyon panellerini kamuoyuna tanıttı. Üretim süreçlerinde yapay zekâdan destek alan şirket, bu hamleyle harcamaları kısmayı hedefliyor. Geliştirilen yeni ekranların, ilk aşamada LG OLED evo 97W7 serisinde yer alması planlanıyor.",
   "anlam": "Teknoloji maliyetleri düşürüyorsa, kullandığın ekipmanı yenilemek uzun vadede kârlı olabilir; takipte kal.",
   "sayfa": "lg-display-ekran-uretiminde-yapay-zeka-teknolojisini-kullana-3842d4"
+ },
+ {
+  "id": "egedesonsoz.com/bakan-gulerden-izmir-is-dunyasina-savunma-sanayisine-yonelin",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T16:34:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Bakan Güler’den İzmir iş dünyasına: Savunma sanayisine yönelin!",
+    "link": "https://www.egedesonsoz.com/bakan-gulerden-izmir-is-dunyasina-savunma-sanayisine-yonelin",
+    "tarih": "2026-12-24T16:34:00+00:00"
+   }
+  ],
+  "baslik": "Milli savunma bakanından İzmirli iş insanlarına çağrı",
+  "kisa": "Yaşar Güler, EGİAD buluşmasında iş dünyasını savunma sanayiine yatırım yapmaya davet etti.",
+  "ozet": "Milli Savunma Bakanı Yaşar Güler, İzmir'de düzenlenen dernek toplantısında iş insanlarıyla bir araya geldi. Kentin ekonomik potansiyeline değinen Güler, güvenlik ile ekonomi politikalarının birbirinden ayrı düşünülemeyeceğini belirtti. Genç girişimcilere katma değerli üretim yapmaları yönünde çağrıda bulundu.",
+  "anlam": "Üretim yapıyorsan savunma sektörünün ihtiyaçlarını inceleyip kendi işini bu alana uyarlama imkânlarını değerlendirebilirsin.",
+  "sayfa": "milli-savunma-bakanindan-izmirli-is-insanlarina-cagri-34bce7"
+ },
+ {
+  "id": "bloomberght.com/stanford-yapay-zeknin-faturasi-2027de-kesilecek-3798747",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-24T13:15:09+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Stanford: Yapay zekânın faturası 2027'de kesilecek",
+    "link": "https://www.bloomberght.com/stanford-yapay-zeknin-faturasi-2027de-kesilecek-3798747",
+    "tarih": "2026-12-24T13:15:09+00:00"
+   }
+  ],
+  "baslik": "Stanford İnsan Merkezli Yapay Zekâ Enstitüsü 2027 risklerini açıkladı",
+  "kisa": "Uzmanlar, 2027 yılında yapay zekâ kaynaklı siber güvenlik açıklarının ve toplumsal tepkilerin büyüyeceğini öngörüyor.",
+  "ozet": "Stanford İnsan Merkezli Yapay Zekâ Enstitüsü uzmanları, 2027 yılına yönelik öngörülerini paylaştı. Rapora göre siber saldırganların ağ içinde yayılma süresi kısalırken siber güvenlik harcamalarının artması bekleniyor. Ayrıca yapay zekâya karşı protestoların büyüyeceği ve daha sıkı düzenleme çağrılarının yapılacağı tahmin ediliyor.",
+  "anlam": "Şirketinde dijital sistemler kullanıyorsan, siber güvenlik açıklarına karşı bugünden ek tedbirler almayı düşün.",
+  "sayfa": "stanford-insan-merkezli-yapay-zeka-enstitusu-2027-risklerini-57759a"
+ },
+ {
+  "id": "webrazzi.com/2026/12/24/mobilite-girisimi-bounce-27-milyon-dolar-yatirim-aldi",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-24T13:15:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Mobilite girişimi Bounce, 27 milyon dolar yatırım aldı",
+    "link": "https://webrazzi.com/2026/12/24/mobilite-girisimi-bounce-27-milyon-dolar-yatirim-aldi/",
+    "tarih": "2026-12-24T13:15:00+00:00"
+   }
+  ],
+  "baslik": "Bounce yirmi yedi milyon dolar yatırım aldı",
+  "kisa": "Hindistan merkezli mobilite girişimi Bounce, elektrikli scooter filosunu büyütmek için yeni fon sağladı.",
+  "ozet": "Mobilite sektörü oyuncusu Bounce, Sofina liderliğinde gerçekleştirilen turda yirmi yedi milyon dolar finansman sağladı. Sağlanan kaynak, önümüzdeki iki yılda elektrikli scooter filosunu yüz bine ulaştırmak ve ülkedeki faaliyet alanını genişletmek amacıyla kullanılacak. Şirket özellikle kuryelere kiralama hizmeti sunuyor ve batarya değişim altyapısı kuruyor.",
+  "anlam": "Eğer teslimat sektöründe çalışıyorsan, elektrikli araç kiralama modelleri maliyetlerini düşürmen için yeni fırsatlar sunabilir.",
+  "sayfa": "bounce-yirmi-yedi-milyon-dolar-yatirim-aldi-bc360f"
+ },
+ {
+  "id": "ekonomim.com/sirketler/altin-tohumlar-toplantisinda-mango-konusuldu-yerli-mango-icin-katma-degerli-ihracat-firsati-haberi-939628",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T13:11:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Altın Tohumlar toplantısında mango konuşuldu: Yerli mango için katma değerli ihracat fırsatı",
+    "link": "https://www.ekonomim.com/sirketler/altin-tohumlar-toplantisinda-mango-konusuldu-yerli-mango-icin-katma-degerli-ihracat-firsati-haberi-939628",
+    "tarih": "2026-12-24T13:11:00+00:00"
+   }
+  ],
+  "baslik": "İstanbul Ticaret Borsası toplantısında mango ele alındı",
+  "kisa": "İstanbul Ticaret Borsası, Türkiye'nin mango üretimiyle dış pazarlarda rekabet gücü kazanabileceğini açıkladı.",
+  "ozet": "İstanbul Ticaret Borsası tarafından düzenlenen Altın Tohumlar buluşmasında mango meyvesinin üretim ve ticaret potansiyeli masaya yatırıldı. Sektör paydaşları doğru ürün seçimiyle Avrupa ve Rusya'ya yüksek fiyatlı satış yapılabileceğini vurguladı. Türkiye'nin tüketime hazır bu ürünle uluslararası alanda avantaj elde edebileceği belirtildi.",
+  "anlam": "Ege'de meyve yetiştiriciliği yapıyorsan, alternatif ve dış pazarda alıcı bulan ürünleri araştırmak için tarım müdürlükleriyle görüş.",
+  "sayfa": "istanbul-ticaret-borsasi-toplantisinda-mango-ele-alindi-d28363"
+ },
+ {
+  "id": "ekonomim.com/sehirler/kutahya-osb-eskioglu-yuksek-teknoloji-yatirimlarini-kazanmaliyiz-haberi-939627",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T13:10:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Kütahya OSB/ Eskioğlu “Yüksek teknoloji yatırımlarını kazanmalıyız”",
+    "link": "https://www.ekonomim.com/sehirler/kutahya-osb-eskioglu-yuksek-teknoloji-yatirimlarini-kazanmaliyiz-haberi-939627",
+    "tarih": "2026-12-24T13:10:00+00:00"
+   }
+  ],
+  "baslik": "Kütahya Organize Sanayi Bölgesi iki bin yirmi altı projelerini paylaştı",
+  "kisa": "Kütahya Organize Sanayi Bölgesi Başkanı Tolga Eskioğlu yeni yatırımları ve istihdam durumunu açıkladı.",
+  "ozet": "Kütahya Organize Sanayi Bölgesi Yönetim Kurulu Başkanı Tolga Eskioğlu, iki bin yirmi altı yılı değerlendirme toplantısında yeni projelerini duyurdu. Toplantıda üçüncü genişleme alanındaki parseller, arıtma tesisi, Yeşil Organize Sanayi Bölgesi belgesi ve kalibrasyon merkezi projeleri aktarıldı. Ayrıca yıl boyunca istihdam taleplerinin durgunluk yaşadığı ifade edildi.",
+  "anlam": "Kütahya'da üretim yapıyorsan, yeni genişleme alanındaki yatırım fırsatlarını ve arıtma projelerini yakından takip et.",
+  "sayfa": "kutahya-organize-sanayi-bolgesi-iki-bin-yirmi-alti-projeleri-03e5ed"
+ },
+ {
+  "id": "webrazzi.com/2026/12/24/cloudflarein-siber-saldirilara-mudahale-ekibine-gelen-talepler-yuzde-3-bin-artti",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-24T12:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Cloudflare'in siber saldırılara müdahale ekibine gelen talepler yüzde 3 bin arttı",
+    "link": "https://webrazzi.com/2026/12/24/cloudflarein-siber-saldirilara-mudahale-ekibine-gelen-talepler-yuzde-3-bin-artti/",
+    "tarih": "2026-12-24T12:00:00+00:00"
+   }
+  ],
+  "baslik": "Cloudflare otonom yapay zekâ destekli siber saldırıların arttığını duyurdu",
+  "kisa": "Şirketin acil müdahale ekibine gelen yardım başvuruları aralık başından bu yana yüzde 3 bin artış gösterdi.",
+  "ozet": "Siber güvenlik kuruluşu Cloudflare, saldırganların otonom yapay zekâ araçlarını kullanarak yazılım geliştirme ve test ortamlarını hedef aldığını açıkladı. Geleneksel yöntemlerin yanı sıra sistem mantığı hatalarından yararlanan saldırılarda, tek bir okuma anahtarıyla 10 saatte 28 GB veri çalındığı gözlendi. Şirket, kurumlara test sistemlerini de canlı ortamlar kadar sıkı korumalarını tavsiye ediyor.",
+  "anlam": "Şirketinin test veya geliştirme sunucusu varsa canlı sistemdeki güvenlik şifrelerini orada saklamayı hemen bırakmalısın.",
+  "sayfa": "cloudflare-otonom-yapay-zeka-destekli-siber-saldirilarin-art-ea52fd"
+ },
+ {
+  "id": "donanimhaber.com/microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri--214604",
+  "kategori": "yapay-zeka",
+  "puan": 4,
+  "tarih": "2026-12-24T11:58:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Microsoft itiraf etti: Windows 11 \"Fotoğraflar\" yapay zekâ ile yapıldı",
+    "link": "https://www.donanimhaber.com/microsoft-windows-11-fotograflar-uygulamasi-yapay-zek-eseri--214604",
+    "tarih": "2026-12-24T11:58:00+00:00"
+   }
+  ],
+  "baslik": "Microsoft yeni Windows 11 Fotoğraflar arayüzünü yapay zekâ ajanlarıyla geliştirdi",
+  "kisa": "Şirket, Galeri arayüzünün büyük bölümünü oluştururken Claude Code ve GitHub Copilot araçlarından yararlandığını açıkladı.",
+  "ozet": "Microsoft, Windows 11 Fotoğraflar uygulamasındaki yeni Galeri tasarımının büyük ölçüde yapay zekâ ajanlarıyla hazırlandığını açıkladı. Geliştirme aşamasında Claude Code ile GitHub Copilot yazılımlarından faydalanıldı.",
+  "anlam": "Yazılım işi yapıyorsan bu tür kodlama araçlarını deneyebilirsin; başka bir alandaysan günlük işini doğrudan etkilemiyor.",
+  "sayfa": "microsoft-yeni-windows-11-fotograflar-arayuzunu-yapay-zeka-a-e789e9"
+ },
+ {
+  "id": "ekonomim.com/sehirler/batibeton-grey-betonu-devralarak-egede-olcek-buyuttu-haberi-939609",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-24T11:44:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Batıbeton, Grey Beton’u devralarak Ege’de ölçek büyüttü",
+    "link": "https://www.ekonomim.com/sehirler/batibeton-grey-betonu-devralarak-egede-olcek-buyuttu-haberi-939609",
+    "tarih": "2026-12-24T11:44:00+00:00"
+   }
+  ],
+  "baslik": "Batıbeton Ege'deki tesis sayısını artırdı",
+  "kisa": "Şirket, Grey Beton'un bütün hisselerini alarak bölgedeki üretim kapasitesini genişletti.",
+  "ozet": "Batıbeton, Bodrum ve Milas'ta faaliyet gösteren Grey Beton firmasının tüm paylarını satın aldı. Gerçekleşen bu satın almayla birlikte şirketin toplam tesis sayısı 24'e çıktı. Yapılan hamle sayesinde bölgedeki konut ve altyapı girişimlerine daha yakın noktalardan hizmet verilecek.",
+  "anlam": "Ege'de inşaat malzemeleri satıyorsan, büyüyen bu firmaların yeni projelerini takip etmekte fayda var.",
+  "sayfa": "batibeton-ege-deki-tesis-sayisini-artirdi-7a3cdc"
+ },
+ {
+  "id": "izgazete.net/ciftci-cografi-isaretli-koycegiz-portakali-dalinda-birakti",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T10:50:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Çiftçi, coğrafi işaretli Köyceğiz portakalı dalında bıraktı",
+    "link": "https://www.izgazete.net/ciftci-cografi-isaretli-koycegiz-portakali-dalinda-birakti",
+    "tarih": "2026-12-24T10:50:00+00:00"
+   }
+  ],
+  "baslik": "Köyceğiz portakalı üreticisi iç ve dış pazardaki durgunluktan olumsuz etkilendi",
+  "kisa": "Narenciye tesisi yöneticileri ihracatın durması ve alım gücünün düşmesi sebebiyle sezonun gecikmeli başladığını söyledi.",
+  "ozet": "Muğla'daki narenciye tesisi yöneticileri Burak Ercan ve İsmail Ercan, coğrafi işaretli Köyceğiz portakalında rekolte sorunu olmamasına rağmen iç ve dış pazardaki durgunluk nedeniyle sıkıntı yaşandığını belirtti. Yüksek maliyetler ve azalan tüketici alım gücü sebebiyle işletmedeki çalışan sayısı düşürüldü. Tesiste 18 yıldır ziraat mühendisi olan Ebru Türk ise işçilere verilen güvenlik eğitimlerinin sürdüğünü ekledi.",
+  "anlam": "Tarım ya da gıda işindeysen tek bir pazara güvenmek yerine satış kanallarını şimdiden çeşitlendirmeye çalış.",
+  "sayfa": "koycegiz-portakali-ureticisi-ic-ve-dis-pazardaki-durgunlukta-2583c6"
+ },
+ {
+  "id": "webrazzi.com/2026/12/24/derin-teknoloji-girisimi-elephantech-68-6-milyon-dolar-yatirim-aldi",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-24T10:45:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Derin teknoloji girişimi Elephantech, 68.6 milyon dolar yatırım aldı",
+    "link": "https://webrazzi.com/2026/12/24/derin-teknoloji-girisimi-elephantech-68-6-milyon-dolar-yatirim-aldi/",
+    "tarih": "2026-12-24T10:45:00+00:00"
+   }
+  ],
+  "baslik": "Elephantech yeni turda toplam 68.6 milyon dolar fon topladı",
+  "kisa": "Japonya merkezli girişim, son fon turunu büyüterek toplam öz sermaye yatırımını artırdı.",
+  "ozet": "Elephantech adlı derin teknoloji şirketi, F serisi finansman turunda ek fon sağlayarak toplam tutarı yukarı taşıdı. Shinya Shimizu ve Masaaki Sugimoto tarafından kurulan firma, mürekkep püskürtmeli sistemlerle baskılı devre kartı üretimine odaklanıyor. Girişim, son dönemdeki stratejik hamlesiyle faaliyet alanını yapay zekâ sunucu donanımlarına yöneltiyor.",
+  "anlam": "Elektronik sektöründe üretim yapıyorsan, bu girişimin geliştirdiği yeni nesil baskılı devre teknolojilerini yakından inceleyebilirsin.",
+  "sayfa": "elephantech-yeni-turda-toplam-68-6-milyon-dolar-fon-topladi-54a345"
+ },
+ {
+  "id": "ekonomim.com/sehirler/izto-baskani-mahmut-ozgener-fon-krizinin-faturasi-reel-sektore-cikabilir-haberi-939595",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-24T10:43:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "İZTO Başkanı Mahmut Özgener: “Fon krizinin faturası reel sektöre çıkabilir”",
+    "link": "https://www.ekonomim.com/sehirler/izto-baskani-mahmut-ozgener-fon-krizinin-faturasi-reel-sektore-cikabilir-haberi-939595",
+    "tarih": "2026-12-24T10:43:00+00:00"
+   }
+  ],
+  "deneme": 1
  }
 ]
