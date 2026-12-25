@@ -218,7 +218,7 @@
  {
   "id": "ekonomim.com/sirketler/gnc-makina-yk-baskani-cetinkaya-turkiyesiz-bir-made-in-europe-avrupanin-sanayi-hedefleriyle-celisiyor-haberi-938871",
   "kategori": "ege",
-  "puan": 3,
+  "puan": 4,
   "tarih": "2026-12-21T11:25:00+00:00",
   "kaynaklar": [
    {
@@ -226,6 +226,12 @@
     "baslik": "GNC Makina YK Başkanı Çetinkaya: “Türkiye’siz bir Made in Europe, Avrupa’nın sanayi hedefleriyle çelişiyor”",
     "link": "https://www.ekonomim.com/sirketler/gnc-makina-yk-baskani-cetinkaya-turkiyesiz-bir-made-in-europe-avrupanin-sanayi-hedefleriyle-celisiyor-haberi-938871",
     "tarih": "2026-12-21T11:25:00+00:00"
+   },
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Birinci, Made in Europe dışında kalmanın yatırım risklerini artırdığını belirtti",
+    "link": "https://www.ekonomim.com/sehirler/birinci-made-in-europe-disinda-kalmanin-yatirim-risklerini-artirdigini-belirtti-haberi-939718",
+    "tarih": "2026-12-25T05:51:00+00:00"
    }
   ],
   "baslik": "GNC Makina başkanı Avrupa'nın Türkiye ile olan sanayi bağını savundu",
@@ -1118,6 +1124,12 @@
     "baslik": "İzmir iş dünyası Erdoğan’la buluşacak: Özgener tarih verdi!",
     "link": "https://www.egedesonsoz.com/izmirin-ekonomi-gundemi-ankaraya-tasindi-ozgenerden-merkezi-yonetim-destegi-vurgusu",
     "tarih": "2026-12-23T15:28:00+00:00"
+   },
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Başkan Erdoğan İzmir’e kapsamlı yatırımlarla geliyor! Çeşme otoyolu ücretsiz",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/25/baskan-erdogan-izmire-kapsamli-yatirimlarla-geliyor-cesme-otoyolu-ucretsiz",
+    "tarih": "2026-12-25T06:02:58+00:00"
    }
   ],
   "baslik": "Mahmut Özgener İzmir iş dünyasının Cumhurbaşkanı Erdoğan ile buluşacağını açıkladı",
@@ -1351,7 +1363,7 @@
     "tarih": "2026-12-24T12:24:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "webrazzi.com/2026/12/24/palo-alto-networks-yapay-zeka-destekli-siber-guvenlik-girisimi-terra-security-yi-satin-aliyor",
@@ -1370,6 +1382,12 @@
     "baslik": "Palo Alto Networks, yapay zeka girişimi Terra Security’yi 550 milyon dolara satın alıyor",
     "link": "https://egirisim.com/2026/12/24/palo-alto-networks-yapay-zeka-girisimi-terra-securityyi-550-milyon-dolara-satin-aliyor/",
     "tarih": "2026-12-24T09:06:00+00:00"
+   },
+   {
+    "kaynak": "StartupX",
+    "baslik": "Palo Alto Networks’ten Terra Security’ye 550 Milyon Dolarlık Satın Alma Hamlesi",
+    "link": "https://startupx.com.tr/palo-alto-networksten-terra-securityye-550-milyon-dolarlik-satin-alma-hamlesi",
+    "tarih": "2026-12-25T08:13:21+00:00"
    }
   ],
   "baslik": "Palo Alto Networks siber güvenlik odaklı Terra Security'yi bünyesine katıyor",
@@ -1381,7 +1399,7 @@
  {
   "id": "dunya.com/sirketler/garanti-bbva-leasing-ve-ifcden-250-milyon-euroluk-finansman-hamlesi-kadin-girisimcilere-ozel-destek-haberi-852075",
   "kategori": "yatirim",
-  "puan": 3,
+  "puan": 4,
   "tarih": "2026-12-24T08:24:00+00:00",
   "kaynaklar": [
    {
@@ -1389,9 +1407,15 @@
     "baslik": "Garanti BBVA Leasing ve IFC’den 250 milyon euroluk finansman hamlesi: Kadın girişimcilere özel destek",
     "link": "https://www.dunya.com/sirketler/garanti-bbva-leasing-ve-ifcden-250-milyon-euroluk-finansman-hamlesi-kadin-girisimcilere-ozel-destek-haberi-852075",
     "tarih": "2026-12-24T08:24:00+00:00"
+   },
+   {
+    "kaynak": "Dünya",
+    "baslik": "Garanti BBVA’dan kadın teknoloji girişimcilerine özel destek: Başvurular başladı",
+    "link": "https://www.dunya.com/sirketler/garanti-bbvadan-kadin-teknoloji-girisimcilerine-ozel-destek-basvurular-basladi-haberi-852201",
+    "tarih": "2026-12-25T09:21:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "izgazete.net/izmirde-kadin-ustanin-elinde-taslar-mucevhere-donusturuyor",
@@ -1404,6 +1428,12 @@
     "baslik": "İzmir'de kadın ustanın elinde taşlar mücevhere dönüştürüyor",
     "link": "https://www.izgazete.net/izmirde-kadin-ustanin-elinde-taslar-mucevhere-donusturuyor",
     "tarih": "2026-12-24T07:38:00+00:00"
+   },
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir'de tek makineyle başladı grandmaster oldu",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/25/izmirde-tek-makineyle-basladi-grandmaster-oldu",
+    "tarih": "2026-12-25T03:50:17+00:00"
    }
   ],
   "baslik": "Gülay Atıcı Ertan faset kesim sanatında uluslararası başarılara ulaşıyor",
@@ -1558,7 +1588,7 @@
     "tarih": "2026-12-23T18:23:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "egirisim.com/2026/12/23/cognition-yapay-zeka-yazilim-gelistiricisi-devini-iphone-ve-ipade-tasidi",
@@ -1601,7 +1631,7 @@
  {
   "id": "egedesonsoz.com/bakan-gulerden-izmir-is-dunyasina-savunma-sanayisine-yonelin",
   "kategori": "ege",
-  "puan": 3,
+  "puan": 4,
   "tarih": "2026-12-24T16:34:00+00:00",
   "kaynaklar": [
    {
@@ -1609,6 +1639,18 @@
     "baslik": "Bakan Güler’den İzmir iş dünyasına: Savunma sanayisine yönelin!",
     "link": "https://www.egedesonsoz.com/bakan-gulerden-izmir-is-dunyasina-savunma-sanayisine-yonelin",
     "tarih": "2026-12-24T16:34:00+00:00"
+   },
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "İzmir savunma sanayisinden daha fazla pay almak istiyor",
+    "link": "https://www.ekonomim.com/sehirler/izmir-savunma-sanayisinden-daha-fazla-pay-almak-istiyor-haberi-939791",
+    "tarih": "2026-12-25T08:54:00+00:00"
+   },
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Milli Savunma Bakanı Güler’de İzmir iş dünyasına savunma sanayisi için çağrı",
+    "link": "https://www.izgazete.net/milli-savunma-bakani-gulerde-izmir-is-dunyasina-savunma-sanayisi-icin-cagri",
+    "tarih": "2026-12-24T19:59:00+00:00"
    }
   ],
   "baslik": "Milli savunma bakanından İzmirli iş insanlarına çağrı",
@@ -1704,6 +1746,12 @@
     "baslik": "Cloudflare'in siber saldırılara müdahale ekibine gelen talepler yüzde 3 bin arttı",
     "link": "https://webrazzi.com/2026/12/24/cloudflarein-siber-saldirilara-mudahale-ekibine-gelen-talepler-yuzde-3-bin-artti/",
     "tarih": "2026-12-24T12:00:00+00:00"
+   },
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Cloudflare, yapay zeka destekli siber saldırılarda rekor artış bildirdi",
+    "link": "https://www.donanimhaber.com/cloudflare-ai-destekli-siber-saldirilarda-rekor-artis-yasaniyor--214627",
+    "tarih": "2026-12-25T07:01:15+00:00"
    }
   ],
   "baslik": "Cloudflare otonom yapay zekâ destekli siber saldırıların arttığını duyurdu",
@@ -1801,6 +1849,562 @@
     "tarih": "2026-12-24T10:43:00+00:00"
    }
   ],
+  "baslik": "İzmir Ticaret Odası Başkanı Mahmut Özgener fon piyasasındaki risklere dikkat çekti",
+  "kisa": "Yatırım fonlarındaki hareketliliğin reel ekonomiyi ve şirketlerin nakit yapısını sarsabileceği ifade ediliyor.",
+  "ozet": "Mahmut Özgener, fon piyasasında beliren sıkıntıların piyasalara olan güveni zedeleyebileceği konusunda uyarılarda bulundu. Bu durumun finansman maliyetlerini artırarak iş dünyasının nakit dengesini bozabileceğini savundu. Denetim süreçlerinin önemini vurgulayan Özgener, güvenin tazelenmesi gerektiğini belirtti. Söz konusu krizin reel sektör üzerindeki etkisi yakından takip ediliyor.",
+  "anlam": "Piyasalarda dalgalanma varken nakit akışını sıkı tut ve gereksiz risklerden kaçınarak öz kaynaklarını korumaya çalış.",
+  "sayfa": "izmir-ticaret-odasi-baskani-mahmut-ozgener-fon-piyasasindaki-05245b"
+ },
+ {
+  "id": "ekonomim.com/sirketler/kuresel-tutun-devine-385-milyar-dolarlik-teklif-haberi-939793",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-25T09:16:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Küresel tütün devine 38,5 milyar dolarlık teklif",
+    "link": "https://www.ekonomim.com/sirketler/kuresel-tutun-devine-385-milyar-dolarlik-teklif-haberi-939793",
+    "tarih": "2026-12-25T09:16:00+00:00"
+   }
+  ],
+  "baslik": "Imperial Brands 38,5 milyar dolarlık satın alma teklifine sıcak bakıyor",
+  "kisa": "İngiliz tütün şirketi, Altria ve Japan Tobacco'nun ortak teklifini resmileşmesi halinde hissedarlara tavsiye edebilir.",
+  "ozet": "İngiliz tütün şirketi Imperial Brands, ABD'li Altria ile Japon Japan Tobacco'nun ortaklaşa yaptığı hisse başına 40 sterlinlik satın alma teklifini olumlu karşıladı. Daha önce dört teklifi reddeden yönetim, teklifin resmiyet kazanması durumunda hissedarlara kabul çağrısı yapabileceğini bildirdi. Yaklaşık 38,5 milyar dolar değerindeki anlaşma için taraflara 15 Ocak 2027 tarihine kadar süre tanındı.",
+  "anlam": "Küresel tütün pazarındaki bu dev birleşme seni doğrudan ilgilendirmiyorsa işine odaklanmaya devam et.",
+  "sayfa": "imperial-brands-38-5-milyar-dolarlik-satin-alma-teklifine-si-6f9fa9"
+ },
+ {
+  "id": "ekonomim.com/sektorler/maden-sektorunden-iki-kritik-duzenleme-talebi-haberi-939781",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T08:37:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Maden sektöründen iki kritik düzenleme talebi",
+    "link": "https://www.ekonomim.com/sektorler/maden-sektorunden-iki-kritik-duzenleme-talebi-haberi-939781",
+    "tarih": "2026-12-25T08:37:00+00:00"
+   }
+  ],
+  "baslik": "Maden Sektör Kurulu'ndan orman bedelleri ve ceza sistemi için değişim talebi",
+  "kisa": "Kurul, madencilik faaliyetlerinin önündeki engelleri kaldırmak amacıyla Tarım ve Orman Bakanlığı ile çözüm görüşmesi yaptı.",
+  "ozet": "Maden Sektör Kurulu, işletmelerin üretim süreçlerini kısıtlayan sorunları Bakanlığa bildirdi. Faaliyet gösterilmeyen sahalardaki orman kullanım ödemelerinin yeniden düzenlenmesini istediler. Ayrıca teknik hatalarda hapis cezası yerine alternatif yöntemlerin benimsenmesini talep ettiler.",
+  "anlam": "Eğer maden sahası kiralıyorsan, bu düzenleme ileride gereksiz ödeme yükünden kurtulmanı sağlayabilir; güncel mevzuatı yakından takip et.",
+  "sayfa": "maden-sektor-kurulu-ndan-orman-bedelleri-ve-ceza-sistemi-ici-f306e3"
+ },
+ {
+  "id": "bloomberght.com/uea-baskani-birol-dan-elektrik-caginda-bakir-vurgusu-3798824",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T08:22:59+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "UEA Başkanı Birol'dan elektrik çağında bakır vurgusu",
+    "link": "https://www.bloomberght.com/uea-baskani-birol-dan-elektrik-caginda-bakir-vurgusu-3798824",
+    "tarih": "2026-12-25T08:22:59+00:00"
+   }
+  ],
+  "baslik": "Fatih Birol elektrik çağında bakırın önemine dikkat çekti",
+  "kisa": "Küresel enerji dönüşümünü değerlendiren Birol, elektrik çağında bakır madeninin kritik bir rol oynayacağını belirtti.",
+  "ozet": "Fatih Birol, kömür ve petrol çağının ardından dünyanın elektrik çağına girdiğini ve bu dönemde bakırın öne çıkacağını söyledi. Bakır madenlerine yeterli yatırım yapılmadığını belirten Birol, hammadde sıkıntısı yaşanabileceğini ifade etti. Türkiye nin enerji güvenliği için elektrifikasyon politikalarını merkeze almasının önemini vurgulayan Birol, ülkenin istikrarlı yapısının bölgesel ticaret için şans olduğunu dile getirdi.",
+  "anlam": "Ege'de imalat ya da metal işleriyle uğraşıyorsan, bakıra olan küresel talebi yakından izlemelisin.",
+  "sayfa": "fatih-birol-elektrik-caginda-bakirin-onemine-dikkat-cekti-7ba207"
+ },
+ {
+  "id": "ekonomim.com/sirketler/apple-teknoloji-devlerini-nasil-geride-birakti-iste-milyar-dolarlik-strateji-haberi-939775",
+  "kategori": "kurucu",
+  "puan": 4,
+  "tarih": "2026-12-25T08:20:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Apple teknoloji devlerini nasıl geride bıraktı? İşte milyar dolarlık strateji",
+    "link": "https://www.ekonomim.com/sirketler/apple-teknoloji-devlerini-nasil-geride-birakti-iste-milyar-dolarlik-strateji-haberi-939775",
+    "tarih": "2026-12-25T08:20:00+00:00"
+   }
+  ],
+  "baslik": "Apple yapay zekâ harcamaları yerine nakit yönetimine odaklandı",
+  "kisa": "Büyük teknoloji şirketleri veri merkezlerine milyarlarca dolar ayırırken Apple yüksek sermaye harcamalarından ve büyük satın almalardan uzak durdu.",
+  "ozet": "Teknoloji sektöründe yapay zekâ yatırımlarının arttığı dönemde rakiplerinden ayrışan Apple, veri merkezlerine milyarlarca dolar harcama yarışına girmedi. Şirket, büyük ölçekli şirket satın almalarından ve yüksek sermaye harcamalarından uzak durmayı seçti. Bunun yerine nakit yönetimine, hisse geri alımlarına ve iç verimliliğe ağırlık verdi.",
+  "anlam": "Amerika'daki bu büyük şirketin kararı işini doğrudan etkilemez ama herkes harcama yarışındayken kasadaki nakdi korumak da bir seçenektir.",
+  "sayfa": "apple-yapay-zeka-harcamalari-yerine-nakit-yonetimine-odaklan-ab3b24"
+ },
+ {
+  "id": "webrazzi.com/2026/12/25/yerli-mobil-oyun-studyosu-garawell-games-tencent-liderliginde-yatirim-aldi",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-25T08:15:12+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Yerli mobil oyun stüdyosu Garawell Games, Tencent liderliğinde yatırım aldı",
+    "link": "https://webrazzi.com/2026/12/25/yerli-mobil-oyun-studyosu-garawell-games-tencent-liderliginde-yatirim-aldi/",
+    "tarih": "2026-12-25T08:15:12+00:00"
+   }
+  ],
+  "baslik": "Oyun stüdyosu Garawell Games'e Tencent ve Laton Ventures yatırımı",
+  "kisa": "İstanbul merkezli mobil oyun üreticisi Garawell Games, aldığı yeni yatırımla kendi yayıncılık modeline geçiyor.",
+  "ozet": "Garawell Games, Tencent liderliğinde Laton Ventures'ın da katıldığı bir yatırım turunu tamamladı. Başarılı mobil oyunlarıyla dünya çapında 1 milyardan fazla indirmeye ulaşan stüdyo, sağlanan fonu ekibini genişletmek ve oyun yayıncılığı süreçlerini içselleştirmek için kullanacak. Kurucu Nebih Başaran yönetiminde şirket, geliştirdiği oyunları küresel pazarda daha etkili şekilde sunmayı hedefliyor.",
+  "anlam": "Büyümek için dışarıdan ortak alıyorsan, bu kaynağı sadece masraflarını karşılamak için değil, işin yönetimini tamamen ele alabileceğin yeni bir kapasite geliştirmek için kullan.",
+  "sayfa": "oyun-studyosu-garawell-games-e-tencent-ve-laton-ventures-yat-519f2f"
+ },
+ {
+  "id": "startupx.com.tr/bir-kasik-maya-bir-kutu-konserve",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2026-12-25T08:15:08+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "StartupX",
+    "baslik": "Bir Kaşık Maya, Bir Kutu Konserve",
+    "link": "https://startupx.com.tr/bir-kasik-maya-bir-kutu-konserve",
+    "tarih": "2026-12-25T08:15:08+00:00"
+   }
+  ],
+  "baslik": "Girişimcilikte risk ve başarısızlık ölçütü",
+  "kisa": "Girişimcilik dünyasında deneme yanılma süreci ve risk almanın maliyeti üzerine değerlendirmeler.",
+  "ozet": "Hoca nın göle maya çalması fıkrasından yola çıkarak girişimcilikte risk almanın sınırları ele alınıyor. Bir fikri test ederken kaybedilecek bedelin küçük tutulmasının akıllıca olduğu vurgulanıyor. Sürekli aynı hatayı tekrarlamanın inatçılık olduğu ve girişimcilerin geçmiş deneyimlerden ders çıkararak yön değiştirmesi gerektiği belirtiliyor.",
+  "anlam": "Yeni bir işe girişirken tüm paranı tek seferde harcama, önce küçük bütçeyle test et.",
+  "sayfa": "girisimcilikte-risk-ve-basarisizlik-olcutu-bab318"
+ },
+ {
+  "id": "izgazete.net/izmirde-kirsal-yatirimlara-52-milyon-euro-hibe-destegi",
+  "kategori": "yatirim",
+  "puan": 5,
+  "tarih": "2026-12-25T08:08:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "İzmir’de kırsal yatırımlara 52 milyon euro hibe desteği…",
+    "link": "https://www.izgazete.net/izmirde-kirsal-yatirimlara-52-milyon-euro-hibe-destegi",
+    "tarih": "2026-12-25T08:08:00+00:00"
+   }
+  ],
+  "baslik": "Tarım ve Kırsal Kalkınmayı Destekleme Kurumu'ndan tarımsal yatırımlara 52 milyon euro kaynak",
+  "kisa": "IPARD III kapsamında düzenlenecek yeni destek programıyla kırsal alanda pek çok alana finansman sağlanması planlanıyor.",
+  "ozet": "Tarım ve Kırsal Kalkınmayı Destekleme Kurumu, kırsal faaliyetleri çeşitlendirmek amacıyla 52 milyon euroluk hibe paketini duyurdu. Bitkisel üretimden yenilenebilir enerjiye kadar uzanan çeşitli alanlarda, proje bedelinin büyük bir kısmı geri ödemesiz destekle karşılanacak. Başvuruların 2027 yılının başında alınacağı program, üreticilerin maliyetlerini düşürerek bölgedeki istihdamı artırmayı hedefliyor.",
+  "anlam": "Bulunduğun bölgede tarım veya üretimle uğraşıyorsan, şartların sana uygun olup olmadığını TKDK'nın duyuruları üzerinden hemen kontrol et.",
+  "sayfa": "tarim-ve-kirsal-kalkinmayi-destekleme-kurumu-ndan-tarimsal-y-8f32db"
+ },
+ {
+  "id": "ekonomim.com/sehirler/besiad-800-milyon-dolarlik-ihracati-yeni-pazarlarla-buyutecek-haberi-939762",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T07:29:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "BESİAD, 800 milyon dolarlık ihracatı yeni pazarlarla büyütecek",
+    "link": "https://www.ekonomim.com/sehirler/besiad-800-milyon-dolarlik-ihracati-yeni-pazarlarla-buyutecek-haberi-939762",
+    "tarih": "2026-12-25T07:29:00+00:00"
+   }
+  ],
+  "baslik": "BESİAD bağlantı elemanları ihracatını yeni pazarlarla yukarı taşıyacak",
+  "kisa": "Bağlantı elemanları üreticileri, 2027 yılına kadar global arenadaki ağlarını genişletmek için iş birliği hamleleri yapacak.",
+  "ozet": "Bağlantı elemanları sektörü yaklaşık 800 milyon dolarlık bir dış satım büyüklüğüne ulaştı. BESİAD, 100’e yakın ülkeye yapılan satışları artırmak için yeni rotalara odaklanacak. Başkan Sinan Topuk, üç yıl içinde firmaların dış pazarlara girişini kolaylaştıracak iş birlikleri kuracaklarını duyurdu.",
+  "anlam": "İhracat yapan bir işletmeysen, BESİAD'ın 2027 hedeflerini inceleyerek ortak lojistik veya pazarlama fırsatlarını değerlendirebilirsin.",
+  "sayfa": "besiad-baglanti-elemanlari-ihracatini-yeni-pazarlarla-yukari-69e662"
+ },
+ {
+  "id": "dunya.com/ekonomi/rusyaya-demir-yolu-ile-meyve-ihracati-haberi-852188",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T07:27:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Rusya'ya demir yolu ile meyve ihracatı",
+    "link": "https://www.dunya.com/ekonomi/rusyaya-demir-yolu-ile-meyve-ihracati-haberi-852188",
+    "tarih": "2026-12-25T07:27:00+00:00"
+   }
+  ],
   "deneme": 1
+ },
+ {
+  "id": "ekonomim.com/sektorler/made-in-europe-kimya-sanayisinin-stratejik-gundemi-oldu-haberi-939758",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T07:22:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Made in Europe, kimya sanayisinin stratejik gündemi oldu",
+    "link": "https://www.ekonomim.com/sektorler/made-in-europe-kimya-sanayisinin-stratejik-gundemi-oldu-haberi-939758",
+    "tarih": "2026-12-25T07:22:00+00:00"
+   }
+  ],
+  "baslik": "BUKSİAD Başkanı Duran kimya sektörünün yeni rekabet kurallarına hazır olduğunu belirtti",
+  "kisa": "Dr. Ülker Duran, Avrupa Birliği'nin üretim standartlarının sektörün teknik gücüyle uyumlu olduğunu vurguladı.",
+  "ozet": "Avrupa Birliği’nin benimsediği güncel üretim anlayışı Türk kimya sanayisi gündeminde yer alıyor. BUKSİAD Başkanı Dr. Ülker Duran, sektörün teknolojik birikimi ve tecrübesiyle yeni zorluklara karşı dayanıklı olduğunu ifade etti. İşletmelerin ihracat konusundaki yetkinliklerine dikkat çekti.",
+  "anlam": "Avrupa'ya kimyasal ürün gönderiyorsan, bu yeni üretim yaklaşımını detaylıca öğrenip belgelerini şimdiden buna göre düzenle.",
+  "sayfa": "buksiad-baskani-duran-kimya-sektorunun-yeni-rekabet-kurallar-b41576"
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/25/izmirde-kemeralti-icin-185-milyon-liralik-dev-yatirim-ekipler-24-saat-mesai-yapiyor",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T07:14:12+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir'de Kemeraltı için 185 milyon liralık dev yatırım: Ekipler 24 saat mesai yapıyor",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/25/izmirde-kemeralti-icin-185-milyon-liralik-dev-yatirim-ekipler-24-saat-mesai-yapiyor",
+    "tarih": "2026-12-25T07:14:12+00:00"
+   }
+  ],
+  "baslik": "İzSU tarafından Kemeraltı için başlatılan altyapı çalışması sürüyor",
+  "kisa": "Tarihi çarşıyı su baskınlarından korumak amacıyla yürütülen 185 milyon liralık projede yüzde 35 fiziki ilerleme sağlandı.",
+  "ozet": "İZSU Genel Müdürlüğü, Kemeraltı'nı sağanak yağışlardaki su baskınlarından korumak için 185 milyon liralık altyapı yatırımı başlattı. Toplam 6 bin 519 metre yeni hat döşenmesini içeren projede şimdiye kadar yaklaşık bin 500 metre imalat tamamlandı ve fiziki ilerleme yüzde 35'e ulaştı. Eşrefpaşa Caddesi'nde 24 saat esasına göre süren çalışmalarla, yüksek kesimlerden gelen suların tarihi çarşıya ulaşmadan tahliye edilmesi hedefleniyor.",
+  "anlam": "Eşrefpaşa Caddesi'nde dükkanın varsa bu gece gündüz süren kazı çalışmaları geçici bir hareketlilik getirebilir, müşterilerinle iletişimi koparmamaya dikkat et.",
+  "sayfa": "izsu-tarafindan-kemeralti-icin-baslatilan-altyapi-calismasi-09ad3c"
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/25/izmirin-35-yillik-su-haritasi-ciziliyor-11-ilce-ve-387-mahalleyi-kapsayan-dev-plan",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T06:54:52+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir’in 35 yıllık su haritası çiziliyor! 11 ilçe ve 387 mahalleyi kapsayan dev plan",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/25/izmirin-35-yillik-su-haritasi-ciziliyor-11-ilce-ve-387-mahalleyi-kapsayan-dev-plan",
+    "tarih": "2026-12-25T06:54:52+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "ekonomim.com/sehirler/yesim-grup-70-yilini-once-insan-gelenegiyle-kutladi-haberi-939740",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2026-12-25T06:50:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Yeşim Grup, 70. yılını ‘Önce İnsan’ geleneğiyle kutladı",
+    "link": "https://www.ekonomim.com/sehirler/yesim-grup-70-yilini-once-insan-gelenegiyle-kutladi-haberi-939740",
+    "tarih": "2026-12-25T06:50:00+00:00"
+   }
+  ],
+  "baslik": "Yeşim Grup yetmişinci yaşını toplumsal sorumluluk projeleriyle kutladı",
+  "kisa": "Tekstil üreticisi firma, kuruluş yıl dönümünü hem sosyal destek kampanyalarıyla hem de aldığı ödüllerle taçlandırdı.",
+  "ozet": "Yedi on yılı geride bırakan Yeşim Grup, geleneksel etkinliklerini gerçekleştirdi. Kurum, bir burs fonuna verdiği destekle yardım toplama yarışında birinci oldu. Ayrıca bölgesel bir yarışmada iki farklı dalda başarıya ulaştı.",
+  "anlam": "İşini sadece kâr odaklı yapma; topluma fayda sağladığında markan hem daha çok hatırlanır hem de daha değerli olur.",
+  "sayfa": "yesim-grup-yetmisinci-yasini-toplumsal-sorumluluk-projeleriy-eb7af4"
+ },
+ {
+  "id": "egedesonsoz.com/turistik-ilcede-imar-mesaisi-33-parsel-askida",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T06:39:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Turistik ilçede imar mesaisi: 33 parsel askıda",
+    "link": "https://www.egedesonsoz.com/turistik-ilcede-imar-mesaisi-33-parsel-askida",
+    "tarih": "2026-12-25T06:39:00+00:00"
+   }
+  ],
+  "baslik": "Çeşme Belediyesi Alaçatı Mahallesi'ndeki parselleri askıya çıkardı",
+  "kisa": "Alaçatı'daki 190 bin metrekare büyüklüğündeki 33 parseli kapsayan imar planı bir süre askıda kalacak.",
+  "ozet": "Çeşme Belediyesi, Alaçatı Mahallesi Batarya mevkiindeki 403, 404, 3812 ve 4195 adalarda yer alan toplam 33 parsel için 3194 sayılı İmar Kanunu'nun 18. maddesi kapsamında parselasyon planı hazırladı. Çeşme Belediye Encümeni ile İzmir Büyükşehir Belediye Encümeni tarafından onaylanan 190 bin metrekare büyüklüğündeki planlar, İmar ve Şehircilik Müdürlüğü ilan panosunda ve internet sitesinde bir ay süreyle askıya çıkarıldı. Tarla vasfındaki alanların konut ve ticari olarak işaretlendiği plana itirazların askı süresi içinde yapılması gerekiyor.",
+  "anlam": "Alaçatı'da arsa veya arazin varsa askıdaki imar planlarını kontrol edip mülkiyet durumunu incelemekte fayda var.",
+  "sayfa": "cesme-belediyesi-alacati-mahallesi-ndeki-parselleri-askiya-c-a28550"
+ },
+ {
+  "id": "ekonomim.com/sehirler/aslantas-is-yeri-kiralarinda-stopajin-gecici-olarak-yuzde-10a-dusurulmesini-istiyoruz-haberi-939725",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-25T06:20:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Aslantaş: iş yeri kiralarında stopajın geçici olarak yüzde 10’a düşürülmesini istiyoruz",
+    "link": "https://www.ekonomim.com/sehirler/aslantas-is-yeri-kiralarinda-stopajin-gecici-olarak-yuzde-10a-dusurulmesini-istiyoruz-haberi-939725",
+    "tarih": "2026-12-25T06:20:00+00:00"
+   }
+  ],
+  "baslik": "Gebze Ticaret Odası Başkanı Aslantaş'tan kira stopajı indirimi talebi",
+  "kisa": "Abdurrahman Aslantaş, küçük işletmelerin üzerindeki kira maliyeti baskısının azaltılması gerektiğini vurguladı.",
+  "ozet": "Gebze Ticaret Odası Başkanı Abdurrahman Aslantaş, iş yeri kiralarındaki vergi yükünün hafifletilmesini talep etti. Aslantaş, stopaj kesintisinin yüzde 20 oranından yüzde 10 seviyesine geçici olarak düşürülmesinin KOBİ'lerin rekabetçi gücünü koruyacağını belirtti. Bu adımın, işletmelerin üretime ve yatırıma ayırabilecekleri bütçeyi artıracağı savunuluyor.",
+  "anlam": "Bu gelişme henüz bir kural değişikliği değil; ancak oda temsilcilerinin gündeminde olduğundan kendi sektöründeki benzer talepleri desteklemek için meslek örgütlerinle iletişime geçebilirsin.",
+  "sayfa": "gebze-ticaret-odasi-baskani-aslantas-tan-kira-stopaji-indiri-46ed8a"
+ },
+ {
+  "id": "egedesonsoz.com/bir-sektor-daha-cokmek-uzere",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-25T06:13:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Bir sektör daha çökmek üzere!",
+    "link": "https://www.egedesonsoz.com/bir-sektor-daha-cokmek-uzere",
+    "tarih": "2026-12-25T06:13:00+00:00"
+   }
+  ],
+  "baslik": "Ege Deri ve Deri Mamulleri İhracatçıları Birliği zorlu süreci açıkladı",
+  "kisa": "Sektör temsilcileri artan üretim giderleri ve düşük döviz kuru sebebiyle kârlılığın kaybolduğunu ifade ediyor.",
+  "ozet": "Halil Gündoğdu, sektörün artık para kazanamaz hale geldiğini ve yurt dışına karşı rekabet gücünü yitirdiğini belirtti. Eskiden fazla veren dış ticaret dengesi, ciddi bir açık verir duruma geldi. Yerli üreticiler ise hem dış piyasada zorlanıyor hem de içerde ithal mallarla baş edemiyor. Enflasyon karşısında eriyen kur, sanayiciyi çıkmaza soktu.",
+  "anlam": "İşlerini çevirirken sadece ciroya bakma, cebine kalan net parayı takip et; zararına iş yapıyorsan durup maliyetlerini tekrar gözden geçir.",
+  "sayfa": "ege-deri-ve-deri-mamulleri-ihracatcilari-birligi-zorlu-surec-142582"
+ },
+ {
+  "id": "ekonomim.com/sirketler/balsu-gida-silideki-fabrikasinda-uretime-basladi-haberi-939799",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-25T06:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Balsu Gıda, Şili’deki fabrikasında üretime başladı",
+    "link": "https://www.ekonomim.com/sirketler/balsu-gida-silideki-fabrikasinda-uretime-basladi-haberi-939799",
+    "tarih": "2026-12-25T06:00:00+00:00"
+   }
+  ],
+  "baslik": "Balsu Gıda Şili topraklarında kapasitesini artırıyor",
+  "kisa": "Fındık işleme alanında faaliyet gösteren şirket, Güney Amerika'da kurduğu yeni tesisiyle devreye girdi.",
+  "ozet": "Balsu Gıda, yurt dışı operasyonlarını büyütmek adına Şili'de kurduğu tesisin kapılarını açtı. Şirket, fındık işleme faaliyetleri kapsamında 2027 yılına kadar yıllık 19 bin tonluk bir hacme ulaşmayı planlıyor. Bu büyüme hamlesinin sonucunda firma, toplamda 7,4 milyon dolarlık brüt kâr elde etmeyi hedefliyor.",
+  "anlam": "Yeni bir pazara girerken önce elindeki verileri iyi analiz et ve hedeflerini adım adım planla.",
+  "sayfa": "balsu-gida-sili-topraklarinda-kapasitesini-artiriyor-e5eb0f"
+ },
+ {
+  "id": "egedesonsoz.com/eibden-ihracatcilara-4-milyar-liralik-destek-hedefi",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-25T05:57:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "EİB'den ihracatçılara 4 milyar liralık destek hedefi",
+    "link": "https://www.egedesonsoz.com/eibden-ihracatcilara-4-milyar-liralik-destek-hedefi",
+    "tarih": "2026-12-25T05:57:00+00:00"
+   }
+  ],
+  "baslik": "Ege İhracatçı Birlikleri güncellenen ihracat ve marka desteklerini üyelerine anlattı",
+  "kisa": "Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, 2027 yılında üyelerini 4 milyar TL devlet desteğine ulaştırmayı amaçladıklarını açıkladı.",
+  "ozet": "Ege İhracatçı Birlikleri, 30 Ekim 2026 tarihinde güncellenen Marka ve TURQUALITY® Desteğine İlişkin Genelge kapsamındaki yenilikleri 22 Aralık 2026'da düzenlediği toplantıda anlattı. Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, Ticaret Bakanlığı'nın 2026'da 45 milyar TL olan destek bütçesini 2027'de 65 milyar TL'ye çıkarmayı planladığını belirtti. 2026 yılının 11 aylık diliminde 2,5 milyar TL'yi aşan yardıma aracılık ettiklerini aktaran Öztürk, 2027 hedeflerinin üyelerini 4 milyar TL devlet desteğine ulaştırmak olduğunu söyledi.",
+  "anlam": "Yurt dışına mal satıyorsan üyesi olduğun ihracatçı birliğine danışıp güncellenen devlet destekleri için başvuru takvimini sor.",
+  "sayfa": "ege-ihracatci-birlikleri-guncellenen-ihracat-ve-marka-destek-7dce4d"
+ },
+ {
+  "id": "egedesonsoz.com/hollanda-ve-abdde-sirketleri-var-yarim-asirlik-firma-konkordato-istedi",
+  "kategori": "ege",
+  "puan": 5,
+  "tarih": "2026-12-25T05:52:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Hollanda ve ABD'de şirketleri var: Yarım asırlık firma konkordato istedi!",
+    "link": "https://www.egedesonsoz.com/hollanda-ve-abdde-sirketleri-var-yarim-asirlik-firma-konkordato-istedi",
+    "tarih": "2026-12-25T05:52:00+00:00"
+   }
+  ],
+  "baslik": "Yarım asırlık geçmişe sahip KEBA Otomotiv için konkordato kararı",
+  "kisa": "İzmir merkezli yedek parça üreticisi KEBA Otomotiv ve bağlı şirketleri mahkemeden geçici mühlet aldı.",
+  "ozet": "İzmir'de faaliyet gösteren KEBA Otomotiv ile BDR İç ve Dış Ticaret şirketleri ve Badur ailesi üyeleri hakkında konkordato süreci başlatıldı. Mahkeme, mali durumun incelenmesi adına üç aylık geçici mühlet tanıdı ve süreci takip edecek komiserleri atadı. 1976 yılında kurulan ve küresel piyasalara ürün gönderen otomotiv firmasının geleceği, mart ayındaki duruşmada netleşecek.",
+  "anlam": "Alacaklı olduğun bir firma zora girdiğinde hemen endişelenme, mahkemenin atadığı komiserlerin duyurularını ve alacak bildirim tarihlerini yakından takip et.",
+  "sayfa": "yarim-asirlik-gecmise-sahip-keba-otomotiv-icin-konkordato-ka-1aecac"
+ },
+ {
+  "id": "ekonomim.com/sehirler/posco-assan-tst-160-milyon-dolarlik-ihracat-hedefliyor-haberi-939717",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-25T05:48:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Posco Assan TST, 160 milyon dolarlık ihracat hedefliyor",
+    "link": "https://www.ekonomim.com/sehirler/posco-assan-tst-160-milyon-dolarlik-ihracat-hedefliyor-haberi-939717",
+    "tarih": "2026-12-25T05:48:00+00:00"
+   }
+  ],
+  "baslik": "Posco Assan TST dış satış hedeflerini açıkladı",
+  "kisa": "Kocaeli merkezli şirket, iki yıl sonra ulaşmayı planladığı üretim ve dış satım rakamlarını paylaştı.",
+  "ozet": "Paslanmaz metal sektöründe faaliyet gösteren firma, 2026 sonu için 180 bin tonluk üretim hedefi belirledi. Bu üretimin 70 bin tonluk kısmını yurt dışına satmayı planlayan şirket, 160 milyon dolar gelir elde etmeyi öngörüyor.",
+  "anlam": "Kendi sektöründeki büyük oyuncuların hedef rakamlarını incele; bu senin kendi iş planını daha gerçekçi kurmana yardımcı olabilir.",
+  "sayfa": "posco-assan-tst-dis-satis-hedeflerini-acikladi-70a660"
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2026/12/25/kuru-uzum-tescilinin-yuzde-95i-manisadan",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T03:50:17+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Kuru üzüm tescilinin yüzde 95’i Manisa’dan",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/25/kuru-uzum-tescilinin-yuzde-95i-manisadan",
+    "tarih": "2026-12-25T03:50:17+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/25/izmir-ekonominin-lokomotifi-olacak",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-25T03:50:17+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir ekonominin lokomotifi olacak!",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/25/izmir-ekonominin-lokomotifi-olacak",
+    "tarih": "2026-12-25T03:50:17+00:00"
+   }
+  ],
+  "baslik": "İzmir Ticaret Odası kent ekonomisinin büyüme verilerini paylaştı",
+  "kisa": "Mahmut Özgener, şehrin ulusal ekonomiye sağladığı katkıyı ve dış satımdaki yükselişi değerlendirdi.",
+  "ozet": "Mahmut Özgener, şehrin Türkiye hasılasından yüzde 5,8 pay aldığını aktardı. İzmir, ulusal çapta gerçekleşen büyüme rakamlarına üçüncü en büyük katkıyı sunan şehir oldu. Kentin kasım ayındaki dış satımı geçen seneye kıyasla yüzde 12,3 artış göstererek 1,9 milyar dolara ulaştı.",
+  "anlam": "Şehrindeki büyük meslek kuruluşlarının yıllık raporlarına bak; hangi sektörlerin şehrin ekonomisini sırtladığını anlamak yeni iş fırsatlarını görmeni sağlar.",
+  "sayfa": "izmir-ticaret-odasi-kent-ekonomisinin-buyume-verilerini-payl-0bd360"
+ },
+ {
+  "id": "bloomberght.com/enerji-iletim-yatirimlarinin-aksamamasi-icin-genelge-yayimlandi-3798799",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-24T22:11:38+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
+    "link": "https://www.bloomberght.com/enerji-iletim-yatirimlarinin-aksamamasi-icin-genelge-yayimlandi-3798799",
+    "tarih": "2026-12-24T22:11:38+00:00"
+   }
+  ],
+  "baslik": "Enerji iletim hatları için yeni genelge yayımlandı",
+  "kisa": "Kamu kurumlarının enerji altyapı projelerini geciktirmeden desteklemesi zorunlu kılındı.",
+  "ozet": "Resmi Gazete'de yayımlanan Cumhurbaşkanlığı genelgesi, elektrik ve doğalgaz iletim yatırımlarının hızlanmasını amaçlıyor. TEİAŞ ve BOTAŞ tarafından yürütülen altyapı çalışmalarının aksamaması için tüm kamu birimlerine destek çağrısı yapıldı. Enerji arz güvenliğini artırmayı hedefleyen bu düzenleme, yerel yönetimlerin yatırım süreçlerinde engel oluşturmadan iş birliği yapmasını öngörüyor.",
+  "anlam": "Altyapı projelerinin hızlanması yeni iş alanları yaratabilir, işinle ilgili bir kazı veya çalışma başlarsa hızlıca bilgi al.",
+  "sayfa": "enerji-iletim-hatlari-icin-yeni-genelge-yayimlandi-6b3aa0"
+ },
+ {
+  "id": "egedesonsoz.com/izmirde-16-mahallede-arazi-toplulastirmasi-karari",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T21:09:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmir’de 16 mahallede arazi toplulaştırması kararı!",
+    "link": "https://www.egedesonsoz.com/izmirde-16-mahallede-arazi-toplulastirmasi-karari",
+    "tarih": "2026-12-24T21:09:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "dunya.com/sektorler/emlak/insaatta-yeni-yatirimlar-yon-degistiriyor-fabrikalar-kuculuyor-ticarette-alan-buyuyor-haberi-852128",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T21:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "İnşaatta yeni yatırımlar yön değiştiriyor: Fabrikalar küçülüyor, ticarette ‘alan’ büyüyor",
+    "link": "https://www.dunya.com/sektorler/emlak/insaatta-yeni-yatirimlar-yon-degistiriyor-fabrikalar-kuculuyor-ticarette-alan-buyuyor-haberi-852128",
+    "tarih": "2026-12-24T21:00:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "egedesonsoz.com/izmirli-boya-devinden-satis-karari",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-24T20:40:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmirli boya devinden satış kararı",
+    "link": "https://www.egedesonsoz.com/izmirli-boya-devinden-satis-karari",
+    "tarih": "2026-12-24T20:40:00+00:00"
+   }
+  ],
+  "baslik": "DYO Boya Romanya operasyonunu şirket içi devirle tamamlıyor",
+  "kisa": "İzmirli üretici, on yılı aşkın süredir çalışmayan yurt dışı iştirakindeki paylarını holding şirketine devrediyor.",
+  "ozet": "DYO Boya, Romanya'daki kullanılmayan iştiraki DYO Balkan SRL'deki hisselerini elden çıkardı. Holding çatısı altındaki payların tamamı, Yaşar Dış Ticaret Anonim Şirketi'ne 2 milyon 302 bin 306 TL nakit karşılığında satıldı. Bu işlemle birlikte geçmişte kurulu olan atıl yapı bir düzene sokulmuş oldu.",
+  "anlam": "Uzun zamandır işlevini yitirmiş varlıklarını elinde tutma; temizlik yaparak kaynaklarını daha verimli alanlara odaklayabilirsin.",
+  "sayfa": "dyo-boya-romanya-operasyonunu-sirket-ici-devirle-tamamliyor-844183"
+ },
+ {
+  "id": "izgazete.net/prof-dr-sozbilirden-deprem-uyarisi-izmirdeki-tehlike-40-faylik",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T19:42:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Prof. Dr. Sözbilir’den deprem uyarısı: İzmir’deki tehlike 40 faylık!",
+    "link": "https://www.izgazete.net/prof-dr-sozbilirden-deprem-uyarisi-izmirdeki-tehlike-40-faylik",
+    "tarih": "2026-12-24T19:42:00+00:00"
+   }
+  ],
+  "baslik": "Prof. Dr. Hasan Sözbilir'den İzmir için deprem uyarısı",
+  "kisa": "İzmir'in 40 farklı fay hattı üzerinde bulunduğu ve 2030 yılına kadar dirençli hale getirilmesi gerektiği belirtildi.",
+  "ozet": "Dokuz Eylül Üniversitesi uzmanı Prof. Dr. Hasan Sözbilir, İzmir'in deprem riskinin İstanbul'dan farklı olarak çok sayıda faya bağlı olduğunu açıkladı. Kentin afetlere karşı hazırlanması için kapsamlı bir master planı üzerinde çalışıldığını ifade eden Sözbilir, 2030 yılına kadar dirençli bir şehir hedeflendiğini vurguladı. Altyapıdan yapı stoğuna kadar her alanın denetlendiği süreçte, halkın ve yerel yönetimlerin iş birliği kritik görülüyor.",
+  "anlam": "Deprem riski hayatın bir gerçeği; oturduğun ya da çalıştığın binanın sağlamlığını kontrol ettirip önlem almanı erteleme.",
+  "sayfa": "prof-dr-hasan-sozbilir-den-izmir-icin-deprem-uyarisi-e9f165"
+ },
+ {
+  "id": "egedesonsoz.com/izmirde-11-parti-deprem-icin-ayni-masada-bulustu",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T18:35:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmir’de 11 partinin gündemi deprem: Sözbilir’den kapsamlı dönüşüm çağrısı",
+    "link": "https://www.egedesonsoz.com/izmirde-11-parti-deprem-icin-ayni-masada-bulustu",
+    "tarih": "2026-12-24T18:35:00+00:00"
+   },
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "İzmir deprem masası ikinci kez buluştu, kira yardımının arttırılmasını istedi",
+    "link": "https://www.izgazete.net/izmir-deprem-masasi-ikinci-kez-bulustu-kira-yardiminin-arttirilmasini-istedi",
+    "tarih": "2026-12-24T19:34:00+00:00"
+   }
+  ],
+  "baslik": "İzmirli siyasi temsilciler deprem riskine karşı ortak çözüm masası kurdu",
+  "kisa": "İzmir'de 11 siyasi parti, kentsel dönüşümün hızlanması ve desteklerin artırılması için bir araya geldi.",
+  "ozet": "İzmir'deki 11 farklı siyasi partinin temsilcileri, deprem riski taşıyan binaların dönüşümü için ikinci kez toplandı. Yaklaşık 14 bin bağımsız birimi ilgilendiren süreçte, mevcut kira ve taşınma yardımlarının piyasa koşullarına göre yetersiz olduğu vurgulandı. Katılımcılar, dönüşümün sadece yerel yönetimlerin gücüyle tamamlanamayacağını belirterek merkezi yönetimin sürece dahil olmasını istedi. Ayrıca mahalle ve ilçe ölçeğinde kapsamlı planlamaların şart olduğu dile getirildi.",
+  "anlam": "Eğer bölgedeki dönüşüm sürecinin bir parçasıysan veya bu konuda iş yapıyorsan, yerel gelişmeleri ve merkezi yönetimle yapılacak olası destek görüşmelerini yakından takip etmen yararına olabilir.",
+  "sayfa": "izmirli-siyasi-temsilciler-deprem-riskine-karsi-ortak-cozum-88fb8f"
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/24/ak-parti-genel-sekreteri-inan-izmirde-konustu-secilme-yasini-18e-biz-indirdik",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T19:23:44+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "AK Parti Genel Sekreteri İnan İzmir'de konuştu: Seçilme yaşını 18'e biz indirdik",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/ak-parti-genel-sekreteri-inan-izmirde-konustu-secilme-yasini-18e-biz-indirdik",
+    "tarih": "2026-12-24T19:23:44+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/24/izmirlileri-urkuten-goruntu-mahalle-yolu-catladi-ulasim-durduruldu",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-24T19:23:44+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmirlileri ürküten görüntü! Mahalle yolu çatladı, ulaşım durduruldu",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirlileri-urkuten-goruntu-mahalle-yolu-catladi-ulasim-durduruldu",
+    "tarih": "2026-12-24T19:23:44+00:00"
+   }
+  ],
+  "baslik": "İzmir'in Tire ilçesinde zemin hareketliliği nedeniyle yol ulaşıma kapatıldı",
+  "kisa": "Tire'deki Akçaşehir Mahallesi'nde meydana gelen zemin kayması yolda çatlaklara yol açtı.",
+  "ozet": "İzmir'in Tire ilçesi Akçaşehir Mahallesi'nde zemin hareketliliği sebebiyle yolda ve tarım arazilerinde çatlaklar oluştu. Jandarma ekipleri yolu ulaşıma kapatırken, yetkililer ve akademisyenler bölgede inceleme başlattı. DAUM, olayda deprem bulgusuna rastlanmadığını, kazı çalışmaları ve yağışların zemin kaymasını tetiklemiş olabileceğini bildirdi.",
+  "anlam": "Tire taraflarında arazin veya tarlan varsa, bölgedeki toprak kayması riskine karşı uzman uyarılarına kulak ver.",
+  "sayfa": "izmir-in-tire-ilcesinde-zemin-hareketliligi-nedeniyle-yol-ul-0c920c"
  }
 ]
