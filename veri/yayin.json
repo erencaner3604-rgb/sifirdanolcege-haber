@@ -2032,7 +2032,7 @@
     "tarih": "2026-12-25T07:27:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "ekonomim.com/sektorler/made-in-europe-kimya-sanayisinin-stratejik-gundemi-oldu-haberi-939758",
@@ -2350,7 +2350,7 @@
     "tarih": "2026-12-24T21:00:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "egedesonsoz.com/izmirli-boya-devinden-satis-karari",
@@ -2560,7 +2560,8 @@
     "link": "https://www.dunya.com/ekonomi/yasedden-yatirim-ve-made-in-europe-mesaji-turkiyenin-potansiyeli-daha-yuksek-haberi-852277",
     "tarih": "2026-12-26T09:17:00+00:00"
    }
-  ]
+  ],
+  "deneme": 1
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/26/izsudan-600-milyon-liralik-yatirim-izmirde-40-yillik-hatlar-yenileniyor",
@@ -2593,7 +2594,12 @@
     "link": "https://www.izgazete.net/asgari-ucrette-yeni-model-onerisi-bolgesel-sektorel-ve-enflasyona-endeksli-sistem",
     "tarih": "2026-12-26T07:47:00+00:00"
    }
-  ]
+  ],
+  "baslik": "Yavuz Kurt'tan yeni asgari ücret modeli önerisi",
+  "kisa": "Uzman isim, mevcut komisyon yapısının değişerek bölgesel ve sektörel kriterlerin dikkate alınmasını istedi.",
+  "ozet": "SGK eski il müdürü Yavuz Kurt, asgari ücret belirleme sisteminin köklü bir değişime ihtiyaç duyduğunu belirtti. Tek tip ücret yerine sektörel, mesleki ve aile yüklerini hesaba katan alternatif modelleri savundu. Otomatik enflasyon endekslemesi öneren Kurt, mevcut yapının temsil adaleti açısından sorunlar barındırdığını ifade etti.",
+  "anlam": "Çalışan maaşlarını ve bütçeni planlarken enflasyona endeksli olası yeni sistem değişikliklerini yakından takip etmende fayda var.",
+  "sayfa": "yavuz-kurt-tan-yeni-asgari-ucret-modeli-onerisi-f4a76e"
  },
  {
   "id": "egedesonsoz.com/incirin-ihracat-rotasi-masada",
@@ -2613,7 +2619,8 @@
     "link": "https://www.izgazete.net/kuru-incirde-turkiye-hedefi-her-yil-70-bin-ton-urunu-dunya-pazarina-ulastirmaliyiz",
     "tarih": "2026-12-26T07:34:00+00:00"
    }
-  ]
+  ],
+  "deneme": 1
  },
  {
   "id": "egedesonsoz.com/izmirin-gururu-volt-teknoloji",
@@ -2646,7 +2653,8 @@
     "link": "https://www.egedesonsoz.com/bira-devinin-kapasite-artisi-bakanlik-masasinda",
     "tarih": "2026-12-26T06:38:00+00:00"
    }
-  ]
+  ],
+  "deneme": 1
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/25/izmirde-kentsel-donusum-mujdesi-resmi-gazetede-yayimlandi",
@@ -2703,7 +2711,12 @@
     "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/26/ebso-vakfi-burs-destegini-bine-cikaracak",
     "tarih": "2026-12-26T03:50:22+00:00"
    }
-  ]
+  ],
+  "baslik": "Ebru Abay yönetimindeki Ege Bölgesi Sanayi Odası Vakfı Kadınlar Birliği bin burs hedefliyor",
+  "kisa": "Ege Bölgesi Sanayi Odası Vakfı Kadınlar Birliği, yeni dönemde öğrenci burs sayısını artırmayı amaçlıyor.",
+  "ozet": "Ege Bölgesi Sanayi Odası Vakfı Kadınlar Birliği'nin yeni başkanı Ebru Abay, 2025-2026 döneminde 599 öğrenciye sağlanan desteği bin kişiye ulaştırmayı hedeflediklerini açıkladı. Mustafa Karabağlı ise sanayinin ihtiyaç duyduğu gençleri yetiştirmek için bir enstitü modeli kurmak istediklerini belirtti. Toplantıda ayrıca kırsal okullarla bağların güçlendirileceği ve yeni komisyonlar kurulacağı ifade edildi.",
+  "anlam": "İzmir'de gençlere staj ya da burs desteği veriyorsan bu vakfın yeni dönem projelerini inceleyebilirsin.",
+  "sayfa": "ebru-abay-yonetimindeki-ege-bolgesi-sanayi-odasi-vakfi-kadin-95499d"
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/26/izmir-turkiyenin-silikon-vadisi-olacak",
@@ -2818,5 +2831,58 @@
   "ozet": "Yapay zekâ şirketleri, çevrim içi içeriklerin yetersiz kalması nedeniyle sahaflardan ve kütüphanelerden toplu basılı kitap alımları yapmaya başladı. Anthropic ve Meta gibi firmalar, Project Panama ve Project Vellum projeleri kapsamında milyonlarca kitabı tahribatlı tarama yöntemiyle dijital ortama aktarırken fiziksel kopyaları geri dönüşüme gönderdi. Bu süreç, telif hakları ve bilginin tekelleşmesi endişeleriyle davalara ve tartışmalara yol açtı.",
   "anlam": "Basılı eserlerin bu şekilde toplanması seni doğrudan etkilemiyorsa bu konuda yapabileceğin bir şey yok; haberdar ol yeter.",
   "sayfa": "yapay-zeka-sirketlerinin-kitap-tarama-projeleri-tepki-topluy-e20b4c"
+ },
+ {
+  "id": "egedesonsoz.com/ozgenerden-erdogana-menemen-icin-talep-biz-haziriz-efendim",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-26T15:24:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Özgener’den Erdoğan’a ‘Menemen’ için talep: Biz hazırız efendim!",
+    "link": "https://www.egedesonsoz.com/ozgenerden-erdogana-menemen-icin-talep-biz-haziriz-efendim",
+    "tarih": "2026-12-26T15:24:00+00:00"
+   }
+  ],
+  "baslik": "Mahmut Özgener'den Cumhurbaşkanı Erdoğan'a Menemen yatırımı çağrısı",
+  "kisa": "İzmir Ticaret Odası Başkanı, Menemen'de kurulacak yeni sanayi alanı için destek talebinde bulundu.",
+  "ozet": "İzmir Ticaret Odası Yönetim Kurulu Başkanı Mahmut Özgener, Cumhurbaşkanı Recep Tayyip Erdoğan ile buluşmasında kentin yatırım potansiyelini aktardı. Özgener, Menemen'de planlanan 3 milyon metrekarelik alanın nitelikli üretim merkezine dönüştürülmesi hususunda destek istedi. Merkezi yönetim ile yerel idare uyumunu şans olarak nitelendiren Özgener, iş dünyasının yeni hamlelere hazır olduğunu aktardı.",
+  "anlam": "İzmir'de sanayi veya arsa geliştirme işleriyle uğraşıyorsan, Menemen'deki bu büyük alanın yatırım merkezine dönüşme ihtimalini şimdiden radarında tut.",
+  "sayfa": "mahmut-ozgener-den-cumhurbaskani-erdogan-a-menemen-yatirimi-edeeed"
+ },
+ {
+  "id": "dunya.com/ekonomi/yapay-zekanin-su-ve-elektrik-faturasi-buyuyor-2027-icin-dikkat-ceken-tahmin-haberi-852290",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-26T12:47:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Yapay zekanın su ve elektrik faturası büyüyor: 2027 için dikkat çeken tahmin",
+    "link": "https://www.dunya.com/ekonomi/yapay-zekanin-su-ve-elektrik-faturasi-buyuyor-2027-icin-dikkat-ceken-tahmin-haberi-852290",
+    "tarih": "2026-12-26T12:47:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681",
+  "kategori": "yapay-zeka",
+  "puan": 4,
+  "tarih": "2026-12-26T11:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Dünya kağıt belgelere geri dönüyor: Xerox hisseleri fırladı",
+    "link": "https://www.donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681",
+    "tarih": "2026-12-26T11:00:00+00:00"
+   }
+  ],
+  "baslik": "Siber saldırı korkusu kağıt arşivlemeyi yeniden canlandırdı ve Xerox hisseleri yükseldi",
+  "kisa": "Yapay zekâ tabanlı siber tehditler artınca şirketler dijitalden kağıt belgelere dönmeye başladı.",
+  "ozet": "Yapay zekâ destekli siber saldırıların çoğalmasıyla birlikte işletmeler yeniden kağıt belgelere ve fiziksel arşivleme yöntemlerine yönelmeye başladı. Bu yönelimin ardından Xerox ve HP gibi baskı sektöründeki şirketlerin hisse senetlerinde hızlı bir yükseliş görüldü. Gelişme, siber güvenlik endişelerinin iş yapış biçimlerini ve fiziksel evrak kullanımını doğrudan etkilediğini ortaya koyuyor.",
+  "anlam": "Dijital güvenliğe fazla güveniyorsan önemli evrakların fiziksel bir kopyasını da kasada saklamayı bugün düşün.",
+  "sayfa": "siber-saldiri-korkusu-kagit-arsivlemeyi-yeniden-canlandirdi-570019"
  }
 ]
