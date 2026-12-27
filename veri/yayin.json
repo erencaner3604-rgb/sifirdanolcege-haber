@@ -2561,7 +2561,7 @@
     "tarih": "2026-12-26T09:17:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/26/izsudan-600-milyon-liralik-yatirim-izmirde-40-yillik-hatlar-yenileniyor",
@@ -2620,7 +2620,11 @@
     "tarih": "2026-12-26T07:34:00+00:00"
    }
   ],
-  "deneme": 2
+  "baslik": "Ege Kuru Meyve ve Mamulleri İhracatçıları Birliği kuru incir ihracatını görüştü",
+  "kisa": "Tarım ve Orman Bakanlığı ev sahipliğindeki toplantıda sezonun 137 milyon dolarlık ihracatı ve kalite çalışmaları ele alındı.",
+  "ozet": "Tarım ve Orman Bakanlığı yetkilileri ile Ege Kuru Meyve ve Mamulleri İhracatçıları Birliği Ankara'da kuru inciri görüştü. Birlik Başkanı Yusuf Gabay, 2026/27 sezonunda 21 Aralık'a kadar 24 bin 665 ton ihracatla 137 milyon dolar gelir sağlandığını paylaştı. Önceki sezon 354 milyon dolar kazandıran sektörde yıllık 60-70 bin ton ihracat hedefleniyor. İhracatının yaklaşık yüzde 40'ı Avrupa Birliği ülkelerine yapılan üründe gıda güvenliği, izlenebilirlik ve yurt içi tüketim öne çıkıyor.",
+  "anlam": "Aydın çevresinde incir üretiyor ya da gıda işi yapıyorsan temiz kurutma ve kayıt tutma kurallarını şimdiden gözden geçir.",
+  "sayfa": "ege-kuru-meyve-ve-mamulleri-ihracatcilari-birligi-kuru-incir-8f3b83"
  },
  {
   "id": "egedesonsoz.com/izmirin-gururu-volt-teknoloji",
@@ -2654,7 +2658,7 @@
     "tarih": "2026-12-26T06:38:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/25/izmirde-kentsel-donusum-mujdesi-resmi-gazetede-yayimlandi",
@@ -2864,7 +2868,7 @@
     "tarih": "2026-12-26T12:47:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681",
@@ -2917,7 +2921,7 @@
     "tarih": "2026-12-27T03:50:18+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/27/dijital-izmirim-kart-cok-sevildi",
@@ -2932,7 +2936,7 @@
     "tarih": "2026-12-27T03:50:18+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/27/izmir-turizmi-icin-yeni-bir-hamle",
@@ -3028,5 +3032,45 @@
   "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla düzenlenen İzmir İş Dünyası Toplantısı'nda bölgenin ekonomik potansiyeli ele alındı. İzmir Ticaret Odası, Ege Bölgesi Sanayi Odası, İzmir Ticaret Borsası ve esnaf birliği yöneticileri ortak çalışmaya hazır olduklarını belirtti. Toplantıda Menemen'de kurulması planlanan yeni üretim ve sanayi alanının kentin geleceği açısından taşıdığı önem vurgulandı. Yerel ve merkezi yönetim iş birliğiyle kentin kalkınma hamlesinin büyütülmesi hedefleniyor.",
   "anlam": "İzmir'de yeni bir yatırım yapmayı planlıyorsan odaların ortak çalışma alanlarını ve yeni sanayi bölgelerini takip et.",
   "sayfa": "izmir-is-dunyasi-ortak-kalkinma-hedefiyle-bir-araya-geldi-afe0f0"
+ },
+ {
+  "id": "dunya.com/ekonomi/kuresel-satin-almalara-yapay-zeka-damgasi-islem-hacmi-561-trilyon-dolara-ulasti-haberi-852334",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-27T09:55:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Küresel satın almalara yapay zeka damgası: İşlem hacmi 5,61 trilyon dolara ulaştı",
+    "link": "https://www.dunya.com/ekonomi/kuresel-satin-almalara-yapay-zeka-damgasi-islem-hacmi-561-trilyon-dolara-ulasti-haberi-852334",
+    "tarih": "2026-12-27T09:55:00+00:00"
+   },
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Küresel birleşme ve satın almalar tarihi zirvesine yaklaştı",
+    "link": "https://www.bloomberght.com/kuresel-birlesme-ve-satin-almalar-tarihi-zirvesine-yaklasti-3798997",
+    "tarih": "2026-12-27T13:25:34+00:00"
+   }
+  ],
+  "baslik": "Mergermarket raporuna göre küresel birleşme piyasası yapay zekâyla büyüdü",
+  "kisa": "Dünya genelindeki satın alma ve birleşme işlemleri geçen yıla kıyasla yüzde 9 artış gösterdi.",
+  "ozet": "Mergermarket verilerine göre küresel şirket evliliklerinin toplam tutarı 5,61 trilyon dolara çıktı. Yüksek maliyetlere karşın yapay zekâya dönük talebin ivme kazandırdığı piyasada en büyük payı teknoloji sektörü aldı. Kuzey Amerika bölgesindeki hareketlilik öne çıkarken dev ölçekli anlaşmalar toplam hacmi rekor seviyelere yaklaştırdı.",
+  "anlam": "Sektöründeki büyük oyuncuların teknolojiye yaptığı harcamaları izleyerek kendi altyapını şimdiden yenilemeye başlayabilirsin.",
+  "sayfa": "mergermarket-raporuna-gore-kuresel-birlesme-piyasasi-yapay-z-412c76"
+ },
+ {
+  "id": "bloomberght.com/cin-de-odeme-kuruluslarina-yapay-zeka-destekli-siber-saldiri-3798993",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-27T07:19:46+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Yapay zeka destekli siber saldırılar ilk kez Çin'e sıçradı",
+    "link": "https://www.bloomberght.com/cin-de-odeme-kuruluslarina-yapay-zeka-destekli-siber-saldiri-3798993",
+    "tarih": "2026-12-27T07:19:46+00:00"
+   }
+  ],
+  "deneme": 1
  }
 ]
