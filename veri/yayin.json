@@ -2561,7 +2561,7 @@
     "tarih": "2026-12-26T09:17:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/26/izsudan-600-milyon-liralik-yatirim-izmirde-40-yillik-hatlar-yenileniyor",
@@ -2620,7 +2620,7 @@
     "tarih": "2026-12-26T07:34:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "egedesonsoz.com/izmirin-gururu-volt-teknoloji",
@@ -2654,7 +2654,7 @@
     "tarih": "2026-12-26T06:38:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/25/izmirde-kentsel-donusum-mujdesi-resmi-gazetede-yayimlandi",
@@ -2864,7 +2864,7 @@
     "tarih": "2026-12-26T12:47:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681",
@@ -2884,5 +2884,149 @@
   "ozet": "Yapay zekâ destekli siber saldırıların çoğalmasıyla birlikte işletmeler yeniden kağıt belgelere ve fiziksel arşivleme yöntemlerine yönelmeye başladı. Bu yönelimin ardından Xerox ve HP gibi baskı sektöründeki şirketlerin hisse senetlerinde hızlı bir yükseliş görüldü. Gelişme, siber güvenlik endişelerinin iş yapış biçimlerini ve fiziksel evrak kullanımını doğrudan etkilediğini ortaya koyuyor.",
   "anlam": "Dijital güvenliğe fazla güveniyorsan önemli evrakların fiziksel bir kopyasını da kasada saklamayı bugün düşün.",
   "sayfa": "siber-saldiri-korkusu-kagit-arsivlemeyi-yeniden-canlandirdi-570019"
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2026/12/27/ayvalikta-kadin-zeytincilere-sertifika-toreni-duzenlendi",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-27T03:50:18+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Ayvalık’ta kadın zeytincilere sertifika töreni düzenlendi",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/27/ayvalikta-kadin-zeytincilere-sertifika-toreni-duzenlendi",
+    "tarih": "2026-12-27T03:50:18+00:00"
+   }
+  ],
+  "baslik": "Ayvalık Ticaret Odası destekli kadın üreticiler sertifika aldı",
+  "kisa": "Ayvalık'ta zeytincilik eğitimi bitiren kadın üreticilere başarı belgeleri takdim edildi.",
+  "ozet": "Bir zeytinyağı firması ile Ayvalık Ticaret Odası iş birliğinde düzenlenen on dördüncü dönem eğitim programı sona erdi. Zeytin yetiştiriciliği ve girişimcilik konularını kapsayan kursu bitiren kadın üreticilere belgeleri törenle verildi. Ayvalık Belediye Başkanı Mesut Ergin törende kursiyerleri tebrik etti.",
+  "anlam": "Ayvalık'ta zeytinyağı işiyle uğraşıyorsan bu yeni girişimci kadınlarla ortak projeler geliştirmeyi düşünebilirsin.",
+  "sayfa": "ayvalik-ticaret-odasi-destekli-kadin-ureticiler-sertifika-al-cb6d94"
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2026/12/27/kuru-incir-ihracatindan-137-milyon-dolar-gelir",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-27T03:50:18+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Kuru incir ihracatından 137 milyon dolar gelir",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/27/kuru-incir-ihracatindan-137-milyon-dolar-gelir",
+    "tarih": "2026-12-27T03:50:18+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/27/dijital-izmirim-kart-cok-sevildi",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-27T03:50:18+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Dijital İzmirim Kart çok sevildi",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/27/dijital-izmirim-kart-cok-sevildi",
+    "tarih": "2026-12-27T03:50:18+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/27/izmir-turizmi-icin-yeni-bir-hamle",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-27T03:50:18+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir turizmi için yeni bir hamle",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/27/izmir-turizmi-icin-yeni-bir-hamle",
+    "tarih": "2026-12-27T03:50:18+00:00"
+   }
+  ],
+  "baslik": "İzmir Otelciler Odası Başkanı İbrahim Veral turizm derneğini kurdu",
+  "kisa": "İzmir'in turizm potansiyelini artırmak amacıyla Turizmde Sürdürülebilir Kalkınma ve İşletmeler Derneği kuruldu.",
+  "ozet": "İzmir Otelciler Odası Başkanı İbrahim Veral öncülüğünde kurulan Turizmde Sürdürülebilir Kalkınma ve İşletmeler Derneği'nin lansmanı gerçekleştirildi. Dernek, işletmelerin ruhsat ve belgelendirme süreçlerindeki sorunlarına çözüm bulmayı ve kentin turizmdeki konumunu güçlendirmeyi hedefliyor. Toplantıda İzmir'in turizm imkânlarının ortak akılla daha verimli kullanılması gerektiği vurgulandı.",
+  "anlam": "İzmir'de otel veya restoran işletiyorsan belge işlerinde bu yeni derneğin rehberliğinden faydalanabilirsin.",
+  "sayfa": "izmir-otelciler-odasi-baskani-ibrahim-veral-turizm-dernegini-875f43"
+ },
+ {
+  "id": "yeniasir.com.tr/ege/mugla/2026/12/27/50-yildir-isinin-basinda-20-metrekarelik-dukkanda-cesit-cesit-kolonya",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2026-12-27T03:50:18+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "50 yıldır işinin başında! 20 metrekarelik dükkanda çeşit çeşit kolonya...",
+    "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/27/50-yildir-isinin-basinda-20-metrekarelik-dukkanda-cesit-cesit-kolonya",
+    "tarih": "2026-12-27T03:50:18+00:00"
+   }
+  ],
+  "baslik": "Ahmet Gümüşbulut elli yıldır kolonyacılık mesleğini sürdürüyor",
+  "kisa": "Muğlalı esnaf tarihi çarşıdaki küçük dükkanında kendi yaptığı çeşitleri satıyor.",
+  "ozet": "Muğla Menteşe'de yaşayan esnaf Ahmet Gümüşbulut, kırk dokuz yıldır patenti kendisine ait elli çeşit kolonyayı yirmi metrekarelik yerinde hazırlıyor. Çıraklıkla başladığı mesleğini aile büyüklerinin isteğiyle devam ettiren esnaf, kargo yoluyla ülkenin her yerine ürün gönderiyor. Ürünlerini piyasaya sürmeden önce dinlendirdiğini belirten üretici, dürüstlüğün önemine değiniyor.",
+  "anlam": "Küçük bir dükkan işletiyorsan işine sadık kalmak ve esnaf dürüstlüğünü korumak uzun süre ayakta kalmanı sağlar.",
+  "sayfa": "ahmet-gumusbulut-elli-yildir-kolonyacilik-meslegini-surduruy-db3383"
+ },
+ {
+  "id": "yeniasir.com.tr/ege/mugla/2026/12/27/ogrencilerin-dersi-enerji",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-27T03:50:18+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Öğrencilerin dersi enerji",
+    "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/27/ogrencilerin-dersi-enerji",
+    "tarih": "2026-12-27T03:50:18+00:00"
+   }
+  ],
+  "baslik": "Muğla'da düzenlenen buluşmada öğrencilerle enerji sektörü konuşuldu",
+  "kisa": "Muğla'daki etkinlikte gençler enerji sektöründeki kariyer fırsatları ve yapay zekâ uygulamaları hakkında bilgilendirildi.",
+  "ozet": "Muğla Meslek Yüksekokulu Şahidi Salonu'nda gerçekleştirilen programda sektör temsilcileri gençlerle bir araya geldi. Muğla İl Milli Eğitim Müdürlüğü ve Muğla Sıtkı Koçman Üniversitesi ortaklığında düzenlenen etkinlikte meslek lisesi ile üniversite öğrencileri yer aldı. Söyleşide enerji yönetimi, işe alım kriterleri ve yapay zekânın sektöre yansımaları ele alındı. Katılımcılar gençlerin sorularını yanıtlayarak saha tecrübelerini aktardı.",
+  "anlam": "Muğla'da elektrik veya enerji alanında okuyorsan bu tür buluşmalar sektörü yakından tanımak için iyi bir fırsattır.",
+  "sayfa": "mugla-da-duzenlenen-bulusmada-ogrencilerle-enerji-sektoru-ko-694beb"
+ },
+ {
+  "id": "izgazete.net/izmir-osblerine-elektrik-dagitim-bedelleri-belli-oldu",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-26T21:30:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "İzmir OSB'lerine elektrik dağıtım bedelleri belli oldu",
+    "link": "https://www.izgazete.net/izmir-osblerine-elektrik-dagitim-bedelleri-belli-oldu",
+    "tarih": "2026-12-26T21:30:00+00:00"
+   }
+  ],
+  "baslik": "EPDK İzmir organize sanayi bölgelerinin elektrik dağıtım bedellerini açıkladı",
+  "kisa": "Enerji Piyasası Düzenleme Kurumu, İzmir'deki organize sanayi bölgeleri için 2027 yılı tarifelerini belirledi.",
+  "ozet": "Enerji Piyasası Düzenleme Kurumu, İzmir sınırları içinde faaliyet gösteren organize sanayi bölgelerinin 2027 dönemi elektrik dağıtım, emreamade kapasite ile üretici ücretlerini netleştirdi. Açıklanan rakamlar alçak gerilim ve orta gerilim seviyelerine göre farklılık gösteriyor. Belirlenen tarifeler ilgili bölgelerin onaylı sınırları içinde bir yıl boyunca geçerli olacak. Listede Ödemiş, Buca Ege, Kemalpaşa ve Bergama gibi pek çok sanayi bölgesi yer alıyor.",
+  "anlam": "İzmir'deki bir sanayi bölgesinde üretim yapıyorsan 2027 yılı elektrik maliyetlerini şimdiden bütçene dahil et.",
+  "sayfa": "epdk-izmir-organize-sanayi-bolgelerinin-elektrik-dagitim-bed-ed8558"
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/26/izmir-buyuksehir-belediye-baskani-cemil-tugay-izmir-kalkinma-hamlesini-buyutecek",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-26T17:50:40+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir Büyükşehir Belediye Başkanı Cemil Tugay: İzmir kalkınma hamlesini büyütecek",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/izmir-buyuksehir-belediye-baskani-cemil-tugay-izmir-kalkinma-hamlesini-buyutecek",
+    "tarih": "2026-12-26T17:50:40+00:00"
+   }
+  ],
+  "baslik": "İzmir iş dünyası ortak kalkınma hedefiyle bir araya geldi",
+  "kisa": "Kentteki oda ve borsa yöneticileri, İzmir'in ekonomik büyümesini hızlandıracak yeni projeleri masaya yatırdı.",
+  "ozet": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın katılımıyla düzenlenen İzmir İş Dünyası Toplantısı'nda bölgenin ekonomik potansiyeli ele alındı. İzmir Ticaret Odası, Ege Bölgesi Sanayi Odası, İzmir Ticaret Borsası ve esnaf birliği yöneticileri ortak çalışmaya hazır olduklarını belirtti. Toplantıda Menemen'de kurulması planlanan yeni üretim ve sanayi alanının kentin geleceği açısından taşıdığı önem vurgulandı. Yerel ve merkezi yönetim iş birliğiyle kentin kalkınma hamlesinin büyütülmesi hedefleniyor.",
+  "anlam": "İzmir'de yeni bir yatırım yapmayı planlıyorsan odaların ortak çalışma alanlarını ve yeni sanayi bölgelerini takip et.",
+  "sayfa": "izmir-is-dunyasi-ortak-kalkinma-hedefiyle-bir-araya-geldi-afe0f0"
  }
 ]
