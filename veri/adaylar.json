@@ -1,5 +1,35 @@
 [
  {
+  "baslik": "İspanyol yıldız Luz Casal'dan İzmir'de unutulmaz gece",
+  "link": "https://www.izgazete.net/ispanyol-yildiz-luz-casaldan-izmirde-unutulmaz-gece",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-28T20:43:00+00:00"
+ },
+ {
+  "baslik": "Claude'un masaüstü uygulamasında bilgisayarları inceleyen 'yerleşik modül' bulunduğu iddiası",
+  "link": "https://www.izgazete.net/claudeun-masaustu-uygulamasinda-bilgisayarlari-inceleyen-yerlesik-modul-bulundugu-iddiasi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-28T20:09:00+00:00"
+ },
+ {
+  "baslik": "Mackolik, Mynet'i 450 milyon liraya satın alıyor",
+  "link": "https://www.bloomberght.com/mackolik-mynet-i-450-milyon-liraya-satin-aliyor-3799099",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2026-12-28T19:55:16+00:00"
+ },
+ {
+  "baslik": "Nvidia, öncü yapay zeka modellerinde de liderlik hedefliyor",
+  "link": "https://www.donanimhaber.com/nvidia-oncu-yapay-zeka-modellerinde-de-liderlik-hedefliyor--214769",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-28T19:32:00+00:00"
+ },
+ {
+  "baslik": "Aydın'da kedi kumu fabrikasında yangın paniği",
+  "link": "https://www.izgazete.net/aydinda-kedi-kumu-fabrikasinda-yangin-panigi",
+  "kaynak": "İz Gazete",
+  "tarih": "2026-12-28T19:28:00+00:00"
+ },
+ {
   "baslik": "TKP, ABD'nin Küba saldırısına İzmir'den ses yükseltti: İnsanlık bombalardan güçlüdür!",
   "link": "https://www.izgazete.net/tkp-abdnin-kuba-saldirisina-izmirden-ses-yukseltti-insanlik-bombalardan-gucludur",
   "kaynak": "İz Gazete",
@@ -6730,77 +6760,5 @@
   "ilgili": false,
   "kategori": "yapay-zeka",
   "puan": 1
- },
- {
-  "baslik": "Anthropic, Claude Opus 5.6 ve Sonnet 5.6 modellerini tanıttı",
-  "link": "https://webrazzi.com/2026/12/21/anthropic-claude-opus-56-ve-sonnet-56-modellerini-tanitti/",
-  "kaynak": "Webrazzi",
-  "tarih": "2026-12-21T20:45:00+00:00",
-  "ilgili": false,
-  "kategori": "yapay-zeka",
-  "puan": 2
- },
- {
-  "baslik": "Anthropic, 3D yeteneklerine sahip yeni modellerini piyasaya sürdü",
-  "link": "https://www.bloomberght.com/anthropic-3d-yeteneklerine-sahip-yeni-modellerini-piyasaya-surdu-3798432",
-  "kaynak": "Bloomberg HT",
-  "tarih": "2026-12-21T20:08:37+00:00",
-  "ilgili": false,
-  "kategori": "yapay-zeka",
-  "puan": 2
- },
- {
-  "baslik": "Yumurta sektöründe üretim artışı kârlılığı baskılıyor.",
-  "link": "https://www.ekonomim.com/sehirler/yumurta-sektorunde-uretim-artisi-karliligi-baskiliyor-haberi-938957",
-  "kaynak": "Ekonomim",
-  "tarih": "2026-12-21T20:08:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "Bolu TSO’da yapay zekâ eğitimi ve stratejik plan revizyonu",
-  "link": "https://www.ekonomim.com/sehirler/bolu-tsoda-yapay-zeka-egitimi-ve-stratejik-plan-revizyonu-haberi-938953",
-  "kaynak": "Ekonomim",
-  "tarih": "2026-12-21T19:52:00+00:00",
-  "ilgili": false,
-  "kategori": "yapay-zeka",
-  "puan": 1
- },
- {
-  "baslik": "Gümüşhane iş dünyasının talepleri Ankara’ya taşındı",
-  "link": "https://www.ekonomim.com/sehirler/gumushane-is-dunyasinin-talepleri-ankaraya-tasindi-haberi-938951",
-  "kaynak": "Ekonomim",
-  "tarih": "2026-12-21T19:49:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Düzce 27 yılda üretim, ihracat ve istihdamla büyüdü",
-  "link": "https://www.ekonomim.com/sehirler/duzce-27-yilda-uretim-ihracat-ve-istihdamla-buyudu-haberi-938945",
-  "kaynak": "Ekonomim",
-  "tarih": "2026-12-21T19:25:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "AI Günlükleri: Yapay zekâ dünyasında bu hafta (21 Aralık 2026)",
-  "link": "https://www.donanimhaber.com/yapay-zeka-dunyasinda-bu-hafta-21-aralik-2026--214485",
-  "kaynak": "Donanım Haber",
-  "tarih": "2026-12-21T18:44:00+00:00",
-  "ilgili": false,
-  "kategori": "yapay-zeka",
-  "puan": 2
- },
- {
-  "baslik": "Google kabul etti: Arama’daki yapay zeka tıklamaları azalttı",
-  "link": "https://www.donanimhaber.com/google-kabul-etti-arama-daki-yapay-zeka-tiklamalari-azaltti--214486",
-  "kaynak": "Donanım Haber",
-  "tarih": "2026-12-21T18:02:00+00:00",
-  "ilgili": true,
-  "kategori": "yapay-zeka",
-  "puan": 4
  }
 ]
