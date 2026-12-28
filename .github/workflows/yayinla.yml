@@ -41,7 +41,7 @@ jobs:
         run: python3 -u haber.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          SITE_URL: https://sifirdan-olcege.web.app
       - uses: actions/cache/save@v6
         with:
           path: gecici
@@ -67,3 +67,9 @@ jobs:
         run: sleep 30
       - if: steps.yayin.outcome == 'failure'
         uses: actions/deploy-pages@v5
+      # Asıl adres: https://sifirdan-olcege.web.app (GitHub Pages yedek olarak kalır).
+      - uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_HOSTING_SA }}
+          projectId: sifirdanolcege-77e78
+          channelId: live
