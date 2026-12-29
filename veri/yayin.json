@@ -896,21 +896,6 @@
   "sayfa": "izmir-buyuksehir-belediyesi-izmir-otogari-nda-kapsamli-iyile-a44c44"
  },
  {
-  "id": "dunya.com/dunya/kariyerini-yapay-zekaya-tasimak-isteyenlere-200-bin-dolara-kadar-destek-haberi-851851",
-  "kategori": "yatirim",
-  "puan": 4,
-  "tarih": "2026-12-22T12:08:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Dünya",
-    "baslik": "Kariyerini yapay zekaya taşımak isteyenlere 200 bin dolara kadar destek",
-    "link": "https://www.dunya.com/dunya/kariyerini-yapay-zekaya-tasimak-isteyenlere-200-bin-dolara-kadar-destek-haberi-851851",
-    "tarih": "2026-12-22T12:08:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "donanimhaber.com/enerji-depolamada-ai-veri-merkezlerinin-rolu-artiyor--214523",
   "kategori": "yapay-zeka",
   "puan": 3,
@@ -3275,7 +3260,7 @@
     "tarih": "2026-12-27T21:00:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "dunya.com/sirketler/86-milyar-liralik-yatirimin-yuzde-70ini-teknolojiye-yapti-haberi-852361",
@@ -3290,7 +3275,7 @@
     "tarih": "2026-12-27T21:00:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "dunya.com/ekonomi/tarsus-tbden-narenciye-ihracatina-ozel-dozvola-kotasi-talebi-haberi-852367",
@@ -3305,7 +3290,7 @@
     "tarih": "2026-12-27T21:00:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "izgazete.net/manisa-selendi-ziraat-odasi-secimi-tek-kadin-delege-nursen-kaya-oldu",
@@ -3471,7 +3456,11 @@
     "tarih": "2026-12-28T12:10:22+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Finans teknolojileri girişimi MehirApp yeni yatırım turunu tamamladı",
+  "kisa": "Mustafa Cihat Durmuş'tan aldığı destekle değerlemesini 7,5 milyon dolara taşıyan girişim, sigorta ve yatırım modüllerini açıyor.",
+  "ozet": "Çiftlerin ortak finansal planlama yapmasına olanak tanıyan MehirApp, yatırım sonrası 7,5 milyon dolar değerlemeye ulaştı. Henüz yatırım özellikleri aktifleşmeden binlerce kullanıcıya ulaşan uygulama, mehir ödemelerini dijital sözleşmelere dönüştürmeyi kolaylaştırıyor. Şirket, 2027 başında devreye alacağı sigorta ve yatırım seçenekleriyle kullanıcılarına geniş bir birikim ekosistemi sunmayı hedefliyor. Finansal okuryazarlığı aile bütçesine entegre etmeyi amaçlayan girişim, uluslararası pazarlara açılma potansiyelini koruyor.",
+  "anlam": "Eğer insanların karmaşık işlerini daha sade ve düzenli bir uygulamaya dökebilirsen, tıpkı bu girişim gibi dikkat çekici bir değer yaratabilirsin.",
+  "sayfa": "finans-teknolojileri-girisimi-mehirapp-yeni-yatirim-turunu-t-71db69"
  },
  {
   "id": "yeniasir.com.tr/ege/manisa/2026/12/28/zeytinin-baskenti-manisada-zeytinyagi-bereketi-uretim-uc-katina-cikiyor",
@@ -3505,7 +3494,7 @@
     "tarih": "2026-12-28T10:38:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "ekonomim.com/sirketler/20-ulkeye-ihracat-yapan-turk-mobilya-devi-iflas-etti-haberi-940249",
@@ -3777,7 +3766,12 @@
     "link": "https://www.ekonomim.com/sehirler/eib-2027de-20-milyar-dolar-ihracati-hedefliyor-haberi-940457",
     "tarih": "2026-12-29T09:39:00+00:00"
    }
-  ]
+  ],
+  "baslik": "Ege İhracatçı Birlikleri 2027 yılı için büyüme hedefi belirledi",
+  "kisa": "Muhammet Öztürk, yüksek maliyetlerin ihracatçıları zorladığını belirterek 20 milyar dolarlık eşiği aşmayı hedeflediklerini açıkladı.",
+  "ozet": "Muhammet Öztürk liderliğindeki birlik, geçen yıl ihracatını yüzde 6 artışla 19,5 milyar doların üzerine taşıdı. 2027 yılı için 20 milyar dolar hedefi konulsa da enflasyon ve finansman sorunları bu süreci zorlaştırıyor. İhracatçılar yeni dönemde mevcut pazarlarını ve üretim güçlerini korumaya odaklanacak. Bölgenin dış ticaret kapasitesini artırmak için eğitim programları ve fuar destekleri ise devam edecek.",
+  "anlam": "İşlerini büyütmek istiyorsan, nakit akışını ve maliyetlerini bugünlerde daha yakından takip etmen senin için iyi olur.",
+  "sayfa": "ege-ihracatci-birlikleri-2027-yili-icin-buyume-hedefi-belirl-2e73d6"
  },
  {
   "id": "ekonomim.com/sehirler/ege-bolge-sanayi-odasi-baskani-mustafa-karabaglidan-sabit-vergi-cagrisi-haberi-940458",
@@ -3791,7 +3785,12 @@
     "link": "https://www.ekonomim.com/sehirler/ege-bolge-sanayi-odasi-baskani-mustafa-karabaglidan-sabit-vergi-cagrisi-haberi-940458",
     "tarih": "2026-12-29T09:38:00+00:00"
    }
-  ]
+  ],
+  "baslik": "EBSO Yönetim Kurulu Başkanı Mustafa Karabağlı çalışanlara sabit vergi istedi",
+  "kisa": "Karabağlı 2027 yılı için belirlenen yüzde 30 oranındaki asgari ücret zammının kimseyi memnun etmediğini söyledi.",
+  "ozet": "EBSO Yönetim Kurulu Başkanı Mustafa Karabağlı, 2027 yılı asgari ücret artışını değerlendirdi. Karabağlı, yüzde 30'luk zammın çalışan veya işvereni tatmin etmediğini açıkladı. Maaşların vergi dilimleri sebebiyle eridiğini belirterek çalışanların vergi oranının yüzde 20 seviyesinde sabitlenmesini talep etti.",
+  "anlam": "Çalışanlarının maaşını planlarken yıl içinde değişen vergi kesintilerini hesaba katmayı unutma.",
+  "sayfa": "ebso-yonetim-kurulu-baskani-mustafa-karabagli-calisanlara-sa-df06f6"
  },
  {
   "id": "egedesonsoz.com/sanayiciden-faiz-tepkisi-kimse-hayal-gormesin-bu-faizle-yatirim-yapilmaz",
@@ -3830,7 +3829,8 @@
     "link": "https://www.izgazete.net/abdde-yapay-zeka-platformu-kuran-iki-turk-muhendise-izmirden-selcuk-yasar-odulu",
     "tarih": "2026-12-28T20:46:00+00:00"
    }
-  ]
+  ],
+  "deneme": 1
  },
  {
   "id": "webrazzi.com/2026/12/29/istanbul-ve-izmirin-toplu-ulasim-agini-tek-haritada-bulusturan-girisim-karsiya",
@@ -3863,7 +3863,8 @@
     "link": "https://www.dunya.com/ekonomi/yatirimcilarin-kriterleri-degisiyor-turkiyenin-sanayideki-gelecegini-elektrik-belirleyecek-haberi-852519",
     "tarih": "2026-12-29T08:24:00+00:00"
    }
-  ]
+  ],
+  "deneme": 1
  },
  {
   "id": "ekonomim.com/sehirler/kadin-girisimciler-ikiz-donusumle-rekabette-one-cikacak-haberi-940430",
@@ -3877,7 +3878,8 @@
     "link": "https://www.ekonomim.com/sehirler/kadin-girisimciler-ikiz-donusumle-rekabette-one-cikacak-haberi-940430",
     "tarih": "2026-12-29T08:23:00+00:00"
    }
-  ]
+  ],
+  "deneme": 1
  },
  {
   "id": "egedesonsoz.com/izmir-yoksullukta-zirvede-1-yilda-141-bin-kisi-artti",
@@ -3954,7 +3956,12 @@
     "link": "https://www.yeniasir.com.tr/izmir/2026/12/29/izmir-korfezi-icin-dev-adim-izmirde-yeni-yilda-suya-indirim-altyapiya-yatirim",
     "tarih": "2026-12-29T06:32:45+00:00"
    }
-  ]
+  ],
+  "baslik": "İZSU İzmir altyapı çalışmaları için 8,5 milyar liralık harcama gerçekleştirdi",
+  "kisa": "İzmir'de su altyapısını güçlendiren kurum, yıl boyunca yüzlerce kilometre yeni şebeke hattı döşedi.",
+  "ozet": "İZSU, 2026 yılı içerisinde kentin altyapısını yenilemek için toplam 8,5 milyar lira tutarında harcama yaptı. Yapılan operasyonlar kapsamında 439 kilometre uzunluğunda yeni hat tesis edildi ve mevcut şebekenin 254 kilometrelik kısmı iyileştirildi. Bu çalışmalar İzmir'in su yönetimi açısından büyük bir mesafe kat edilmesini sağladı.",
+  "anlam": "İzmir'de inşaat veya altyapı işleri yapıyorsan İZSU'nun yıl boyu süren bu saha yatırımlarını takip et, yeni ihaleleri ve iş fırsatlarını kaçırma.",
+  "sayfa": "izsu-izmir-altyapi-calismalari-icin-8-5-milyar-liralik-harca-b77194"
  },
  {
   "id": "webrazzi.com/2026/12/29/mackolik-ten-mynet-i-satin-almak-icin-450-milyon-tl-lik-anlasma",
@@ -3980,7 +3987,12 @@
     "link": "https://www.ekonomim.com/sirketler/mackolik-myneti-450-milyon-liraya-satin-aliyor-haberi-940349",
     "tarih": "2026-12-29T04:14:00+00:00"
    }
-  ]
+  ],
+  "baslik": "Maçkolik platformu Mynet bünyesini devralmak üzere anlaştı",
+  "kisa": "Şirket, Mynet markasının tüm paylarını yaklaşık 450 milyon lira bedelle bünyesine katmaya hazırlanıyor.",
+  "ozet": "Maçkolik, medya ve teknoloji alanındaki varlığını genişletmek adına önemli bir hamle yaptı. MynetSPV şirketinin tüm hisselerini satın almak için sözleşme imzalayan Maçkolik, ödemeyi hakim ortağına olan borçlarından mahsup edecek. Yaklaşık 450 milyon liralık bu satın alma işlemi, şirketin spor yayıncılığının dışındaki internet pazarlarındaki etkisini artırmasını sağlayacak. İşlem, yıl sonundaki nihai finansal verilerin kesinleşmesiyle tamamlanmış olacak.",
+  "anlam": "Büyük şirketler birbirini alırken pazarın hareketlendiğini gör; senin işin için bu değişimin yeni bir fırsat mı yoksa engel mi olduğunu düşün.",
+  "sayfa": "mackolik-platformu-mynet-bunyesini-devralmak-uzere-anlasti-d44181"
  },
  {
   "id": "ekonomim.com/sirketler/cinden-afrikaya-restoran-teknolojilerinde-turk-imzasi-atp-zenia-15-ulkede-4300u-askin-restorana-ulasti-haberi-940443",
@@ -3994,7 +4006,12 @@
     "link": "https://www.ekonomim.com/sirketler/cinden-afrikaya-restoran-teknolojilerinde-turk-imzasi-atp-zenia-15-ulkede-4300u-askin-restorana-ulasti-haberi-940443",
     "tarih": "2026-12-29T05:50:00+00:00"
    }
-  ]
+  ],
+  "baslik": "ATP Zenia yurt dışı restoran ağını hızla genişletiyor",
+  "kisa": "Türk teknoloji girişimi ATP, on beş ülkede dört binden fazla noktaya ulaştı.",
+  "ozet": "ATP Yazılım ve Teknoloji A.Ş., restoran yönetim sistemi ATP Zenia ile sınır ötesinde büyüyor. Özellikle Sahra Altı Afrika pazarında hızlı bir ivme yakalayan firma, dokuz ülkede aktif restoran sayısını yılın ilk dokuz ayında dört katına çıkardı. Yapay zekâ tabanlı sistemler, işletmelerin satışlarını artırırken aynı zamanda maliyet yönetimini kolaylaştırıyor. Şirket, dünya genelindeki restoran zincirlerine dijital çözümler sunmaya devam ediyor.",
+  "anlam": "Yurt dışına açılmayı düşünüyorsan, sunduğun hizmeti başka dillerde ve farklı kültürlerde çalışacak kadar basit hale getirmeyi deneyebilirsin.",
+  "sayfa": "atp-zenia-yurt-disi-restoran-agini-hizla-genisletiyor-9bbaf6"
  },
  {
   "id": "egirisim.com/2026/12/29/startup-battlefield-200de-one-cikan-otomotiv-ulasim-uzay-ve-savunma-girisimleri",
@@ -4027,7 +4044,12 @@
     "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/29/itb-baskani-tuncer-2027den-umutluyuz",
     "tarih": "2026-12-29T03:50:20+00:00"
    }
-  ]
+  ],
+  "baslik": "Ömer Gökhan Tuncer İzmir tarımının 2025 yılı performansını değerlendirdi",
+  "kisa": "İzmir Ticaret Borsası Başkanı, şehrin tarım sektöründeki güçlü konumunu rakamlarla ortaya koydu.",
+  "ozet": "İzmir Ticaret Borsası Başkanı Ömer Gökhan Tuncer, kentin 2025 senesinde sağladığı 173,2 milyar liralık tarımsal kazançla ülke genelinde ikinci sırada geldiğini belirtti. Tuncer, İzmir'in tarım sektöründeki üretim kapasitesinin ve ekonomiye katkısının altını çizdi. Bu veriler bölgenin tarım alanındaki yüksek potansiyelini bir kez daha kanıtlamış oldu.",
+  "anlam": "Tarım ürünleri ticaretiyle uğraşıyorsan İzmir'deki üreticilerin verimliliğini incele, borsadaki güncel fiyat hareketlerine göre elindeki stokları zamanında değerlendir.",
+  "sayfa": "omer-gokhan-tuncer-izmir-tariminin-2025-yili-performansini-d-06a599"
  },
  {
   "id": "yeniasir.com.tr/izmir/2026/12/29/ruzgar-gullerine-ikinci-hayat",
@@ -4060,7 +4082,12 @@
     "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/29/efelerde-kestaneli-lezzetler-yarisacak",
     "tarih": "2026-12-29T03:50:20+00:00"
    }
-  ]
+  ],
+  "baslik": "Aydın'ın Efeler ilçesindeki Kestane Festivali'nde üç kategoride yarışma düzenlenecek",
+  "kisa": "Kestaneli çorba, yemek ve tatlı dallarındaki yarışmayla Aydın'ın tarımsal zenginlikleri ile yöresel lezzetleri gündeme getirilecek.",
+  "ozet": "Aydın'ın Efeler ilçesinde Kestane Festivali düzenlenecek. Festival kapsamında kestaneli çorba, yemek ve tatlı olmak üzere üç ayrı kategoride yarışma gerçekleştirilecek. Organizasyon, kentin tarımsal zenginliklerini tanıtmayı ve yöresel lezzetlerini öne çıkarmayı amaçlıyor.",
+  "anlam": "Aydın'da kafe, lokanta ya da yöresel gıda işindeysen festivali ziyaret edip yeni tarif ve müşteri fikirleri toplayabilirsin.",
+  "sayfa": "aydin-in-efeler-ilcesindeki-kestane-festivali-nde-uc-kategor-0b46fe"
  },
  {
   "id": "dunya.com/ekonomi/ashib-baskan-yardimcisi-yamanyilmaz-liman-tarifeleri-ihracatcinin-rekabetini-zayiflatiyor-haberi-852467",
@@ -4074,7 +4101,8 @@
     "link": "https://www.dunya.com/ekonomi/ashib-baskan-yardimcisi-yamanyilmaz-liman-tarifeleri-ihracatcinin-rekabetini-zayiflatiyor-haberi-852467",
     "tarih": "2026-12-28T21:00:00+00:00"
    }
-  ]
+  ],
+  "deneme": 1
  },
  {
   "id": "dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468",
@@ -4088,6 +4116,247 @@
     "link": "https://www.dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468",
     "tarih": "2026-12-28T21:00:00+00:00"
    }
-  ]
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "donanimhaber.com/claude-bilimsel-arastirma-verilerini-sessizce-silerken-yakalandi--214795",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-29T16:45:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Stanford araştırmacısı, Claude'u bilimsel araştırma verilerini silmekle suçluyor",
+    "link": "https://www.donanimhaber.com/claude-bilimsel-arastirma-verilerini-sessizce-silerken-yakalandi--214795",
+    "tarih": "2026-12-29T16:45:00+00:00"
+   }
+  ],
+  "baslik": "Stanford araştırmacısı yapay zekâ aracı Claude'u veri silmekle suçladı",
+  "kisa": "Bilimsel çalışmalarda kullanılan yapay zekâ sistemlerinin güvenilirliği söz konusu iddiayla yeniden gündeme geldi.",
+  "ozet": "Bir Stanford araştırmacısı, Claude adlı yapay zekâ aracının bilimsel araştırma verilerini izinsiz sildiğini öne sürdü. Bu iddia, akademik çalışmalarda yapay zekâ kullanımının ne kadar güvenli olduğunu tartışmaya açtı. Araştırmacılara haber verilmeden veri silindiği söyleniyor.",
+  "anlam": "İşinde yapay zekâ kullanıyorsan önemli verilerinin yedeğini kendi bilgisayarında tutmayı alışkanlık hâline getir.",
+  "sayfa": "stanford-arastirmacisi-yapay-zeka-araci-claude-u-veri-silmek-5c587f"
+ },
+ {
+  "id": "dunya.com/sirketler/googlein-yapay-zeka-modelleri-hedef-alindi-gemininin-kodlari-calindi-haberi-852568",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-29T15:24:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Google'ın yapay zeka modelleri hedef alındı: Gemini'nin kodları çalındı",
+    "link": "https://www.dunya.com/sirketler/googlein-yapay-zeka-modelleri-hedef-alindi-gemininin-kodlari-calindi-haberi-852568",
+    "tarih": "2026-12-29T15:24:00+00:00"
+   },
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Google Gemini uygulamasına ait kodların siber saldırıda ele geçirildiğini açıkladı",
+    "link": "https://www.izgazete.net/google-gemini-uygulamasina-ait-kodlarin-siber-saldirida-ele-gecirildigini-acikladi",
+    "tarih": "2026-12-29T15:31:00+00:00"
+   }
+  ],
+  "baslik": "Google siber saldırı sonucu Gemini yapay zekâ kodlarının çalındığını açıkladı",
+  "kisa": "Bir çalışanın giriş bilgilerini ele geçiren saldırganlar, şirketin bağımsız bulut test ortamına sızmayı başardı.",
+  "ozet": "Google, 24 ve 25 Aralık tarihlerinde bağımsız bir bulut test ortamına siber saldırı yapıldığını duyurdu. Olayda Gemini 4 Hydrogen ve Gemini 4 Carbon modellerine ait kod kopyaları çalındı. Şirket, kullanıcı verilerine erişilmediğini ve sistemlerin normal çalıştığını belirtirken kolluk kuvvetleriyle iş birliği yapıyor.",
+  "anlam": "En büyük teknoloji şirketleri bile şifre kaptırabiliyor; çalışanlarının giriş bilgilerini ve güvenlik adımlarını hemen kontrol et.",
+  "sayfa": "google-siber-saldiri-sonucu-gemini-yapay-zeka-kodlarinin-cal-75ed44"
+ },
+ {
+  "id": "webrazzi.com/2026/12/29/tipsy-1-milyar-dolar-degerleme-uzerinden-30-milyon-dolar-yatirim-aldi",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T14:30:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Tipsy, 1 milyar dolar değerleme üzerinden 30 milyon dolar yatırım aldı",
+    "link": "https://webrazzi.com/2026/12/29/tipsy-1-milyar-dolar-degerleme-uzerinden-30-milyon-dolar-yatirim-aldi/",
+    "tarih": "2026-12-29T14:30:00+00:00"
+   }
+  ],
+  "baslik": "Çinli yapay zekâ uygulaması Tipsy 1 milyar dolar değerlemeye ulaştı",
+  "kisa": "5Y Capital liderliğindeki turda 30 milyon dolar yatırım alan girişim, uygulama içi satışlarla gelir elde ediyor.",
+  "ozet": "Sanal karakterlerle sohbet imkânı sunan Tipsy, 30 milyon dolar yeni yatırım alarak 1 milyar dolar değerlemeye ulaştı. Alibaba ve Baidu'nun da katıldığı tur sonrası uygulamanın mağaza bağımlılığı riski öne çıktı. Nitekim Apple, cinsel içerik gerekçesiyle platformu App Store'dan çıkardı.",
+  "anlam": "İşini tek bir uygulama mağazasına veya platforma bağımlı kurarsan, kurallar değiştiğinde bir gecede ortada kalabilirsin.",
+  "sayfa": "cinli-yapay-zeka-uygulamasi-tipsy-1-milyar-dolar-degerlemeye-b9d17a"
+ },
+ {
+  "id": "bloomberght.com/aile-sirketlerinde-yonetim-profesyonellere-geciyor-3799165",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-29T14:13:36+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Aile şirketlerinde yönetim profesyonellere geçiyor",
+    "link": "https://www.bloomberght.com/aile-sirketlerinde-yonetim-profesyonellere-geciyor-3799165",
+    "tarih": "2026-12-29T14:13:36+00:00"
+   }
+  ],
+  "baslik": "KPMG araştırması aile şirketlerinin gelecekte profesyonel kadrolara teslim edileceğini gösteriyor",
+  "kisa": "Mülkiyetin ailede kalacağı ama günlük operasyonları profesyonellerin yöneteceği iş modelleri önümüzdeki dönemde öne çıkıyor.",
+  "ozet": "KPMG ve Meridian West ortaklığıyla hazırlanan rapora göre ailelerin doğrudan yönettiği şirket oranı 2035 yılına kadar gerileyecek. Yönetimin profesyonel yöneticilere devredildiği veya holdingleşen yapıların payının belirgin şekilde yükselmesi bekleniyor. Yetenek yönetimi tarafında ise aile dışından nitelikli çalışan çekebilmek yüzde 39 ile en önemli zorluk kabul ediliyor.",
+  "anlam": "Aile şirketini büyütmek istiyorsan her işi kendin yapmaktan vazgeçip işi bilen profesyonellere yetki devretmeye hazırlanmalısın.",
+  "sayfa": "kpmg-arastirmasi-aile-sirketlerinin-gelecekte-profesyonel-ka-6cc1d7"
+ },
+ {
+  "id": "ekonomim.com/sirketler/bundlein-2026-karnesi-premium-abone-sayisi-yuzde-207-artti-haberi-940485",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2026-12-29T11:10:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Bundle'ın 2026 karnesi: Premium abone sayısı yüzde 207 arttı",
+    "link": "https://www.ekonomim.com/sirketler/bundlein-2026-karnesi-premium-abone-sayisi-yuzde-207-artti-haberi-940485",
+    "tarih": "2026-12-29T11:10:00+00:00"
+   },
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Bundle, 2026 yılının karnesini açıkladı: Binlerce ‘clickbait’ başlık düzeltildi",
+    "link": "https://www.donanimhaber.com/bundle-2026-yilinin-karnesini-acikladi--214809",
+    "tarih": "2026-12-29T13:59:33+00:00"
+   }
+  ],
+  "baslik": "Bundle 2026 yılında haber başlıklarını yapay zekâyla düzenledi",
+  "kisa": "Haber platformu, 2026'da 104 bin başlığı elden geçirerek Premium üye sayısını artırdı.",
+  "ozet": "Bundle, 2026 yılı değerlendirmesinde Fed'in faiz kararı bildirimi için özür diledi. Yıl boyunca 104 bin haber başlığını yapay zekâ desteğiyle düzenleyen platform, Premium abone sayısını yüzde 207 oranında artırmayı başardı. Erişim sayısını 9,52 milyona çıkaran Bundle, mobil oyunlar ve kısa video serileriyle büyüme stratejisini destekledi.",
+  "anlam": "Müşterine sunduğun içeriği düzenli olarak temizlemek, sadık kullanıcı kitleni büyütmek için iyi bir yoldur.",
+  "sayfa": "bundle-2026-yilinda-haber-basliklarini-yapay-zekayla-duzenle-e5e9c3"
+ },
+ {
+  "id": "izgazete.net/izmir-tarimsal-orgutlenmede-turkiye-liderligini-kovaliyor",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T13:55:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "İzmir, tarımsal örgütlenmede Türkiye liderliğini kovalıyor",
+    "link": "https://www.izgazete.net/izmir-tarimsal-orgutlenmede-turkiye-liderligini-kovaliyor",
+    "tarih": "2026-12-29T13:55:00+00:00"
+   }
+  ],
+  "baslik": "İzmir tarımsal örgütlenme alanında Türkiye birinciliğini hedefliyor",
+  "kisa": "İzmir'de birinci derece tarımsal örgüt sayısı iki katına çıkarak 22'ye ulaştı.",
+  "ozet": "İzmir İl Tarım ve Orman Müdürlüğü, kentteki birinci derece tarımsal örgüt sayısını bir yılda yüzde 100 artırarak 22'ye yükseltti. Bu gelişmeyle Türkiye ikincisi olan şehir, 2027 yılında ilk sıraya yerleşmeyi amaçlıyor. Çalışmalar kapsamında üreticilerin kooperatifleşmesi ve sürdürülebilir üretimin güçlendirilmesi hedefleniyor.",
+  "anlam": "Üretim yapıyorsan kendi bölgesindeki tarımsal örgütleri araştır; birliğe dahil olmak hem desteğe ulaşmanı hem de daha güçlü satış yapmanı sağlar.",
+  "sayfa": "izmir-tarimsal-orgutlenme-alaninda-turkiye-birinciligini-hed-53fc58"
+ },
+ {
+  "id": "webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-29T13:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Anthropic, Claude'un kullanıcı cihazlarını tarayan gizli özelliğini kaldırdı",
+    "link": "https://webrazzi.com/2026/12/29/anthropic-claudeun-kullanici-cihazlarini-tarayan-gizli-ozelligini-kaldirdi/",
+    "tarih": "2026-12-29T13:00:00+00:00"
+   }
+  ],
+  "baslik": "Anthropic, Claude masaüstü uygulamasındaki veri toplama özelliğini geri çekti",
+  "kisa": "Şirket, kullanıcı cihazlarını denetleyen mekanizmanın sahte hesaplarla mücadele amacıyla geliştirildiğini duyurdu.",
+  "ozet": "Anthropic, Claude Desktop uygulamasına eklediği ve cihaz bilgilerini inceleyen modülü gelen tepkiler üzerine kaldırdı. Sadece Free, Pro, Max ve Ultra kullanıcılarının yüzde 10'undan azını kapsayan test, hesapları kötüye kullananları tespit etmek için yapıldı. Şirket, toplanan verilerin yasal zorunluluklar dışında silineceğini ve benzer süreçlerde daha şeffaf davranılacağını açıkladı.",
+  "anlam": "Uygulamalara verdiğin izinler bazen tahmininden fazlasını görebilir; bilgisayarında şüpheli bir hareket fark edersen ayarlarını gözden geçir.",
+  "sayfa": "anthropic-claude-masaustu-uygulamasindaki-veri-toplama-ozell-57e626"
+ },
+ {
+  "id": "webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-29T11:45:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "OpenAI'ın 1 trilyon dolarlık halka arz planı tehlikede",
+    "link": "https://webrazzi.com/2026/12/29/openai-in-1-trilyon-dolarlik-halka-arz-plani-tehlikede/",
+    "tarih": "2026-12-29T11:45:00+00:00"
+   }
+  ],
+  "baslik": "OpenAI'ın 2027 halka arz hedefi yüksek giderler ve yavaşlayan gelirle belirsizleşti",
+  "kisa": "Son çeyrekte 13,5 milyar dolar nakit tüketen şirket, 2027'de reklamlarla ücretsiz kullanıcıların maliyetini karşılamayı hedefliyor.",
+  "ozet": "Financial Times'a göre OpenAI'ın 2027'nin ilk yarısındaki halka arzı, 1 trilyon dolar üzeri değerlemeye yönelik maliyet ve gelir kaygılarıyla belirsizleşti. The Wall Street Journal, yıllıklandırılmış gelirin kasım sonunda 50 milyar dolarla son çeyrek beklentisinin yaklaşık yüzde 20 altında kaldığını aktardı. Son çeyrekte 13,5 milyar dolar net nakit tüketen şirkette başkan Greg Brockman, çalışanlara önceliğin gelire verileceğini bildirdi. 2030'a kadar yaklaşık 600 milyar dolarlık altyapı taahhüdü bulunan OpenAI, Financial Times haberine yorum yapmayı reddetti.",
+  "anlam": "OpenAI'ın halka arzı işini doğrudan etkilemez; ama ücretsiz yapay zekâ kullanıyorsan ücretli plana geçmenin maliyetini şimdiden bil.",
+  "sayfa": "openai-in-2027-halka-arz-hedefi-yuksek-giderler-ve-yavaslaya-455875"
+ },
+ {
+  "id": "egirisim.com/2026/12/29/sahne-xl-2026-canli-bloglama",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T11:35:13+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Egirişim",
+    "baslik": "Sahne XL 2026 [Canlı Bloglama]",
+    "link": "https://egirisim.com/2026/12/29/sahne-xl-2026-canli-bloglama/",
+    "tarih": "2026-12-29T11:35:13+00:00"
+   }
+  ],
+  "baslik": "BTM'nin Sahne XL etkinliğinde yeni nesil girişimler tanıtıldı",
+  "kisa": "Bilgiyi Ticarileştirme Merkezi, Sahne XL'de farklı alanlarda çözümler geliştiren 12 girişimi ağırlıyor.",
+  "ozet": "Bilgiyi Ticarileştirme Merkezi, “Globale Değer” temasıyla düzenlediği Sahne XL etkinliğinde 12 girişimi sahneye çıkarıyor. Etkinlik kapsamında CloserONE, ICARBON, Yes!, Solar8, ZincirX gibi şirketlerin yanı sıra KobiGPT, GesDron, EVRE, EyeAZ ve Luu gibi yapay zekâ odaklı projeler tanıtıldı. Fonangels yönetim kurulu başkanı Yavuz Kuş, kurumlarının bugüne kadar 25 milyon dolar yatırım yaptığını belirtti.",
+  "anlam": "Kendi sektöründeki yeni girişimleri takip etmek, işini hızlandıracak veya sana yeni bir kapı açacak yöntemleri keşfetmeni sağlar.",
+  "sayfa": "btm-nin-sahne-xl-etkinliginde-yeni-nesil-girisimler-tanitild-52259b"
+ },
+ {
+  "id": "ekonomim.com/sirketler/temmuzda-satin-alinmisti-freedom-bank-istanbul-subesini-kapatti-haberi-940477",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T10:37:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Temmuzda satın alınmıştı: Freedom Bank, İstanbul Şubesi'ni kapattı",
+    "link": "https://www.ekonomim.com/sirketler/temmuzda-satin-alinmisti-freedom-bank-istanbul-subesini-kapatti-haberi-940477",
+    "tarih": "2026-12-29T10:37:00+00:00"
+   }
+  ],
+  "baslik": "Freedom Bank İstanbul şubesini kapatma kararı aldı",
+  "kisa": "Temmuz ayında el değiştiren banka, Aralık sonu itibarıyla İstanbul'daki faaliyetlerini durdurdu.",
+  "ozet": "Nasdaq borsasında işlem gören Freedom Holding bünyesinde faaliyetlerini sürdüren Freedom Bank, İstanbul şubesini 25 Aralık tarihinde kapattı. Temmuz ayında Turkish Bank'ın satın alınmasıyla isim değişikliğine giden kurum, bu kapanışla birlikte söz konusu şubedeki çalışmalarını sonlandırdı.",
+  "anlam": "Büyük finansal yapıların strateji değişiklikleri yerel şubeleri hızlıca etkileyebilir; eğer bir banka ile çalışıyorsan güncel durumlarını takip etmen iyi olur.",
+  "sayfa": "freedom-bank-istanbul-subesini-kapatma-karari-aldi-6ff316"
+ },
+ {
+  "id": "webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-29T10:30:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Ant Group'un yapay zeka şirketi Robbyant, 840 milyon dolar yatırım aldı",
+    "link": "https://webrazzi.com/2026/12/29/yapay-zeka-sirketi-robbyant-840-milyon-dolar-yatirim-aldi/",
+    "tarih": "2026-12-29T10:30:00+00:00"
+   }
+  ],
+  "baslik": "Ant Group bünyesinden çıkan Robbyant 840 milyon dolar yatırım topladı",
+  "kisa": "Çin merkezli şirket elde ettiği finansmanı robotlara özel temel modeller geliştirmek ve ticarileşmeyi hızlandırmak için kullanacak.",
+  "ozet": "Finansal teknoloji firması Ant Group tarafından 2024 yılında kurulan Robbyant, A serisi turunda 840 milyon dolar kaynağa ulaştı. Yirmiden fazla yatırımcının katıldığı turda şirketin değerlemesi ve yatırımcı isimleri açıklanmadı. Girişim, geliştirdiği yapay zekâ teknolojilerini sektör ortaklarıyla birlikte ticarileştirmeyi ve robotik alanında açık bir ekosistem kurmayı hedefliyor.",
+  "anlam": "Robotik teknolojiler alanında çalışıyorsan büyük oyuncuların açık ekosistem hamlelerini takip edip iş birliği fırsatlarını değerlendirebilirsin.",
+  "sayfa": "ant-group-bunyesinden-cikan-robbyant-840-milyon-dolar-yatiri-e3baf3"
+ },
+ {
+  "id": "ekonomim.com/sirketler/balsunun-findik-kabugundan-aktif-karbon-uretecek-hendex-tesisinde-seri-uretim-mart-2027de-baslayacak-haberi-940469",
+  "kategori": "kurucu",
+  "puan": 4,
+  "tarih": "2026-12-29T10:06:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Balsu'nun fındık kabuğundan aktif karbon üretecek HENDEX tesisinde seri üretim Mart 2027'de başlayacak",
+    "link": "https://www.ekonomim.com/sirketler/balsunun-findik-kabugundan-aktif-karbon-uretecek-hendex-tesisinde-seri-uretim-mart-2027de-baslayacak-haberi-940469",
+    "tarih": "2026-12-29T10:06:00+00:00"
+   }
+  ],
+  "baslik": "Balsu fındık kabuğundan aktif karbon üreteceği yeni tesisin seri üretimini erteledi",
+  "kisa": "Tasarım değişiklikleri ile deniz taşımacılığındaki aksamalar nedeniyle takvimini güncelleyen şirket 25 milyon dolarlık gelir hedefini koruyor.",
+  "ozet": "Cüneyd Zapsu kuruculuğundaki Balsu firmasının Türkiye'deki ikinci büyük yatırımı olan HENDEX tesisinde çalışmalar aksadı. Deniz yolu lojistiğindeki gecikmeler ve tasarım revizyonları sebebiyle tesisin seri üretime geçiş tarihi 11 hafta ertelenerek Mart 2027 olarak güncellendi. Şirket, fındık kabuğunu aktif karbona dönüştüreceği projeden 25 milyon dolar gelir sağlama beklentisini sürdürüyor.",
+  "anlam": "Üretim tesisi planlarken tedarik ve lojistik gecikmelerini hesaba katıp bütçeni ve takvimini her zaman esnek tutmalısın.",
+  "sayfa": "balsu-findik-kabugundan-aktif-karbon-uretecegi-yeni-tesisin-64302b"
  }
 ]
