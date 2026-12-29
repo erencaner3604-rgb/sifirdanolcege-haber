@@ -3758,5 +3758,336 @@
   "ozet": "İstanbul merkezli Magibu AI, Dr. Mehmet Ali Bayram öncülüğünde geliştirilen Magibu Melez adlı yapay zekâ modelini kullanıma sundu. 34,3 milyar parametreli model, hibrit mimarisi sayesinde metin ve görsel işleme yeteneği sunuyor. Türkçeye özel tokenizer altyapısıyla hesaplama maliyetlerini düşürmeyi hedefleyen model, testlerde yüksek başarı oranları gösterdi. Modelin ağırlıklarına ve teknik sonuçlarına Hugging Face platformu üzerinden ulaşılabiliyor.",
   "anlam": "İş süreçlerinde yapay zekâdan faydalanıyorsan, daha düşük maliyetle Türkçe metin işleyebilen bu yerli aracı test ederek maliyetlerini gözden geçirebilirsin.",
   "sayfa": "magibu-ai-yerli-imkanlarla-34-3-milyar-parametreli-yeni-yapa-6a72bc"
+ },
+ {
+  "id": "egedesonsoz.com/ege-ihracatcisindan-kur-ve-maliyet-uyarisi-rekabet-gucumuz-zorlaniyor",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-29T06:35:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Ege ihracatçısından kur ve maliyet uyarısı: Rekabet gücümüz zorlanıyor!",
+    "link": "https://www.egedesonsoz.com/ege-ihracatcisindan-kur-ve-maliyet-uyarisi-rekabet-gucumuz-zorlaniyor",
+    "tarih": "2026-12-29T06:35:00+00:00"
+   },
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "EİB 2027’de 20 milyar dolar ihracatı hedefliyor",
+    "link": "https://www.ekonomim.com/sehirler/eib-2027de-20-milyar-dolar-ihracati-hedefliyor-haberi-940457",
+    "tarih": "2026-12-29T09:39:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "ekonomim.com/sehirler/ege-bolge-sanayi-odasi-baskani-mustafa-karabaglidan-sabit-vergi-cagrisi-haberi-940458",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T09:38:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Ege Bölge sanayi Odası Başkanı Mustafa Karabağlı’dan sabit vergi çağrısı",
+    "link": "https://www.ekonomim.com/sehirler/ege-bolge-sanayi-odasi-baskani-mustafa-karabaglidan-sabit-vergi-cagrisi-haberi-940458",
+    "tarih": "2026-12-29T09:38:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "egedesonsoz.com/sanayiciden-faiz-tepkisi-kimse-hayal-gormesin-bu-faizle-yatirim-yapilmaz",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T09:37:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Sanayiciden faiz tepkisi: Yüzde 50 faizle yatırım beklenemez!",
+    "link": "https://www.egedesonsoz.com/sanayiciden-faiz-tepkisi-kimse-hayal-gormesin-bu-faizle-yatirim-yapilmaz",
+    "tarih": "2026-12-29T09:37:00+00:00"
+   }
+  ],
+  "baslik": "Menemen Plastik İhtisas Organize Sanayi Bölgesi yönetimi yüksek faiz maliyetlerinden şikayetçi",
+  "kisa": "Salih Esen, sanayicinin yüksek finansman maliyetleri karşısında üretim kapasitesini korumakta zorlandığını ifade etti.",
+  "ozet": "Salih Esen, yüzde 50'ye yaklaşan ticari kredi faizlerinin yatırım yapmayı imkansız kıldığını vurguladı. Sıkı para politikasının sanayi birikimini erittiğini belirten Esen, kapasite kullanım oranlarının düştüğüne ve erken sanayisizleşme riskinin arttığına dikkat çekti. Plastik sektöründe miktar bazında üretimin gerilediğini söyleyen Esen, ihracat değerleri artış gösterse de sanayicinin rekabet gücünü korumak için finansal desteğe ihtiyaç duyduğunu belirtti.",
+  "anlam": "Maliyetlerin arttığı bu dönemde işlerini büyütmek yerine elindeki nakdi korumaya odaklan, borçlanmadan önce iki kere düşün.",
+  "sayfa": "menemen-plastik-ihtisas-organize-sanayi-bolgesi-yonetimi-yuk-81166a"
+ },
+ {
+  "id": "ekonomim.com/sehirler/selcuk-yasar-odulu-falai-kuruculari-burkay-gur-ve-gorkem-yurtsevenin-oldu-haberi-940453",
+  "kategori": "kurucu",
+  "puan": 4,
+  "tarih": "2026-12-29T09:32:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Selçuk Yaşar Ödülü, fal.ai kurucuları Burkay Gür ve Görkem Yurtseven’in oldu",
+    "link": "https://www.ekonomim.com/sehirler/selcuk-yasar-odulu-falai-kuruculari-burkay-gur-ve-gorkem-yurtsevenin-oldu-haberi-940453",
+    "tarih": "2026-12-29T09:32:00+00:00"
+   },
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "ABD'de yapay zeka platformu kuran iki Türk mühendise İzmir'den Selçuk Yaşar Ödülü",
+    "link": "https://www.izgazete.net/abdde-yapay-zeka-platformu-kuran-iki-turk-muhendise-izmirden-selcuk-yasar-odulu",
+    "tarih": "2026-12-28T20:46:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "webrazzi.com/2026/12/29/istanbul-ve-izmirin-toplu-ulasim-agini-tek-haritada-bulusturan-girisim-karsiya",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T09:15:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "İstanbul ve İzmir'in toplu ulaşım ağını tek haritada buluşturan girişim: Karşıya",
+    "link": "https://webrazzi.com/2026/12/29/istanbul-ve-izmirin-toplu-ulasim-agini-tek-haritada-bulusturan-girisim-karsiya/",
+    "tarih": "2026-12-29T09:15:00+00:00"
+   }
+  ],
+  "baslik": "Karşıya girişimi İstanbul ve İzmir'in ulaşım ağlarını haritada birleştiriyor",
+  "kisa": "Oğuz Rahman Erden ve Olgun Erçelik, şehir içi toplu ulaşımı üç boyutlu haritada sadeleştiriyor.",
+  "ozet": "Karşıya, kullanıcıların metro, metrobüs ve otobüs gibi araçları tek bir platformdan izlemesine olanak sağlıyor. Yapay zekâ yardımıyla geliştirilen uygulama, kullanıcılara alternatif rotalar sunarak yolculuk maliyeti ve süresi hesaplaması yapıyor. Üyelik veya reklam içermeyen, beş dil seçeneğiyle sunulan girişim tamamen ücretsiz hizmet veriyor. Kullanıcıların gizliliğini ön planda tutan platform, tüm hesaplamaları cihaz üzerinde gerçekleştiriyor.",
+  "anlam": "Teknik bilgin olmasa da güncel yapay zekâ araçlarını kullanarak bir fikir geliştirebilirsin; bugün bir teknoloji aracını nasıl kullanabileceğine dair araştırma yap.",
+  "sayfa": "karsiya-girisimi-istanbul-ve-izmir-in-ulasim-aglarini-harita-4ff3a4"
+ },
+ {
+  "id": "dunya.com/ekonomi/yatirimcilarin-kriterleri-degisiyor-turkiyenin-sanayideki-gelecegini-elektrik-belirleyecek-haberi-852519",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T08:24:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Yatırımcıların kriterleri değişiyor: Türkiye'nin sanayideki geleceğini elektrik belirleyecek",
+    "link": "https://www.dunya.com/ekonomi/yatirimcilarin-kriterleri-degisiyor-turkiyenin-sanayideki-gelecegini-elektrik-belirleyecek-haberi-852519",
+    "tarih": "2026-12-29T08:24:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "ekonomim.com/sehirler/kadin-girisimciler-ikiz-donusumle-rekabette-one-cikacak-haberi-940430",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-29T08:23:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Kadın girişimciler ikiz dönüşümle rekabette öne çıkacak",
+    "link": "https://www.ekonomim.com/sehirler/kadin-girisimciler-ikiz-donusumle-rekabette-one-cikacak-haberi-940430",
+    "tarih": "2026-12-29T08:23:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "egedesonsoz.com/izmir-yoksullukta-zirvede-1-yilda-141-bin-kisi-artti",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T07:07:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmir yoksullukta zirvede: 1 yılda 141 bin kişi arttı!",
+    "link": "https://www.egedesonsoz.com/izmir-yoksullukta-zirvede-1-yilda-141-bin-kisi-artti",
+    "tarih": "2026-12-29T07:07:00+00:00"
+   },
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Yoksulluk oranı Türkiye'de yüzde 13,3, İzmir'de yüzde 13,8 oldu",
+    "link": "https://www.izgazete.net/yoksulluk-orani-turkiyede-yuzde-133-izmirde-yuzde-138-oldu",
+    "tarih": "2026-12-29T07:46:00+00:00"
+   }
+  ],
+  "baslik": "İzmir yoksulluk oranında Türkiye genelinde en yüksek seviyeye ulaştı",
+  "kisa": "İzmir'de yoksul sayısı bir yılda 141 bin kişi artarak 612 bine çıktı.",
+  "ozet": "Türkiye İstatistik Kurumu verilerine göre İzmir'de göreli yoksulluk oranı 2026'da yüzde 13,8’e yükseldi. Bir önceki yıl 471 bin olan yoksul sayısı 612 bine ulaşarak 141 bin kişilik bir artış gösterdi. Bölgesel sıralamada İzmir, Türkiye genelinde yoksulluk oranının en yüksek olduğu bölge konumunda yer alıyor.",
+  "anlam": "Bu haber doğrudan bir iş kararı vermeni gerektirmiyor; bölgedeki alım gücü değişimlerini nakit akışını planlarken aklının bir köşesinde tut.",
+  "sayfa": "izmir-yoksulluk-oraninda-turkiye-genelinde-en-yuksek-seviyey-2b1053"
+ },
+ {
+  "id": "ekonomim.com/sektorler/ambalaj-sanayisi-2027de-avrupadaki-yerini-guclendirmeyi-hedefliyor-haberi-940412",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T07:36:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Ambalaj sanayisi 2027’de Avrupa’daki yerini güçlendirmeyi hedefliyor",
+    "link": "https://www.ekonomim.com/sektorler/ambalaj-sanayisi-2027de-avrupadaki-yerini-guclendirmeyi-hedefliyor-haberi-940412",
+    "tarih": "2026-12-29T07:36:00+00:00"
+   }
+  ],
+  "baslik": "Ambalaj sektörü ihracatı 2027 hedefleriyle Avrupa pazarında büyümeyi planlıyor",
+  "kisa": "Türkiye ambalaj sektörü, Avrupa'daki yeni kurallar ve karbon düzenlemeleri ışığında geleceği planlıyor.",
+  "ozet": "Türkiye ambalaj sektörü, yılın ilk on ayında 7 milyar dolar civarında ihracata ulaştı. Ambalaj Sanayicileri Derneği ev sahipliğinde toplanan sektör temsilcileri, Avrupa Birliği’nin yeni düzenlemeleri ve karbon kısıtlamaları gibi konuları değerlendirdi. İhracatçılar, 2027 yılı stratejilerini Avrupa pazarındaki yerlerini sağlamlaştırmak üzerine kuruyor.",
+  "anlam": "Avrupa'ya mal satıyorsan alıcına şimdiden sor: Yeni çevreci kurallar senin ambalajını veya siparişini etkileyecek mi?",
+  "sayfa": "ambalaj-sektoru-ihracati-2027-hedefleriyle-avrupa-pazarinda-9c162b"
+ },
+ {
+  "id": "egirisim.com/2026/12/29/techcrunch-startup-battlefield-200de-one-cikan-tarim-gida-enerji-ve-temiz-teknoloji-girisimleri",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T07:00:51+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Egirişim",
+    "baslik": "TechCrunch Startup Battlefield 200’de öne çıkan tarım, gıda, enerji ve temiz teknoloji girişimleri",
+    "link": "https://egirisim.com/2026/12/29/techcrunch-startup-battlefield-200de-one-cikan-tarim-gida-enerji-ve-temiz-teknoloji-girisimleri/",
+    "tarih": "2026-12-29T07:00:51+00:00"
+   }
+  ],
+  "baslik": "TechCrunch 2026 seçkisinde temiz teknoloji ve enerji girişimleri dikkat çekiyor",
+  "kisa": "Startup Battlefield 200 listesinde tarım ve enerji çözümleri sunan 18 girişim öne çıktı.",
+  "ozet": "TechCrunch, Disrupt 2026 etkinliği kapsamında tarım, gıda ve enerji alanında yenilikçi çözümler üreten 18 girişimi belirledi. Listede güneş enerjili soğuk hava depoları yapan GreenBox, endüstriyel atık suyu geri kazanan Danu Water ve katı hâl bataryaları üzerine çalışan Adden Energy gibi firmalar bulunuyor. Girişimler ürün kayıplarını önleme ve kaynak verimliliği sağlama konularına odaklanıyor.",
+  "anlam": "Dünyadaki yeni iş modelleri verimlilik ve enerji tasarrufu üzerine kurulu; kendi işinde de atığı azaltmanın yollarını ara.",
+  "sayfa": "techcrunch-2026-seckisinde-temiz-teknoloji-ve-enerji-girisim-68a307"
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/29/izmir-korfezi-icin-dev-adim-izmirde-yeni-yilda-suya-indirim-altyapiya-yatirim",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T06:32:45+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir Körfezi için dev adım! İzmir’de yeni yılda suya indirim, altyapıya yatırım",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/29/izmir-korfezi-icin-dev-adim-izmirde-yeni-yilda-suya-indirim-altyapiya-yatirim",
+    "tarih": "2026-12-29T06:32:45+00:00"
+   }
+  ]
+ },
+ {
+  "id": "webrazzi.com/2026/12/29/mackolik-ten-mynet-i-satin-almak-icin-450-milyon-tl-lik-anlasma",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-29T06:30:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Maçkolik'ten Mynet'i satın almak için 450 milyon TL'lik anlaşma",
+    "link": "https://webrazzi.com/2026/12/29/mackolik-ten-mynet-i-satin-almak-icin-450-milyon-tl-lik-anlasma/",
+    "tarih": "2026-12-29T06:30:00+00:00"
+   },
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Mackolik, Mynet'i 450 milyon liraya satın alıyor",
+    "link": "https://www.bloomberght.com/mackolik-mynet-i-450-milyon-liraya-satin-aliyor-3799099",
+    "tarih": "2026-12-28T19:55:16+00:00"
+   },
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Mackolik, Mynet'i 450 milyon liraya satın alıyor",
+    "link": "https://www.ekonomim.com/sirketler/mackolik-myneti-450-milyon-liraya-satin-aliyor-haberi-940349",
+    "tarih": "2026-12-29T04:14:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "ekonomim.com/sirketler/cinden-afrikaya-restoran-teknolojilerinde-turk-imzasi-atp-zenia-15-ulkede-4300u-askin-restorana-ulasti-haberi-940443",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-29T05:50:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Çin’den Afrika’ya restoran teknolojilerinde Türk imzası: ATP Zenia 15 ülkede 4300’ü aşkın restorana ulaştı",
+    "link": "https://www.ekonomim.com/sirketler/cinden-afrikaya-restoran-teknolojilerinde-turk-imzasi-atp-zenia-15-ulkede-4300u-askin-restorana-ulasti-haberi-940443",
+    "tarih": "2026-12-29T05:50:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "egirisim.com/2026/12/29/startup-battlefield-200de-one-cikan-otomotiv-ulasim-uzay-ve-savunma-girisimleri",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T05:30:51+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Egirişim",
+    "baslik": "Startup Battlefield 200’de öne çıkan otomotiv, ulaşım, uzay ve savunma girişimleri",
+    "link": "https://egirisim.com/2026/12/29/startup-battlefield-200de-one-cikan-otomotiv-ulasim-uzay-ve-savunma-girisimleri/",
+    "tarih": "2026-12-29T05:30:51+00:00"
+   }
+  ],
+  "baslik": "TechCrunch, 2026 yılı ulaşım ve uzay girişimi seçkisini açıkladı",
+  "kisa": "Startup Battlefield 200 programına katılan 17 girişim otomotiv, savunma ve uzay alanında teknolojiler geliştiriyor.",
+  "ozet": "TechCrunch, Disrupt 2026 kapsamında öne çıkan 17 girişimi otomotiv, ulaşım, savunma ve uzay kategorilerinde derledi. Seçkide sürücü yorgunluğunu temassız ölçen Neumo, nadir toprak elementi kullanmayan motor üreticisi Modal Motors ve yörüngede veri işleme teknolojisi geliştiren Satlyt gibi şirketler yer alıyor. Girişimler, filo güvenliğinden uydu manevralarının otomasyonuna kadar farklı operasyonel süreçlere odaklanıyor.",
+  "anlam": "Yeni teknolojiler üzerine bir iş kuruyorsan, dünya çapındaki etkinliklerde hangi alanların ilgi gördüğünü incelemek, kendi rotanı çizmen için iyi bir pusula olabilir.",
+  "sayfa": "techcrunch-2026-yili-ulasim-ve-uzay-girisimi-seckisini-acikl-bd0ab1"
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2026/12/29/itb-baskani-tuncer-2027den-umutluyuz",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T03:50:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İTB Başkanı Tuncer: 2027’den umutluyuz",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/29/itb-baskani-tuncer-2027den-umutluyuz",
+    "tarih": "2026-12-29T03:50:20+00:00"
+   }
+  ]
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/29/ruzgar-gullerine-ikinci-hayat",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T03:50:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Rüzgar güllerine ikinci hayat",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/29/ruzgar-gullerine-ikinci-hayat",
+    "tarih": "2026-12-29T03:50:20+00:00"
+   }
+  ],
+  "baslik": "İzmir Ekonomi Üniversitesi öğrencilerinden rüzgar türbini kanatları için tasarım projesi",
+  "kisa": "Tasarım maratonuna katılan üniversiteliler, ömrünü tamamlamış rüzgar türbini kanatlarını ekolojik yaşam alanlarına dönüştürmeyi hedefliyor.",
+  "ozet": "Blades2Build projesi kapsamında düzenlenen tasarım maratonunda, öğrenciler rüzgar türbini kanatlarını yeniden kullanmak üzere projeler geliştirdi. İzmir Ekonomi Üniversitesi FIZZ grubu, dev kanatları sosyal yaşam alanlarına dönüştüren tasarımıyla birinci oldu. Etkinlik, yenilenebilir enerji tesislerinin kurulumu kadar, kullanım süresi dolan parçaların çevreye zarar vermeden geri dönüştürülmesinin gerekliliğini gündeme getirdi.",
+  "anlam": "Atık yönetimi ve geri dönüşüm, özellikle sanayide maliyeti düşürmenin yanında yeni iş modelleri yaratmak için de artık kaçınılmaz bir alan.",
+  "sayfa": "izmir-ekonomi-universitesi-ogrencilerinden-ruzgar-turbini-ka-88b791"
+ },
+ {
+  "id": "yeniasir.com.tr/ege/aydin/2026/12/29/efelerde-kestaneli-lezzetler-yarisacak",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T03:50:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Efeler’de kestaneli lezzetler yarışacak",
+    "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/29/efelerde-kestaneli-lezzetler-yarisacak",
+    "tarih": "2026-12-29T03:50:20+00:00"
+   }
+  ]
+ },
+ {
+  "id": "dunya.com/ekonomi/ashib-baskan-yardimcisi-yamanyilmaz-liman-tarifeleri-ihracatcinin-rekabetini-zayiflatiyor-haberi-852467",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-28T21:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "ASHİB Başkan Yardımcısı Yamanyılmaz: Liman tarifeleri ihracatçının rekabetini zayıflatıyor",
+    "link": "https://www.dunya.com/ekonomi/ashib-baskan-yardimcisi-yamanyilmaz-liman-tarifeleri-ihracatcinin-rekabetini-zayiflatiyor-haberi-852467",
+    "tarih": "2026-12-28T21:00:00+00:00"
+   }
+  ]
+ },
+ {
+  "id": "dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-28T21:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "219 yıllık lezzet mirasına 165 milyon TL’lik yatırım",
+    "link": "https://www.dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468",
+    "tarih": "2026-12-28T21:00:00+00:00"
+   }
+  ]
  }
 ]
