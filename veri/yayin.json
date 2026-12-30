@@ -1233,21 +1233,6 @@
   "sayfa": "aksa-jenerator-alkhorayef-energy-systems-in-cogunluk-hissesi-3af848"
  },
  {
-  "id": "dunya.com/sirketler/garanti-bbva-mastercard-ve-masrafftan-yeni-ticari-kart-sirket-harcamalarina-yapay-zeka-destegi-haberi-851994",
-  "kategori": "yapay-zeka",
-  "puan": 3,
-  "tarih": "2026-12-23T13:31:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Dünya",
-    "baslik": "Garanti BBVA, Mastercard ve Masraff'tan yeni ticari kart: Şirket harcamalarına yapay zekâ desteği",
-    "link": "https://www.dunya.com/sirketler/garanti-bbva-mastercard-ve-masrafftan-yeni-ticari-kart-sirket-harcamalarina-yapay-zeka-destegi-haberi-851994",
-    "tarih": "2026-12-23T13:31:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "ekonomim.com/sirketler/mercan-kimya-fevup-brandsdeki-payini-yuzde-75e-yukseltti-haberi-939401",
   "kategori": "yatirim",
   "puan": 3,
@@ -1265,21 +1250,6 @@
   "ozet": "Mercan Kimya, Fevup Brands firmasında bulunan payını yüzde 75 oranına yükseltti. Türkiye Cumhuriyeti Ticaret Bakanlığı tarafından E-İhracat Konsorsiyumu unvanı alan Fevup Brands, yerli markaların küresel pazarlara girmesine öncülük ediyor. Şirket, çoklu marka e-ticaret yapısı ve uluslararası ağıyla operasyonlarını sürdürüyor.",
   "anlam": "Ürünlerini yurtdışına internetten satmak istiyorsan, bu tür konsorsiyum statüsündeki firmalarla temas kurmayı düşünebilirsin.",
   "sayfa": "mercan-kimya-fevup-brands-sirketindeki-hissesini-yuzde-75-se-22ed8b"
- },
- {
-  "id": "egedesonsoz.com/izmirde-rezidansa-ozel-milyarlik-yat-limani-esenler-erokspor-detayi",
-  "kategori": "ege",
-  "puan": 4,
-  "tarih": "2026-12-23T12:05:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Ege'de Sonsöz",
-    "baslik": "İzmir'de rezidansa özel milyarlık yat limanı... Esenler Erokspor detayı!",
-    "link": "https://www.egedesonsoz.com/izmirde-rezidansa-ozel-milyarlik-yat-limani-esenler-erokspor-detayi",
-    "tarih": "2026-12-23T12:05:00+00:00"
-   }
-  ],
-  "deneme": 3
  },
  {
   "id": "egedesonsoz.com/egiadda-ozhelvaci-donemi-bitiyor",
@@ -1643,6 +1613,12 @@
     "baslik": "Stanford: Yapay zekânın faturası 2027'de kesilecek",
     "link": "https://www.bloomberght.com/stanford-yapay-zeknin-faturasi-2027de-kesilecek-3798747",
     "tarih": "2026-12-24T13:15:09+00:00"
+   },
+   {
+    "kaynak": "Dünya",
+    "baslik": "Yapay zekanın su ve elektrik faturası büyüyor: 2027 için dikkat çeken tahmin",
+    "link": "https://www.dunya.com/ekonomi/yapay-zekanin-su-ve-elektrik-faturasi-buyuyor-2027-icin-dikkat-ceken-tahmin-haberi-852290",
+    "tarih": "2026-12-26T12:47:00+00:00"
    }
   ],
   "baslik": "Stanford İnsan Merkezli Yapay Zekâ Enstitüsü 2027 risklerini açıkladı",
@@ -2841,21 +2817,6 @@
   "sayfa": "mahmut-ozgener-den-cumhurbaskani-erdogan-a-menemen-yatirimi-edeeed"
  },
  {
-  "id": "dunya.com/ekonomi/yapay-zekanin-su-ve-elektrik-faturasi-buyuyor-2027-icin-dikkat-ceken-tahmin-haberi-852290",
-  "kategori": "yapay-zeka",
-  "puan": 3,
-  "tarih": "2026-12-26T12:47:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Dünya",
-    "baslik": "Yapay zekanın su ve elektrik faturası büyüyor: 2027 için dikkat çeken tahmin",
-    "link": "https://www.dunya.com/ekonomi/yapay-zekanin-su-ve-elektrik-faturasi-buyuyor-2027-icin-dikkat-ceken-tahmin-haberi-852290",
-    "tarih": "2026-12-26T12:47:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "donanimhaber.com/dunya-kagit-belgelere-geri-donuyor-xerox-hisseleri-firladi--214681",
   "kategori": "yapay-zeka",
   "puan": 4,
@@ -3360,6 +3321,18 @@
     "baslik": "Yapay zeka tabanlı arama motoru optimizasyon girişimi NetRanks, 1,2 milyon dolar yatırım aldı",
     "link": "https://webrazzi.com/2026/12/28/yapay-zeka-tabanli-arama-motoru-optimizasyon-girisimi-netranks-1-2-milyon-dolar-yatirim-aldi/",
     "tarih": "2026-12-28T13:27:01+00:00"
+   },
+   {
+    "kaynak": "Egirişim",
+    "baslik": "Yapay zeka aramalarına odaklanan yerli girişim NetRanks, 1.2 milyon dolar yatırım aldı",
+    "link": "https://egirisim.com/2026/12/30/yapay-zeka-aramalarina-odaklanan-yerli-girisim-netranks-1-2-milyon-dolar-yatirim-aldi/",
+    "tarih": "2026-12-30T08:55:09+00:00"
+   },
+   {
+    "kaynak": "StartupX",
+    "baslik": "Yapay zekâ odaklı yerli girişim Netranks, 1,2 milyon dolar yatırım aldı",
+    "link": "https://startupx.com.tr/yapay-zek-odakli-yerli-girisim-netranks-12-milyon-dolar-yatirim-aldi",
+    "tarih": "2026-12-30T13:06:05+00:00"
    }
   ],
   "baslik": "NetRanks, tohum finansmanıyla ABD'deki büyüme planlarını hızlandırıyor",
@@ -3872,7 +3845,7 @@
     "tarih": "2026-12-29T08:24:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "ekonomim.com/sehirler/kadin-girisimciler-ikiz-donusumle-rekabette-one-cikacak-haberi-940430",
@@ -3998,6 +3971,12 @@
     "baslik": "Mackolik, Mynet'i 450 milyon liraya satın alıyor",
     "link": "https://www.ekonomim.com/sirketler/mackolik-myneti-450-milyon-liraya-satin-aliyor-haberi-940349",
     "tarih": "2026-12-29T04:14:00+00:00"
+   },
+   {
+    "kaynak": "Dünya",
+    "baslik": "Dijital medyada 450 milyon TL'lik satın alma: Mackolik, Mynet'i bünyesine katıyor",
+    "link": "https://www.dunya.com/sirketler/dijital-medyada-450-milyon-tllik-satin-alma-mackolik-myneti-bunyesine-katiyor-haberi-852673",
+    "tarih": "2026-12-30T13:01:00+00:00"
    }
   ],
   "baslik": "Maçkolik platformu Mynet bünyesini devralmak üzere anlaştı",
@@ -4114,7 +4093,7 @@
     "tarih": "2026-12-28T21:00:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468",
@@ -4129,7 +4108,7 @@
     "tarih": "2026-12-28T21:00:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "donanimhaber.com/claude-bilimsel-arastirma-verilerini-sessizce-silerken-yakalandi--214795",
@@ -4491,7 +4470,11 @@
     "tarih": "2026-12-30T03:50:20+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Aksa Kompozit yeni fabrikalar açarak üretim hacmini büyütüyor",
+  "kisa": "Aksa Kompozit, savunma ve havacılık alanındaki yatırımlarını büyüterek 2027 yılında kapasitesini artırmayı hedefliyor.",
+  "ozet": "Aksa Kompozit, havacılık ve savunma alanlarında kompozit ile metal parça üretecek iki yeni tesisi 2026 başında devreye alıyor. Şirket, Tunus'taki fabrikayı ise 2028 başlarında faaliyete geçirmeyi planlıyor. Baykar ve ROKETSAN gibi kurumlarla çalışan firma, Airbus ve Leonardo ile de işbirliği yürütüyor. Yurt içi ve dışındaki yatırımlarına devam eden şirket, 2027 yılında üretimini artırmayı amaçlıyor.",
+  "anlam": "Mersin ya da Manisa'da parça üretiyorsan, bu dev holdinglerin tedarik zincirine girmek için şimdiden kalite belgelerini gözden geçir.",
+  "sayfa": "aksa-kompozit-yeni-fabrikalar-acarak-uretim-hacmini-buyutuyo-f11e16"
  },
  {
   "id": "yeniasir.com.tr/ekonomi/2026/12/30/ege-ihracatinda-hedef-20-milyar-dolari-asmak",
@@ -4626,7 +4609,7 @@
     "tarih": "2026-12-29T21:01:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191",
@@ -4641,7 +4624,11 @@
     "tarih": "2026-12-29T20:21:58+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Nvidia 2026 yılında yapay zekâ şirketlerine yatırımlarını artırdı",
+  "kisa": "Şirket OpenAI ve Anthropic gibi markalara milyarlarca dolar yatırırken yönetimiyle ilgili iddialar yüzünden borsada değer kaybetti.",
+  "ozet": "Nvidia, 2026 boyunca 139 farklı yapay zekâ anlaşmasında yer alarak sektördeki en aktif yatırımcılardan biri oldu. OpenAI şirketine 100 milyar dolara varan yatırım taahhüdünde bulunan firma, Hugging Face platformunu da 12,93 milyar dolara bünyesine kattı. Ancak CEO Jensen Huang hakkındaki iddialar ve Kongre süreci nedeniyle şirketin hisseleri zirvesinden yüzde 40 geriledi.",
+  "anlam": "Şirketin çok başarılı olsa bile yöneticilerin yaşayacağı itibar kayıpları işin finansal dengelerini bir anda altüst edebilir.",
+  "sayfa": "nvidia-2026-yilinda-yapay-zeka-sirketlerine-yatirimlarini-ar-d9d9f0"
  },
  {
   "id": "izgazete.net/yapay-zekada-carpici-2027-ongoruleri-hem-firsat-hem-tehlike-var",
@@ -4713,6 +4700,128 @@
     "tarih": "2026-12-29T18:51:00+00:00"
    }
   ],
+  "deneme": 2
+ },
+ {
+  "id": "donanimhaber.com/microsoft-ai-liderinden-2027-icin-carpici-yapay-zeka-tahminleri--214827",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-30T09:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Microsoft AI CEO'sundan ürküten 2027 tahmini: Yapay zeka kontrolden çıkabilir",
+    "link": "https://www.donanimhaber.com/microsoft-ai-liderinden-2027-icin-carpici-yapay-zeka-tahminleri--214827",
+    "tarih": "2026-12-30T09:00:00+00:00"
+   },
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Microsoft AI CEO'sundan 2027 için 15 ürkütücü öngörü",
+    "link": "https://www.bloomberght.com/microsoft-ai-ceosundan-2027-icin-15-urkutucu-ongoru-3799254",
+    "tarih": "2026-12-30T13:08:02+00:00"
+   },
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Microsoft AI CEO'su Mustafa Süleyman'ın 2027 yılına ilişkin 15 yapay zeka öngörüsü",
+    "link": "https://webrazzi.com/2026/12/30/microsoft-ai-ceosu-mustafa-suleymanin-2027-yilina-iliskin-15-yapay-zeka-ongorusu/",
+    "tarih": "2026-12-30T14:20:00+00:00"
+   }
+  ],
+  "baslik": "Microsoft AI yöneticisi Mustafa Süleyman gelecek döneme dair öngörülerini paylaştı",
+  "kisa": "Mustafa Süleyman, 2027 sonuna kadar yapay zekânın insandan daha yetenekli hale gelebileceğini belirtti.",
+  "ozet": "Microsoft AI CEO'su Mustafa Süleyman, önümüzdeki döneme ilişkin 15 tahminini kamuoyuyla paylaştı. Süleyman, yapay zekânın 2027 sonunda insanlardan daha zeki olabileceğini ve kontrol kaybı yaşanabileceğini ifade etti. Sağlık alanında ise yapay zekânın doktorlardan daha başarılı teşhisler koyabildiğini vurguladı. Şirketlerin güvenlik önlemlerini artırması ve hükümetlerin ortak hareket etmesi gerektiğini kaydetti.",
+  "anlam": "Ofiste rapor hazırlıyorsan veya müşteri hizmetleri yönetiyorsan, bu işlerin büyük kısmını yakında yapay zekâya devredecekleri için kendini şimdiden dijital araçlarda geliştir.",
+  "sayfa": "microsoft-ai-yoneticisi-mustafa-suleyman-gelecek-doneme-dair-e65439"
+ },
+ {
+  "id": "startupx.com.tr/guveni-bir-urune-ceviren-yuz-kunal-shahin-tuketici-psikologu-karakter-okumasi",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2026-12-30T13:07:38+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "StartupX",
+    "baslik": "Güveni Bir Ürüne Çeviren Yüz: Kunal Shah'ın \"Tüketici Psikoloğu\" Karakter Okuması",
+    "link": "https://startupx.com.tr/guveni-bir-urune-ceviren-yuz-kunal-shahin-tuketici-psikologu-karakter-okumasi",
+    "tarih": "2026-12-30T13:07:38+00:00"
+   }
+  ],
+  "baslik": "Kunal Shah tüketici psikolojisini odak noktasına alarak CRED markasını büyüttü",
+  "kisa": "Hindistanlı girişimci insan davranışlarını ve güven unsurunu iş modelinin merkezine koyarak başarılı girişimlere imza attı.",
+  "ozet": "Girişimci Kunal Shah, felsefe eğitiminin ardından 2010'da kurduğu FreeCharge şirketini 2015'te yaklaşık 400 milyon dolara Snapdeal'a sattı. 2018'de hayata geçirdiği CRED markasıyla kredi kartı ödemelerini bir statü deneyimine dönüştürdü. Tüketici psikolojisini derinlemesine inceleyen Shah, geliştirdiği iş modellerinde müşterilerine sunduğu güven duygusunu ana strateji olarak benimsedi.",
+  "anlam": "Müşterilerine sadece bir ürün veya hizmet satma, onların sana neden güveneceğini anlayıp bu bağı güçlendir.",
+  "sayfa": "kunal-shah-tuketici-psikolojisini-odak-noktasina-alarak-cred-f30ead"
+ },
+ {
+  "id": "ekonomim.com/sirketler/bluefarm-tarim-yaban-mersini-fidanlarini-saksiyla-bulusturdu-ipsala-modern-tarimin-kalkinmanin-ve-yuksek-katma-degerli-ihracatin-referansi-olacak-haberi-940704",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-30T10:03:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Bluefarm Tarım yaban mersini fidanlarını saksıyla buluşturdu: İpsala modern tarımın, kalkınmanın ve yüksek katma değerli ihracatın referansı olacak",
+    "link": "https://www.ekonomim.com/sirketler/bluefarm-tarim-yaban-mersini-fidanlarini-saksiyla-bulusturdu-ipsala-modern-tarimin-kalkinmanin-ve-yuksek-katma-degerli-ihracatin-referansi-olacak-haberi-940704",
+    "tarih": "2026-12-30T10:03:00+00:00"
+   }
+  ],
+  "baslik": "Bluefarm Tarım İpsala'da yaban mersini üretimi için ilk fidanları dikti",
+  "kisa": "DCT Trading'in iştiraki Bluefarm Tarım, İpsala'daki çiftliğinde 62 bin fidanı toprakla buluşturdu.",
+  "ozet": "DCT Trading'in bağlı ortaklığı Bluefarm Tarım, İpsala'daki yaban mersini çiftliğinde ilk fidan dikim törenini gerçekleştirdi. İlk aşamada 62 bin fidanın dikildiği tesis için 2028 yılında 90 tonun üzerinde ürün elde edilmesi hedefleniyor. Yönetim Kurulu Başkanı Levent Sadık Ahmet, yatırıma ilişkin değerlendirmelerde bulundu.",
+  "anlam": "Ege'de tarım ya da gıda işiyle uğraşıyorsan, büyük ölçekli bu tür yeni yatırımları takip ederek bölgesel tedarik zincirindeki fırsatları değerlendirebilirsin.",
+  "sayfa": "bluefarm-tarim-ipsala-da-yaban-mersini-uretimi-icin-ilk-fida-a9d137"
+ },
+ {
+  "id": "dunya.com/ekonomi/abden-kahve-kakao-ve-mobilyaya-yeni-sart-ihracatta-yeni-donem-basladi-haberi-852661",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-30T10:02:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "AB'den kahve, kakao ve mobilyaya yeni şart! İhracatta yeni dönem başladı",
+    "link": "https://www.dunya.com/ekonomi/abden-kahve-kakao-ve-mobilyaya-yeni-sart-ihracatta-yeni-donem-basladi-haberi-852661",
+    "tarih": "2026-12-30T10:02:00+00:00"
+   }
+  ],
   "deneme": 1
+ },
+ {
+  "id": "ekonomim.com/sehirler/aky-technology-6-kitada-88-ulkeye-ihracat-gerceklestiriyor-haberi-940687",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2026-12-30T08:42:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "AKY Technology, 6 kıtada 88 ülkeye ihracat gerçekleştiriyor",
+    "link": "https://www.ekonomim.com/sehirler/aky-technology-6-kitada-88-ulkeye-ihracat-gerceklestiriyor-haberi-940687",
+    "tarih": "2026-12-30T08:42:00+00:00"
+   }
+  ],
+  "baslik": "AKY Technology Mersin'den dünya pazarına kuru gıda makineleri satıyor",
+  "kisa": "Mersin merkezli AKY Technology, geliştirdiği ileri teknoloji makinelerle dünya genelinde 88 ülkeye ulaşıyor.",
+  "ozet": "Mersin tabanlı AKY Technology, kuru gıda sektörüne yönelik anahtar teslim tesisler ve ileri teknoloji makineler üretiyor. Yaklaşık 400 farklı ürün sunan şirket, Ar-Ge yatırımları sayesinde küresel pazarda büyümeye devam ediyor. Türk mühendislik gücünü arkasına alan firma, şu anda altı kıtada toplam 88 ülkeye ihracat gerçekleştiriyor.",
+  "anlam": "Mersin çevresinde makine yedek parçası üreten bir atölyen varsa, bu büyüklükteki firmaların alt yüklenicisi olmak için kapılarını çalabilirsin.",
+  "sayfa": "aky-technology-mersin-den-dunya-pazarina-kuru-gida-makineler-8d2297"
+ },
+ {
+  "id": "ekonomim.com/sehirler/tosbi-su-geri-kazanimina-odaklandi-haberi-940661",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-30T07:41:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "TOSBİ, su geri kazanımına odaklandı",
+    "link": "https://www.ekonomim.com/sehirler/tosbi-su-geri-kazanimina-odaklandi-haberi-940661",
+    "tarih": "2026-12-30T07:41:00+00:00"
+   }
+  ],
+  "baslik": "Tire Organize Sanayi Bölgesi ileri arıtma tesisi kuruyor",
+  "kisa": "Yeşil sertifikalı bölge, kaynakları korumak adına yeni arıtma tesisini 2027 sonunda açacak.",
+  "ozet": "Tire Organize Sanayi Bölgesi, 2027 yılında su ve enerji tasarrufu hamlelerine hız verecek. Bu kapsamda, günlük 7 bin metreküp işleme kapasitesine sahip tesisin 2027 senesinin son ayında faaliyete geçmesi planlanıyor. Ege Bölgesi'nin ilk Yeşil OSB Belgesi sahibi olan bölge, çevreci adımlarıyla dikkat çekiyor.",
+  "anlam": "Tire taraflarında üretim yapıyorsan, bölgedeki bu yeni çevre yatırımları ileride iş süreçlerini doğrudan etkileyebilir.",
+  "sayfa": "tire-organize-sanayi-bolgesi-ileri-aritma-tesisi-kuruyor-b8d9fa"
  }
 ]
