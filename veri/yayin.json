@@ -3494,7 +3494,11 @@
     "tarih": "2026-12-28T10:38:00+00:00"
    }
   ],
-  "deneme": 2
+  "baslik": "Türk Telekom yeni kurduğu kurul ile ileri teknoloji araştırmalarını artıracak",
+  "kisa": "Şirket, 5G altyapısının ardından 6G, yapay zekâ ve kuantum gibi alanlarda milli çalışmaları desteklemeyi amaçlıyor.",
+  "ozet": "Türk Telekom CEO'su Ebubekir Şahin, 5G ile dijital dönüşümde önemli bir aşamaya gelindiğini ifade etti. Kurum, bu sene hayata geçirdiği AR-GE ve İnovasyon Bilim Kurulu ile araştırma kapasitesini yükseltmeyi planlıyor. Çalışmaların 6G, yapay zekâ, kuantum ve yeni nesil ağ teknolojileri üzerine yoğunlaşması bekleniyor.",
+  "anlam": "Yazılım veya altyapı işi yapıyorsan yerli teknoloji projelerini yakından izle; yeni iş imkânları doğabilir.",
+  "sayfa": "turk-telekom-yeni-kurdugu-kurul-ile-ileri-teknoloji-arastirm-68f12d"
  },
  {
   "id": "ekonomim.com/sirketler/20-ulkeye-ihracat-yapan-turk-mobilya-devi-iflas-etti-haberi-940249",
@@ -3830,7 +3834,11 @@
     "tarih": "2026-12-28T20:46:00+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Fal.ai kurucularına Yaşar Üniversitesi'nden dijital dönüşüm ödülü",
+  "kisa": "Yapay zekâ platformu fal.ai'ın sahipleri Burkay Gür ve Görkem Yurtseven, İzmir'de düzenlenen törenle ödüle layık görüldü.",
+  "ozet": "Yaşar Üniversitesi, bu yılki temasını dijital dönüşüm olarak belirlediği Selçuk Yaşar Ödülü'nü ABD'de faaliyet gösteren fal.ai kurucularına takdim etti. Görkem Yurtseven, Türkiye'de çalışan mühendis ekiplerini büyüteceklerini ve İstanbul'un ardından İzmir'de de ofis açmayı planladıklarını belirtti. 16 milyar dolar değerlemeye ulaşan şirketin kurucuları, teknolojinin iş dünyasını hızla değiştirdiğini vurguladı.",
+  "anlam": "Globalde iş yapan şirketlerin Türkiye'de merkez açması, yerel yetenekler için yeni iş kapıları anlamına gelir; fırsatları takip et.",
+  "sayfa": "fal-ai-kurucularina-yasar-universitesi-nden-dijital-donusum-e2ab8e"
  },
  {
   "id": "webrazzi.com/2026/12/29/istanbul-ve-izmirin-toplu-ulasim-agini-tek-haritada-bulusturan-girisim-karsiya",
@@ -3864,7 +3872,7 @@
     "tarih": "2026-12-29T08:24:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "ekonomim.com/sehirler/kadin-girisimciler-ikiz-donusumle-rekabette-one-cikacak-haberi-940430",
@@ -3879,7 +3887,11 @@
     "tarih": "2026-12-29T08:23:00+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Sabriye Şen'den kadın girişimcilere dijital dönüşüm çağrısı",
+  "kisa": "TOBB Bursa Kadın Girişimciler Kurulu Başkanı, kadınların dijital ve yeşil dönüşümde öncü olması gerektiğini vurguladı.",
+  "ozet": "Sabriye Şen, günümüz iş dünyasında yapay zekâ ve sürdürülebilirlik kavramlarının rekabeti kökten değiştirdiğini ifade etti. Kadın girişimcilerin bu teknolojik değişimi sadece izlemekle kalmayıp süreçlere yön veren taraf olması gerektiğini belirtti. Söz konusu dönüşümün ticari faaliyetlerin geleceği açısından belirleyici rol oynayacağı kaydedildi.",
+  "anlam": "İşlerini büyütmek istiyorsan, sosyal medya veya yapay zekâ araçlarını sadece birer hobi gibi değil, işini geliştiren araçlar olarak kullanmayı dene.",
+  "sayfa": "sabriye-sen-den-kadin-girisimcilere-dijital-donusum-cagrisi-8d3d01"
  },
  {
   "id": "egedesonsoz.com/izmir-yoksullukta-zirvede-1-yilda-141-bin-kisi-artti",
@@ -4102,7 +4114,7 @@
     "tarih": "2026-12-28T21:00:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "dunya.com/sirketler/219-yillik-lezzet-mirasina-165-milyon-tllik-yatirim-haberi-852468",
@@ -4117,7 +4129,7 @@
     "tarih": "2026-12-28T21:00:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "donanimhaber.com/claude-bilimsel-arastirma-verilerini-sessizce-silerken-yakalandi--214795",
@@ -4358,5 +4370,349 @@
   "ozet": "Cüneyd Zapsu kuruculuğundaki Balsu firmasının Türkiye'deki ikinci büyük yatırımı olan HENDEX tesisinde çalışmalar aksadı. Deniz yolu lojistiğindeki gecikmeler ve tasarım revizyonları sebebiyle tesisin seri üretime geçiş tarihi 11 hafta ertelenerek Mart 2027 olarak güncellendi. Şirket, fındık kabuğunu aktif karbona dönüştüreceği projeden 25 milyon dolar gelir sağlama beklentisini sürdürüyor.",
   "anlam": "Üretim tesisi planlarken tedarik ve lojistik gecikmelerini hesaba katıp bütçeni ve takvimini her zaman esnek tutmalısın.",
   "sayfa": "balsu-findik-kabugundan-aktif-karbon-uretecegi-yeni-tesisin-64302b"
+ },
+ {
+  "id": "dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T21:07:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "SPK'dan fon tasfiyelerine ilişkin yeni açıklama: 131 fondan 97'si tasfiye edildi",
+    "link": "https://www.dunya.com/ekonomi/spkdan-fon-tasfiyelerine-iliskin-yeni-aciklama-131-fondan-97si-tasfiye-edildi-haberi-852597",
+    "tarih": "2026-12-29T21:07:00+00:00"
+   },
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "SPK'dan 12 yatırım fonu için yeni karar: Tasfiyede son aşamaya gelindi",
+    "link": "https://www.egedesonsoz.com/spkdan-12-yatirim-fonu-icin-yeni-karar-tasfiyede-son-asamaya-gelindi",
+    "tarih": "2026-12-30T06:41:00+00:00"
+   }
+  ],
+  "baslik": "SPK yatırım fonlarına yönelik tasfiye ve düzenleme kararlarını açıkladı",
+  "kisa": "Sermaye Piyasası Kurulu, fon tasfiyelerinde ilerleme kaydederken aracı kurumlara yönelik denetimlerini ve şeffaflık kurallarını güncelledi.",
+  "ozet": "Sermaye Piyasası Kurulu, eylül ayında tasfiyesine karar verilen 131 fondan 97'sinin işlemlerini kapattı. Yatırımcılara bugüne kadar toplam 199,5 milyar lira ödeme yapıldı. Serbest fonlar için BIST 100 hisselerinde yoğunlaşma muafiyeti getirilirken, 1 Ocak 2027 itibarıyla repo işlemleri teminatlandırılmaya başlanacak. Denetim süreçleri kapsamında bazı aracı kurumların faaliyetleri de durduruldu.",
+  "anlam": "Fon yatırımların varsa ödemelerini kontrol et; yeni dönemde portföy dağılımı kuralları değiştiği için fonunun içeriğini yakından takip et.",
+  "sayfa": "spk-yatirim-fonlarina-yonelik-tasfiye-ve-duzenleme-kararlari-ac5ee5"
+ },
+ {
+  "id": "izgazete.net/egeli-akademisyene-tuseb-destegi-proje-nadir-hastaliklarin-tanisi-icin-gelistiriliyor",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-30T06:39:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Egeli akademisyene TÜSEB desteği: Proje, nadir hastalıkların tanısı için geliştiriliyor",
+    "link": "https://www.izgazete.net/egeli-akademisyene-tuseb-destegi-proje-nadir-hastaliklarin-tanisi-icin-gelistiriliyor",
+    "tarih": "2026-12-30T06:39:00+00:00"
+   }
+  ],
+  "baslik": "Ege Üniversitesi araştırmacıları nadir hastalıklar için yerli tanı kiti geliştiriyor",
+  "kisa": "Prof. Dr. Erdal Binboğa önderliğindeki ekip, metabolik hastalıkların erken teşhisi için TÜSEB desteğiyle çalışıyor.",
+  "ozet": "Ege Üniversitesi bünyesinde yürütülen çalışma, ultra nadir kalıtsal metabolik hastalıkların ayrımını kolaylaştırmayı amaçlıyor. 10 akademisyenden oluşan ekip, kandaki mikroRNA'ları kullanarak yerli bir ön tanı kiti prototipi geliştirecek. Proje, hastaların doğru tedaviye daha hızlı ulaşmasını sağlayarak sağlık teknolojilerinde yerli üretimi artırmayı hedefliyor.",
+  "anlam": "Sağlık teknolojilerinde dışa bağımlılığı azaltan bu tür yerli projeler, ileride kendi laboratuvarın ya da kliniğin için daha ulaşılabilir çözümler sunabilir.",
+  "sayfa": "ege-universitesi-arastirmacilari-nadir-hastaliklar-icin-yerl-ed2ce1"
+ },
+ {
+  "id": "izgazete.net/spkdan-yeni-aciklama-serbest-fonlara-sinirlama-degisti",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-30T06:26:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "SPK’dan yeni açıklama: Serbest fonlara sınırlama değişti",
+    "link": "https://www.izgazete.net/spkdan-yeni-aciklama-serbest-fonlara-sinirlama-degisti",
+    "tarih": "2026-12-30T06:26:00+00:00"
+   }
+  ],
+  "baslik": "Sermaye Piyasası Kurulu'ndan serbest fon muafiyetlerinde yeni düzenleme",
+  "kisa": "Sermaye Piyasası Kurulu, serbest fonların BIST 100 Endeksi'ne yönelik portföy muafiyet alanını genişletti.",
+  "ozet": "Sermaye Piyasası Kurulu, serbest fonların hisse yoğunlaşma kısıtlamalarında BIST 30 Endeksi için sağladığı muafiyeti BIST 100 Endeksi'ne çıkardı. Ayrıca, tasfiyesi planlanan bazı yatırım fonlarının süreci yönetilirken, işlemleri durdurulan portföy yönetim şirketlerine bağlı fonlarda mutabakat adımları atıldı. Borsa para piyasası işlemleri ise gelecek yılın başından itibaren Takasbank üzerinden teminat altına alınacak.",
+  "anlam": "Finansal piyasalardaki kural değişiklikleri portföy stratejilerini etkileyebilir, fon tercihlerini gözden geçirirken güncel tebliğleri mutlaka incele.",
+  "sayfa": "sermaye-piyasasi-kurulu-ndan-serbest-fon-muafiyetlerinde-yen-f78190"
+ },
+ {
+  "id": "egedesonsoz.com/dakikalarla-yarisin-agir-bedeli-izmirde-1-yilda-15-can-kaybi",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-30T06:14:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Dakikalarla yarışın ağır bedeli: İzmir’de 1 yılda 15 can kaybı!",
+    "link": "https://www.egedesonsoz.com/dakikalarla-yarisin-agir-bedeli-izmirde-1-yilda-15-can-kaybi",
+    "tarih": "2026-12-30T06:14:00+00:00"
+   }
+  ],
+  "baslik": "İzmir Motosikletli Kuryeler Derneği hızlı teslimat baskısının ağır sonuçlarını açıkladı",
+  "kisa": "İzmir’de son bir yılda 15 kuryenin hayatını kaybetmesi, sektördeki eğitim ve çalışma koşullarını tartışmaya açtı.",
+  "ozet": "İzmir Motosikletli Kuryeler Derneği Başkanı Burhan Akgül, yoğun teslimat baskısı ve yetersiz eğitimler nedeniyle kazaların iki katına çıktığını belirtti. Kentte bir yılda 15'ten fazla kurye yaşamını yitirdi. Akgül, kuryelere devlet destekli sürüş eğitimleri verilmesini talep ediyor. Kurumsal firmaların algoritmik puanlama sistemleri ise kuryeleri trafikte daha büyük riskler almaya zorluyor.",
+  "anlam": "Eğer işletmende kurye çalıştırıyorsan, onları çok kısa sürede teslimat yapmaları için zorlamak yerine güvenliklerini önceliğin yap; bir paket için kimsenin canı tehlikeye atılmamalı.",
+  "sayfa": "izmir-motosikletli-kuryeler-dernegi-hizli-teslimat-baskisini-9591d2"
+ },
+ {
+  "id": "dunya.com/ekonomi/spkden-6-fonun-tasfiyesine-3-sirketin-birlesmesine-onay-haberi-852595",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T19:57:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "SPK'den 6 fonun tasfiyesine, 3 şirketin birleşmesine onay",
+    "link": "https://www.dunya.com/ekonomi/spkden-6-fonun-tasfiyesine-3-sirketin-birlesmesine-onay-haberi-852595",
+    "tarih": "2026-12-29T19:57:00+00:00"
+   },
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "SPK'dan 6 yatırım fonu için tasfiye kararı",
+    "link": "https://www.egedesonsoz.com/spkdan-6-yatirim-fonu-icin-tasfiye-karari",
+    "tarih": "2026-12-30T05:02:00+00:00"
+   }
+  ],
+  "baslik": "SPK altı yatırım fonunun tasfiyesine onay verdi",
+  "kisa": "Sermaye Piyasası Kurulu, dört farklı portföy yönetim şirketinin altı fonunun tasfiye talebini olumlu karşıladı.",
+  "ozet": "Sermaye Piyasası Kurulu, 29 Aralık 2026 tarihli bülteninde Aktif, Azimut, Inveo ve RE-PIE portföy yönetim şirketlerine ait toplam altı fonun tasfiyesine izin verdi. Tasfiye süreciyle fonlardaki varlıkların nakde dönüştürülerek yatırımcılara dağıtılması hedefleniyor. Aynı bültende, Statech Portföy Yönetimi tarafından kurulan bir hisse senedi fonunun ihracına yönelik izahname talebi ise kabul edildi.",
+  "anlam": "Yatırım fonu alırken sadece geçmiş kazanca bakma, fonun tasfiye süreçlerini veya yönetim şirketinin durumunu da ara sıra kontrol et.",
+  "sayfa": "spk-alti-yatirim-fonunun-tasfiyesine-onay-verdi-8dd44b"
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2026/12/30/savunma-ve-havaciligin-govdesinde-turk-imzasi",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-30T03:50:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Savunma ve havacılığın gövdesinde Türk imzası",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/30/savunma-ve-havaciligin-govdesinde-turk-imzasi",
+    "tarih": "2026-12-30T03:50:20+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2026/12/30/ege-ihracatinda-hedef-20-milyar-dolari-asmak",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-30T03:50:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Ege ihracatında hedef 20 milyar doları aşmak",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/30/ege-ihracatinda-hedef-20-milyar-dolari-asmak",
+    "tarih": "2026-12-30T03:50:20+00:00"
+   }
+  ],
+  "baslik": "Ege İhracatçı Birlikleri 2027 yılında 20 milyar dolar barajını aşmayı hedefliyor",
+  "kisa": "Ege bölgesi ihracatçıları, zorlu maliyet koşullarına rağmen pazar çeşitliliğini artırarak yılı büyümeyle tamamlamayı planlıyor.",
+  "ozet": "Ege İhracatçı Birlikleri Koordinatör Başkanı Muhammet Öztürk, 2026 yılı ihracat verilerini değerlendirerek gelecek hedeflerini paylaştı. Yüksek maliyetler ve kur değişimlerine karşın yeni pazarlara odaklanan birlik, 2027'de 20 milyar dolarlık ihracat hacmine ulaşmayı amaçlıyor. Bu süreçte fuarlar, sektörel etkinlikler ve uzmanlık eğitimleriyle ihracatçıların desteklenmesi planlanıyor. İhracatçıların küresel rekabet gücünü koruması için dijitalleşme ve markalaşma öncelikli gündem maddeleri arasında yer alıyor.",
+  "anlam": "Ege'de üretim yapıyorsan, ihracat desteklerini ve düzenlenen eğitimleri takip ederek işini farklı ülkelere açma fırsatı yakalayabilirsin.",
+  "sayfa": "ege-ihracatci-birlikleri-2027-yilinda-20-milyar-dolar-baraji-d33fcf"
+ },
+ {
+  "id": "dunya.com/sirketler/kalyondan-abd-hamlesi-ve-7-milyar-dolarlik-suriye-yatirimi-haberi-852571",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-29T21:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Kalyon’dan ABD hamlesi ve 7 milyar dolarlık Suriye yatırımı",
+    "link": "https://www.dunya.com/sirketler/kalyondan-abd-hamlesi-ve-7-milyar-dolarlik-suriye-yatirimi-haberi-852571",
+    "tarih": "2026-12-29T21:00:00+00:00"
+   },
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Türk mühendisliği dünyaya açılıyor",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/30/turk-muhendisligi-dunyaya-aciliyor",
+    "tarih": "2026-12-30T03:50:20+00:00"
+   }
+  ],
+  "baslik": "Kalyon İnşaat yurt dışı altyapı projelerine hız veriyor",
+  "kisa": "Kalyon İnşaat, 2027'de Suriye ve Birleşik Arap Emirlikleri'ndeki büyük altyapı projelerine odaklanacak.",
+  "ozet": "Kalyon İnşaat, Suriye'de 7 milyar dolarlık yatırımla 5 bin megavatlık enerji santralleri kurmak için çalışmalara 2027'de başlıyor. Birleşik Arap Emirlikleri'nde ise hızlı tren hattı inşasını sürdüren şirket, Türkiye'de İstanbul Havalimanı yatırımları ve demir yolu projelerine devam ediyor. Firma, Türk mühendislik gücünü uluslararası dev projelere taşımayı ana hedefi olarak belirledi.",
+  "anlam": "Büyük inşaat veya enerji projelerinde malzeme sağlıyorsan, Kalyon'un yurt dışı tedarik süreçlerini ve iş ortaklıklarını yakından izle.",
+  "sayfa": "kalyon-insaat-yurt-disi-altyapi-projelerine-hiz-veriyor-f89a0f"
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2026/12/30/izsudan-izmire-85-milyar-liralik-altyapi-yatirimi",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-30T03:50:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İZSU’dan İzmir’e 8,5 milyar liralık altyapı yatırımı",
+    "link": "https://www.yeniasir.com.tr/izmir/2026/12/30/izsudan-izmire-85-milyar-liralik-altyapi-yatirimi",
+    "tarih": "2026-12-30T03:50:20+00:00"
+   }
+  ],
+  "baslik": "İZSU Genel Müdürlüğü 2026 yılında 8,5 milyar liralık altyapı çalışması tamamladı",
+  "kisa": "İzmir'in su ve kanalizasyon altyapısını yenileyen İZSU, 2027 bütçesini 18,2 milyar lira olarak duyurdu.",
+  "ozet": "İZSU Genel Müdürlüğü, 2026 yılında 439 kilometre yeni hat döşeyerek 8,5 milyar liralık yatırım yaptı. Kuraklığa karşı 40 sondaj kuyusu açan kurum, İzmir Körfezi'nden 1 milyon 700 bin ton dip çamuru temizledi. Dikili ve Aliağa’da atık su arıtma tesisi projelerini başlatan idare, çalışmalarını kentin birçok noktasında sürdürüyor. Gelecek yıl için ise yatırım bütçesi iki katından fazla artırılarak 18,2 milyar lira seviyesine yükseltildi.",
+  "anlam": "İzmir'de inşaat veya altyapı işleri yapıyorsan, İZSU'nun 18,2 milyar liralık yeni bütçesiyle açacağı ihaleleri ve projeleri şimdiden takibine al.",
+  "sayfa": "izsu-genel-mudurlugu-2026-yilinda-8-5-milyar-liralik-altyapi-3243db"
+ },
+ {
+  "id": "yeniasir.com.tr/ege/manisa/2026/12/30/hintli-milyarderin-yuzen-sarayi-egede",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-30T03:50:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Hintli milyarderin yüzen sarayı Ege’de",
+    "link": "https://www.yeniasir.com.tr/ege/manisa/2026/12/30/hintli-milyarderin-yuzen-sarayi-egede",
+    "tarih": "2026-12-30T03:50:20+00:00"
+   }
+  ],
+  "baslik": "Milyarder Lakshmi Mittal'in lüks yatı Marmaris'te",
+  "kisa": "Dünyanın önde gelen çelik üreticilerinden Lakshmi Mittal'e ait 300 milyon dolarlık mega yat Marmaris Limanı'na ulaştı.",
+  "ozet": "Arcelor Mittal'in başındaki isim Lakshmi Mittal'in sahibi olduğu ALAIYA isimli özel yat, Muğla'nın Marmaris ilçesine demir attı. İçerisinde özel sinema, güzellik alanı ve yüzme havuzu gibi imkanlar barındıran araç dikkat çekti. Yüzen bir sarayı andıran yatta ayrıca ulaşımı kolaylaştıran iki helikopter pisti bulunuyor.",
+  "anlam": "Turizm ve liman işletmeciliği yapıyorsan, bu tür yüksek bütçeli teknelerin rotasını izlemek müşteri profilini anlamana yardımcı olabilir.",
+  "sayfa": "milyarder-lakshmi-mittal-in-luks-yati-marmaris-te-b69dd8"
+ },
+ {
+  "id": "bloomberght.com/gumruk-musavirligi-ucret-tarifesi-guncellendi-3799194",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T21:55:30+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Gümrük müşavirliği ücret tarifesi güncellendi",
+    "link": "https://www.bloomberght.com/gumruk-musavirligi-ucret-tarifesi-guncellendi-3799194",
+    "tarih": "2026-12-29T21:55:30+00:00"
+   }
+  ],
+  "baslik": "Gümrük müşavirliği asgari ücret tarifesinde indirim oranları düzenlendi",
+  "kisa": "Ticaret Bakanlığı'nın yayımladığı yeni düzenlemeyle ihracat işlemlerine ilişkin indirim limitlerinde değişikliğe gidildi.",
+  "ozet": "Resmi Gazete'de yayımlanan tebliğ ile gümrük müşavirliği hizmetlerinde uygulanacak asgari ücret tarifesi yeniden belirlendi. Dış ticaret firmaları ve özel sertifikalı işletmelerin ihracat süreçlerinde faydalanabildiği indirim oranı yüzde 20 seviyesinden yüzde 15'e çekildi. Söz konusu yeni düzenleme uygulamaya 1 Ocak 2027 tarihi itibarıyla girecek.",
+  "anlam": "Dış ticaretle uğraşıyorsan, gümrük masraflarının önümüzdeki yıl bir miktar artacağını bilerek bütçeni şimdiden buna göre düzenle.",
+  "sayfa": "gumruk-musavirligi-asgari-ucret-tarifesinde-indirim-oranlari-a9dc9f"
+ },
+ {
+  "id": "bloomberght.com/spk-yatirim-fonlarina-yonelik-duzenlemelerin-ayrintilarini-acikladi-3799192",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-29T21:19:40+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "SPK, yatırım fonlarına yönelik düzenlemelerin ayrıntılarını açıkladı",
+    "link": "https://www.bloomberght.com/spk-yatirim-fonlarina-yonelik-duzenlemelerin-ayrintilarini-acikladi-3799192",
+    "tarih": "2026-12-29T21:19:40+00:00"
+   }
+  ],
+  "baslik": "SPK yatırım fonlarında yeni kuralları ve tasfiye süreçlerini duyurdu",
+  "kisa": "Sermaye Piyasası Kurulu, yatırımcıları korumak ve sistemik riskleri azaltmak amacıyla fon düzenlemelerinde önemli değişikliklere gitti.",
+  "ozet": "Sermaye Piyasası Kurulu, 131 yatırım fonunun tasfiye sürecini yönetiyor ve 97'sinin işlemleri tamamlandı. Yatırımcı güvenini artırmak için BIST 100 hisselerine muafiyet getiren kurum, fon işlemlerine ek teminat zorunluluğu ekledi. Ayrıca, 25 Ocak 2027 tarihinden itibaren borsada işlem gören şirketlerin ortaklık yapılarının daha ayrıntılı şekilde kamuoyuna açıklanmasına karar verildi.",
+  "anlam": "Yatırım fonlarına ilgin varsa, fonunun hangi endeksleri kapsadığını ve yeni teminat kurallarını mutlaka bir uzmanla kontrol et.",
+  "sayfa": "spk-yatirim-fonlarinda-yeni-kurallari-ve-tasfiye-sureclerini-aeac17"
+ },
+ {
+  "id": "egedesonsoz.com/ankara-izmir-hizli-treninde-yeni-gelisme",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-29T21:01:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Ankara-İzmir hızlı treninde yeni gelişme!",
+    "link": "https://www.egedesonsoz.com/ankara-izmir-hizli-treninde-yeni-gelisme",
+    "tarih": "2026-12-29T21:01:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-29T20:21:58+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Nvidia, 2026'da yapay zeka şirketlerine yatırımlarını arttırdı",
+    "link": "https://www.bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191",
+    "tarih": "2026-12-29T20:21:58+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "izgazete.net/yapay-zekada-carpici-2027-ongoruleri-hem-firsat-hem-tehlike-var",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-29T19:40:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Yapay zekada çarpıcı 2027 öngörüleri: Hem fırsat hem tehlike var",
+    "link": "https://www.izgazete.net/yapay-zekada-carpici-2027-ongoruleri-hem-firsat-hem-tehlike-var",
+    "tarih": "2026-12-29T19:40:00+00:00"
+   }
+  ],
+  "baslik": "Süleyman yapay zekâ teknolojisi için 2027 öngörülerini ve güvenlik uyarılarını paylaştı",
+  "kisa": "Öngörülerinde süper zekâ risklerine dikkat çeken Süleyman, ülkelerin ve teknoloji şirketlerinin güvenlik alanında ortak çalışması gerektiğini vurguladı.",
+  "ozet": "Süleyman, 2027 yılına yönelik paylaştığı 15 öngörüde yapay zekânın insan zekâsını geride bırakabileceğine dikkati çekti. Öncü laboratuvarların hesaplama gücünü 100 kat artıracağını belirten Süleyman, güvenliğin ön planda tutulmasını istedi. Süreçte Çin ve Batı ülkelerinin işbirliği yapması gerektiğini vurguladı. Ayrıca biyoloji ve tıp alanında büyük gelişmeler yaşanacağını da sözlerine ekledi.",
+  "anlam": "İşinde yapay zekâ araçları kullanıyorsan güvenlik ve veri gizliliği kurallarını şimdiden gözden geçirmelisin.",
+  "sayfa": "suleyman-yapay-zeka-teknolojisi-icin-2027-ongorulerini-ve-gu-66304d"
+ },
+ {
+  "id": "donanimhaber.com/meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor--214808",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-29T19:34:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Meta'nın Muse Network'ü, farklı kullanıcıların yapay zekâ ajanlarını birbirine bağlıyor",
+    "link": "https://www.donanimhaber.com/meta-nin-yapay-zek-asistanlari-artik-birlikte-calisabiliyor--214808",
+    "tarih": "2026-12-29T19:34:00+00:00"
+   }
+  ],
+  "baslik": "Meta geliştirdiği yeni ağ sistemiyle farklı kullanıcıların yapay zekâ ajanlarını bağladı",
+  "kisa": "Muse Network adı verilen altyapı sayesinde dijital asistanlar takvimleri çakıştırmadan ortak günlük planlamalar yapabiliyor.",
+  "ozet": "Meta, kullanıcıların dijital asistanlarını birbiriyle iletişime geçiren Muse Network altyapısını tanıttı. Sistem sayesinde farklı kişilerin yapay zekâ ajanları ortaklaşa hareket edebiliyor. Asistanlar takvim verilerini karşılaştırarak birlikte planlar hazırlıyor ve gündelik işleri kolayca yürütüyor.",
+  "anlam": "Müşterilerinle randevu planlarken vakit kaybediyorsan takvimini yapay zekâ asistanlarına bağlama seçeneğini takip et.",
+  "sayfa": "meta-gelistirdigi-yeni-ag-sistemiyle-farkli-kullanicilarin-y-090a5c"
+ },
+ {
+  "id": "bloomberght.com/italya-ab-destekli-yapay-zeka-veri-merkezi-yarisindan-cekiliyor-3799186",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-29T19:20:27+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "İtalya, AB destekli yapay zeka veri merkezi yarışından çekiliyor",
+    "link": "https://www.bloomberght.com/italya-ab-destekli-yapay-zeka-veri-merkezi-yarisindan-cekiliyor-3799186",
+    "tarih": "2026-12-29T19:20:27+00:00"
+   }
+  ],
+  "baslik": "İtalya yapay zekâ veri merkezi projesine başvurmaktan çekiliyor",
+  "kisa": "İtalyan konsorsiyumu, Avrupa Birliği'nin desteklediği veri merkezi ihalesine yeterli talep endişesiyle katılmama kararı aldı.",
+  "ozet": "İtalya hükümeti ile Telecom Italia ve Leonardo gibi şirketlerin oluşturduğu grup, Avrupa Birliği'nin 10 milyar euroluk fonuyla kurulacak tesisler için teklif vermekten vazgeçti. Söz konusu yatırıma yönelik yeterli piyasa talebinin bulunup bulunmadığı konusundaki tereddütler bu kararda etkili oldu. Başvuru süresi dolan projeyle, ABD merkezli bulut bilişim devlerine rakip olacak yeni altyapı merkezlerinin oluşturulması planlanıyordu.",
+  "anlam": "Büyük bir yatırım planlıyorsan, sadece devlet teşvikine güvenme; önce müşterinin bu ürünü gerçekten satın alıp almayacağına emin ol.",
+  "sayfa": "italya-yapay-zeka-veri-merkezi-projesine-basvurmaktan-cekili-c0a0ae"
+ },
+ {
+  "id": "izgazete.net/altayin-yeni-baskani-meric-yorulmaz-oldu-takimin-en-cok-guven-veren-yonetime-ihtiyaci-var",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2026-12-29T18:51:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "Altay'ın yeni başkanı Meriç Yorulmaz oldu: Takımın en çok güven veren yönetime ihtiyacı var",
+    "link": "https://www.izgazete.net/altayin-yeni-baskani-meric-yorulmaz-oldu-takimin-en-cok-guven-veren-yonetime-ihtiyaci-var",
+    "tarih": "2026-12-29T18:51:00+00:00"
+   }
+  ],
+  "deneme": 1
  }
 ]
