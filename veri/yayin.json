@@ -1519,21 +1519,6 @@
   "sayfa": "smart-solar-ve-volvac-calisanlarinin-bakanlik-onundeki-bekle-70b40d"
  },
  {
-  "id": "izgazete.net/izmirde-ihracatin-tasarim-hamlesi-kagit-ve-ambalaj-sektorunun-yenilikci-tasarimlari-odullendirildi",
-  "kategori": "ege",
-  "puan": 3,
-  "tarih": "2026-12-23T18:23:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "İz Gazete",
-    "baslik": "İzmir'de ihracatın tasarım hamlesi: Kağıt ve ambalaj sektörünün yenilikçi tasarımları ödüllendirildi",
-    "link": "https://www.izgazete.net/izmirde-ihracatin-tasarim-hamlesi-kagit-ve-ambalaj-sektorunun-yenilikci-tasarimlari-odullendirildi",
-    "tarih": "2026-12-23T18:23:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "egirisim.com/2026/12/23/cognition-yapay-zeka-yazilim-gelistiricisi-devini-iphone-ve-ipade-tasidi",
   "kategori": "yapay-zeka",
   "puan": 3,
@@ -4609,7 +4594,7 @@
     "tarih": "2026-12-29T21:01:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "bloomberght.com/nvidia-2026-da-yapay-zeka-sirketlerine-yatirimlarini-arttirdi-3799191",
@@ -4700,7 +4685,7 @@
     "tarih": "2026-12-29T18:51:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "donanimhaber.com/microsoft-ai-liderinden-2027-icin-carpici-yapay-zeka-tahminleri--214827",
@@ -4784,7 +4769,7 @@
     "tarih": "2026-12-30T10:02:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "ekonomim.com/sehirler/aky-technology-6-kitada-88-ulkeye-ihracat-gerceklestiriyor-haberi-940687",
@@ -4823,5 +4808,89 @@
   "ozet": "Tire Organize Sanayi Bölgesi, 2027 yılında su ve enerji tasarrufu hamlelerine hız verecek. Bu kapsamda, günlük 7 bin metreküp işleme kapasitesine sahip tesisin 2027 senesinin son ayında faaliyete geçmesi planlanıyor. Ege Bölgesi'nin ilk Yeşil OSB Belgesi sahibi olan bölge, çevreci adımlarıyla dikkat çekiyor.",
   "anlam": "Tire taraflarında üretim yapıyorsan, bölgedeki bu yeni çevre yatırımları ileride iş süreçlerini doğrudan etkileyebilir.",
   "sayfa": "tire-organize-sanayi-bolgesi-ileri-aritma-tesisi-kuruyor-b8d9fa"
+ },
+ {
+  "id": "donanimhaber.com/oracle-openai-in-yapay-zeka-ciplerini-satin-alacak--214858",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-30T19:55:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Oracle, OpenAI'ın yapay zeka çipleri için 16 milyar dolar borçlanıyor",
+    "link": "https://www.donanimhaber.com/oracle-openai-in-yapay-zeka-ciplerini-satin-alacak--214858",
+    "tarih": "2026-12-30T19:55:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-30T18:22:53+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "SpaceX'in Anthropic modellerini gizlice kullandığı iddiası",
+    "link": "https://www.bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275",
+    "tarih": "2026-12-30T18:22:53+00:00"
+   },
+   {
+    "kaynak": "İz Gazete",
+    "baslik": "SpaceX mühendislerinin Grok'u eğitmek için rakip şirketin modellerini gizlice kullandığı iddia edildi",
+    "link": "https://www.izgazete.net/spacex-muhendislerinin-groku-egitmek-icin-rakip-sirketin-modellerini-gizlice-kullandigi-iddia-edildi",
+    "tarih": "2026-12-30T18:31:00+00:00"
+   },
+   {
+    "kaynak": "Dünya",
+    "baslik": "Yapay zeka yarışında dikkat çeken iddia: Grok, Claude'dan yararlandı",
+    "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/yapay-zeka-yarisinda-dikkat-ceken-iddia-grok-claudedan-yararlandi-haberi-852693",
+    "tarih": "2026-12-30T17:57:00+00:00"
+   }
+  ],
+  "baslik": "SpaceX çalışanlarının rakiplerin yapay zekâ modellerini izinsiz kullandığı öne sürüldü",
+  "kisa": "Grok robotunu eğitmek amacıyla yapılan veri çekme girişimlerinin ortaya çıkması üzerine şirket içi erişimler engellendi.",
+  "ozet": "Amerikan havacılık şirketi SpaceX mühendislerinin Grok isimli sohbet robotunu eğitmek için Anthropic firmasına ait yazılımlardan yararlandığı iddia edildi. Rakip şirketin itirazı sonrasında yüzlerce çalışanın yer aldığı projelerin durdurulduğu aktarıldı. Çalışanların kısıtlamaları aşmak adına kişisel hesaplar kullandığı belirtilirken kurum bünyesinde rakip sistemlerin kullanımı yasaklandı.",
+  "anlam": "İş yaparken başkasının telifli veya gizli ürününü izinsiz kullanma; ileride itibar kaybettirecek cezalara yol açabilir.",
+  "sayfa": "spacex-calisanlarinin-rakiplerin-yapay-zeka-modellerini-izin-f259dd"
+ },
+ {
+  "id": "egedesonsoz.com/bakan-kacirdan-girisimcilere-yil-sonu-mujdesi",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-30T17:49:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Bakan Kacır'dan girişimcilere yıl sonu müjdesi",
+    "link": "https://www.egedesonsoz.com/bakan-kacirdan-girisimcilere-yil-sonu-mujdesi",
+    "tarih": "2026-12-30T17:49:00+00:00"
+   }
+  ],
+  "baslik": "Sanayi ve Teknoloji Bakanlığı 103 girişimciye Mükemmeliyet Mührü verdi",
+  "kisa": "TÜBİTAK BiGG Programı kapsamında seçilen yenilikçi projeler yüzde 3 hisse karşılığında nakit desteği elde edecek.",
+  "ozet": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, çağrı sonuçlarını sosyal ağ üzerinden duyurdu. Hak kazanan girişimciler şirket kurduklarında 1 milyon 350 bin lira tutarında sermaye alacak. Bugüne kadar iki bin yedi yüz elli sekiz girişimcinin hayat bulduğu sistemde teknolojik üretimin artırılması hedefleniyor.",
+  "anlam": "Teknoloji odaklı bir fikrin varsa TÜBİTAK çağrılarını takip et, şirketini kurup ilk sermayeni alma fırsatını kaçırma.",
+  "sayfa": "sanayi-ve-teknoloji-bakanligi-103-girisimciye-mukemmeliyet-m-dfaf07"
+ },
+ {
+  "id": "bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-30T17:20:41+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Küresel bankalar siber güvenlik önlemlerini artırıyor",
+    "link": "https://www.bloomberght.com/kuresel-bankalar-siber-guvenlik-onlemlerini-artiriyor-3799266",
+    "tarih": "2026-12-30T17:20:41+00:00"
+   }
+  ],
+  "baslik": "Yapay zekâlı siber saldırılar küresel bankaları güvenlik önlemlerini artırmaya yöneltti",
+  "kisa": "Çin'deki bankalar elle kontrole dönerken Belçika, Hollanda ve Malta'da dijital hizmetlerde kesintiler yaşandı.",
+  "ozet": "Yapay zekâ destekli siber saldırıların artması üzerine Asya ve Avrupa'daki finans kuruluşları güvenlik tedbirlerini sıkılaştırdı. Çin'deki büyük bankalar kurumsal ödemelerde manuel kontrole geçerken Belçika, Hollanda ve Malta'da çevrim içi hizmetlere erişim kısıtlandı. Hindistan Merkez Bankası 20'den fazla senaryoyla tatbikat isterken Pakistan Merkez Bankası güncelleme kaynaklı geçici aksamalar konusunda uyardı. Fransa Başbakanı Sebastien Lecornu ülkesinin benzersiz bir saldırı dalgasıyla karşı karşıya olduğunu belirtti.",
+  "anlam": "Yurt dışıyla doğrudan paran yoksa bu durum seni etkilemez, ancak banka hesaplarının şifrelerini güncel tutmanda fayda var.",
+  "sayfa": "yapay-zekali-siber-saldirilar-kuresel-bankalari-guvenlik-onl-0d5148"
  }
 ]
