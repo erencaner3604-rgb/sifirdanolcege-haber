@@ -2544,6 +2544,12 @@
     "baslik": "İzmir’in gururu Volt Teknoloji!",
     "link": "https://www.egedesonsoz.com/izmirin-gururu-volt-teknoloji",
     "tarih": "2026-12-26T07:18:00+00:00"
+   },
+   {
+    "kaynak": "Ticaret Gazetesi",
+    "baslik": "KAAN’ın kalbi İzmir’de üretiliyor",
+    "link": "https://ticaretgazetesi.com.tr/2026/12/29/kaanin-kalbi-izmirde-uretiliyor/",
+    "tarih": "2026-12-29T12:20:00+00:00"
    }
   ],
   "baslik": "Volt Teknoloji Kaan savaş uçağı için kritik sistemler üretiyor",
@@ -4192,6 +4198,12 @@
     "baslik": "İzmir, tarımsal örgütlenmede Türkiye liderliğini kovalıyor",
     "link": "https://www.izgazete.net/izmir-tarimsal-orgutlenmede-turkiye-liderligini-kovaliyor",
     "tarih": "2026-12-29T13:55:00+00:00"
+   },
+   {
+    "kaynak": "Ticaret Gazetesi",
+    "baslik": "Tarımsal örgütlenmede Türkiye ikincisi olan İzmir’in 2027 hedefi birincilik",
+    "link": "https://ticaretgazetesi.com.tr/2026/12/28/tarimsal-orgutlenmede-turkiye-ikincisi-olan-izmirin-2027-hedefi-birincilik/",
+    "tarih": "2026-12-28T13:45:00+00:00"
    }
   ],
   "baslik": "İzmir tarımsal örgütlenme alanında Türkiye birinciliğini hedefliyor",
@@ -4946,7 +4958,7 @@
     "tarih": "2026-12-31T08:58:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "webrazzi.com/2026/12/31/pudu-2-milyar-dolari-asan-degerleme-uzerinden-150-milyon-dolar-yatirim-aldi",
@@ -5056,7 +5068,11 @@
     "tarih": "2026-12-31T05:30:00+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Aryum Turizm için konkordato sürecinde bir yıllık kesin mühlet kararı",
+  "kisa": "Mahkeme, İzmir merkezli turizm şirketinin mali yapılandırma talebi doğrultusunda kesin mühlet süresini başlattı.",
+  "ozet": "İzmir 3. Asliye Ticaret Mahkemesi, Aryum Turizm A.Ş. ile şirket sahipleri Yılmaz Şenli ve Berrin Özütürk Şenli hakkında bir yıllık kesin mühlet kararı aldı. Şirketin mali durumunu takip etmek üzere üç kişilik komiser heyeti atandı. Kruvaziyer ve turizm turlarıyla tanınan işletmenin konkordato talebine yönelik nihai duruşma 8 Ocak 2027 tarihine ertelendi. Alacaklıların itirazlarını duruşmadan üç gün önce yazılı olarak iletmeleri bekleniyor.",
+  "anlam": "Turizm sektöründe iş yapıyorsan, büyük ödemeler alacağın firmaların mali durumlarını sözleşme yapmadan önce kontrol etmeyi ihmal etme.",
+  "sayfa": "aryum-turizm-icin-konkordato-surecinde-bir-yillik-kesin-muhl-701ce5"
  },
  {
   "id": "yeniasir.com.tr/ekonomi/2026/12/31/azim-celik-insaat-iflas-etti",
@@ -5076,5 +5092,92 @@
   "ozet": "İzmir 2. Asliye Ticaret Mahkemesi, yüzlerce vatandaşı mağdur ettiği iddia edilen Azim Çelik İnşaat'ın konkordato talebini geri çevirerek iflasına hükmetti. Şirket avukatı Cengiz Varol, kararın henüz kesinleşmediğini ve istinaf yoluna başvuracaklarını belirtti. Daha önce yürütülen soruşturmada şirketin 55 vatandaşın toplam 155 milyon lira zararına yol açtığı öne sürülmüştü.",
   "anlam": "İnşaat sektöründe peşin iş yaparken firmaların mali durumlarını ve hukuki geçmişlerini çok dikkatli incele.",
   "sayfa": "azim-celik-insaat-hakkinda-mahkeme-tarafindan-iflas-karari-v-c3e2f7"
+ },
+ {
+  "id": "donanimhaber.com/epic-games-ceo-su-yapay-zeka-oyunlar-icin-yeni-alternatif--214892",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2026-12-31T17:11:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Epic Games CEO'su: \"Yapay zeka oyunlar için teknoloji olmaktan çıktı\"",
+    "link": "https://www.donanimhaber.com/epic-games-ceo-su-yapay-zeka-oyunlar-icin-yeni-alternatif--214892",
+    "tarih": "2026-12-31T17:11:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "dunya.com/sektorler/bilim-ve-teknoloji/is-dunyasinda-yeni-tartisma-hata-yapan-yapay-zekanin-sorumlulugunu-kim-ustlenecek-haberi-852765",
+  "kategori": "yapay-zeka",
+  "puan": 4,
+  "tarih": "2026-12-31T13:23:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "İş dünyasında yeni tartışma: Hata yapan yapay zekânın sorumluluğunu kim üstlenecek?",
+    "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/is-dunyasinda-yeni-tartisma-hata-yapan-yapay-zekanin-sorumlulugunu-kim-ustlenecek-haberi-852765",
+    "tarih": "2026-12-31T13:23:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "bloomberght.com/timden-abye-made-in-eu-cagrisi-turkiye-disarida-birakilmamali-3799352",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-31T12:12:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "TİM'den AB'ye 'Made in EU' çağrısı: Türkiye dışarıda bırakılmamalı",
+    "link": "https://www.bloomberght.com/timden-abye-made-in-eu-cagrisi-turkiye-disarida-birakilmamali-3799352",
+    "tarih": "2026-12-31T12:12:20+00:00"
+   }
+  ],
+  "baslik": "TİM'den Avrupa Birliği politikaları için ortaklık vurgusu",
+  "kisa": "Türkiye İhracatçılar Meclisi, Avrupa Birliği'nin yeni düzenlemelerinde ülkenin dışarıda bırakılmaması gerektiğini belirtti.",
+  "ozet": "Türkiye İhracatçılar Meclisi Başkan Yardımcısı Baran Çelik, Ticaret Bakanlığı'ndaki toplantıda Made in EU politikası hakkındaki görüşlerini aktardı. Otuz yıllık Gümrük Birliği sürecindeki tedarik zinciri bağlarının korunması gerektiğini savundu. Çelik, Türkiye'nin Avrupa sanayisinin vazgeçilmez bir parçası olduğunu ve eşit şartlar beklediklerini ifade etti. Kamu ve özel sektörün bu süreçte birlikte hareket etmesinin önemine dikkat çekildi.",
+  "anlam": "Avrupa'ya mal satıyorsan alıcına şimdiden sor: yeni kural çıkarsa siparişin etkilenir mi?",
+  "sayfa": "tim-den-avrupa-birligi-politikalari-icin-ortaklik-vurgusu-b4671f"
+ },
+ {
+  "id": "ekonomim.com/sirketler/teamsec-finance-ilk-bono-ihracinda-375-milyon-lira-topladi-haberi-940944",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-31T11:35:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "TeamSec Finance, ilk bono ihracında 375 milyon lira topladı",
+    "link": "https://www.ekonomim.com/sirketler/teamsec-finance-ilk-bono-ihracinda-375-milyon-lira-topladi-haberi-940944",
+    "tarih": "2026-12-31T11:35:00+00:00"
+   }
+  ],
+  "baslik": "TeamSec Finance ilk bono ihracıyla finansman sağladı",
+  "kisa": "TeamSec Finance, gerçekleştirdiği ilk bono ihracı ile nitelikli yatırımcılardan fon elde etti.",
+  "ozet": "Banka dışı finansman şirketi TeamSec Finance, ilk finansman bonosu ihracı operasyonunu tamamladı. Global Menkul Değerler aracılığıyla yapılan işlemde nitelikli yatırımcılardan üç yüz yetmiş beş milyon lira kaynak elde edildi. Şirket, temin edilen bu fonu KOBİ'lerin ve reel sektörün finansman ihtiyaçları için harcayacak.",
+  "anlam": "KOBİ sahibi olarak finansmana ihtiyaç duyuyorsan banka dışı alternatif kaynakları da inceleyebilirsin.",
+  "sayfa": "teamsec-finance-ilk-bono-ihraciyla-finansman-sagladi-3b457b"
+ },
+ {
+  "id": "ticaretgazetesi.com.tr/2026/12/28/izmirde-cig-sut-sektorunun-mevcut-durumu-degerlendirildi",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-28T10:30:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ticaret Gazetesi",
+    "baslik": "İzmir’de çiğ süt sektörünün mevcut durumu değerlendirildi",
+    "link": "https://ticaretgazetesi.com.tr/2026/12/28/izmirde-cig-sut-sektorunun-mevcut-durumu-degerlendirildi/",
+    "tarih": "2026-12-28T10:30:00+00:00"
+   }
+  ],
+  "baslik": "İzmir İl Tarım ve Orman Müdürlüğü çiğ süt sektörü toplantısı yaptı",
+  "kisa": "İzmir'deki toplantıda yeni tip çiğ süt üretim sözleşmeleri ile pazarlama süreçleri masaya yatırıldı.",
+  "ozet": "İzmir İl Tarım ve Orman Müdürlüğü ev sahipliğinde gerçekleştirilen toplantıda, kentteki çiğ süt sektörünün bugünkü durumu ve pazarlama adımları ele alındı. Birlik ve kooperatif yetkililerinin katıldığı buluşmada Tarım ve Orman Bakanlığı'nın yeni tip çiğ süt üretim sözleşmeleri detaylıca değerlendirildi. Toplantıda üreticilerin hak ettikleri kazancı alabilmesi ve sektördeki üretimin devamlılığı için iş birliğinin önemi aktarıldı.",
+  "anlam": "İzmir'de süt üretimiyle uğraşıyorsan, yeni tip sözleşme kurallarını öğrenmek ve kooperatifinle görüşmek için bugün zaman ayır.",
+  "sayfa": "izmir-il-tarim-ve-orman-mudurlugu-cig-sut-sektoru-toplantisi-b6501b"
  }
 ]
