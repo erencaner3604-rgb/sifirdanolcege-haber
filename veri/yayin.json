@@ -1340,27 +1340,6 @@
   "sayfa": "palo-alto-networks-siber-guvenlik-odakli-terra-security-yi-b-9061a1"
  },
  {
-  "id": "dunya.com/sirketler/garanti-bbva-leasing-ve-ifcden-250-milyon-euroluk-finansman-hamlesi-kadin-girisimcilere-ozel-destek-haberi-852075",
-  "kategori": "yatirim",
-  "puan": 4,
-  "tarih": "2026-12-24T08:24:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Dünya",
-    "baslik": "Garanti BBVA Leasing ve IFC’den 250 milyon euroluk finansman hamlesi: Kadın girişimcilere özel destek",
-    "link": "https://www.dunya.com/sirketler/garanti-bbva-leasing-ve-ifcden-250-milyon-euroluk-finansman-hamlesi-kadin-girisimcilere-ozel-destek-haberi-852075",
-    "tarih": "2026-12-24T08:24:00+00:00"
-   },
-   {
-    "kaynak": "Dünya",
-    "baslik": "Garanti BBVA’dan kadın teknoloji girişimcilerine özel destek: Başvurular başladı",
-    "link": "https://www.dunya.com/sirketler/garanti-bbvadan-kadin-teknoloji-girisimcilerine-ozel-destek-basvurular-basladi-haberi-852201",
-    "tarih": "2026-12-25T09:21:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "izgazete.net/izmirde-kadin-ustanin-elinde-taslar-mucevhere-donusturuyor",
   "kategori": "kurucu",
   "puan": 3,
@@ -4769,7 +4748,7 @@
     "tarih": "2026-12-30T10:02:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "ekonomim.com/sehirler/aky-technology-6-kitada-88-ulkeye-ihracat-gerceklestiriyor-haberi-940687",
@@ -4822,7 +4801,11 @@
     "tarih": "2026-12-30T19:55:00+00:00"
    }
   ],
-  "deneme": 1
+  "baslik": "Oracle sirketi OpenAI cipleri icin buyuk borclanmaya gidiyor",
+  "kisa": "Teknoloji devi, yeni nesil yapay zekâ donanimlarini tedarik edebilmek adina milyarlarca dolarlik finansman sagliyor.",
+  "ozet": "Oracle, OpenAI tarafindan tasarlanan ozel islemcileri temin etmek amaciyla Broadcom uzerinden 15,7 milyar dolara varan kredi kullanacak. Yapilan yapilandirmaya gore sirket, alacagi donanimlarin mulkiyetini elinde bulundurarak bunlari OpenAI firmasina kiralayacak. Soz konusu islemciler, kullanicilardan gelen talepleri yanitlama sureclerinde hiz saglamak uzere gelistirildi. Taraflar arasindaki bu finansman adimi daha once resmi bildirimlerde de yer almisti.",
+  "anlam": "Yazilim veya donanim sektorunde kucuk olcekte is yapmiyorsan bu gelisme bugun dogrudan senin isini degistirmez.",
+  "sayfa": "oracle-sirketi-openai-cipleri-icin-buyuk-borclanmaya-gidiyor-38c395"
  },
  {
   "id": "bloomberght.com/spacex-in-anthropic-modellerini-gizlice-kullandigi-iddiasi-3799275",
@@ -4892,5 +4875,206 @@
   "ozet": "Yapay zekâ destekli siber saldırıların artması üzerine Asya ve Avrupa'daki finans kuruluşları güvenlik tedbirlerini sıkılaştırdı. Çin'deki büyük bankalar kurumsal ödemelerde manuel kontrole geçerken Belçika, Hollanda ve Malta'da çevrim içi hizmetlere erişim kısıtlandı. Hindistan Merkez Bankası 20'den fazla senaryoyla tatbikat isterken Pakistan Merkez Bankası güncelleme kaynaklı geçici aksamalar konusunda uyardı. Fransa Başbakanı Sebastien Lecornu ülkesinin benzersiz bir saldırı dalgasıyla karşı karşıya olduğunu belirtti.",
   "anlam": "Yurt dışıyla doğrudan paran yoksa bu durum seni etkilemez, ancak banka hesaplarının şifrelerini güncel tutmanda fayda var.",
   "sayfa": "yapay-zekali-siber-saldirilar-kuresel-bankalari-guvenlik-onl-0d5148"
+ },
+ {
+  "id": "ekonomim.com/sirketler/440-milyon-euro-yatirim-taahhudu-aldi-iflastan-kurtulamadi-500-kisi-issiz-kalabilir-haberi-940935",
+  "kategori": "kurucu",
+  "puan": 4,
+  "tarih": "2026-12-31T10:46:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "440 milyon Euro yatırım taahhüdü aldı, iflastan kurtulamadı: 500 kişi işsiz kalabilir",
+    "link": "https://www.ekonomim.com/sirketler/440-milyon-euro-yatirim-taahhudu-aldi-iflastan-kurtulamadi-500-kisi-issiz-kalabilir-haberi-940935",
+    "tarih": "2026-12-31T10:46:00+00:00"
+   }
+  ],
+  "baslik": "Gropyus milyonlarca euro yatırıma rağmen iflas sürecine girdi",
+  "kisa": "Viyana merkezli Gropyus, 440 milyon Euro taahhüt almasına karşın 50 milyon Euro finansman bulamayarak iflas süreçlerini başlattı.",
+  "ozet": "Robotik ahşap bina üreticisi Gropyus, 2019'dan bu yana büyük yatırım taahhütleri almasına rağmen gerekli finansmanı sağlayamadı. Almanya'daki üç iştiraki için iflas süreci başlarken, Viyana merkezli genel merkezin de aynı adımı atması bekleniyor. Yaşanan bu süreç sonucunda 500 kişinin işsiz kalabileceği belirtiliyor. Bu durum, yüksek yatırımların bile nakit akışı sorunlarını her zaman çözemediğini gösteriyor.",
+  "anlam": "Çalışanların işini kaybetmesi üzücü bir durum; bu haber doğrudan işini kurmak isteyenleri etkilemiyor.",
+  "sayfa": "gropyus-milyonlarca-euro-yatirima-ragmen-iflas-surecine-gird-118e4d"
+ },
+ {
+  "id": "egedesonsoz.com/fon-skandali-sonrasi-dikkat-ceken-istifa",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-31T10:16:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Fon skandalı sonrası dikkat çeken istifa!",
+    "link": "https://www.egedesonsoz.com/fon-skandali-sonrasi-dikkat-ceken-istifa",
+    "tarih": "2026-12-31T10:16:00+00:00"
+   }
+  ],
+  "baslik": "Pergamon Status şirketinde Jak Eskinazi görevinden ayrıldı",
+  "kisa": "Ege dış ticaret sektörünün önemli isimlerinden Jak Eskinazi, Pergamon Status Dış Ticaret A.Ş. başkanlığından istifa etti.",
+  "ozet": "Ege İhracatçı Birlikleri Önceki Dönem Koordinatör Başkanı Jak Eskinazi ile ortağı Rabi Hazan, Pergamon Status Dış Ticaret A.Ş. yönetimindeki görevlerini bıraktı. Şirketin çoğunluk hisseleri geçen yıl Hedef Holding'e geçmişti. Fon krizinin başlaması ve holding yönetiminin tutuklanmasının ardından gerçekleşen istifalar sonrasında yönetim kurulu toplantısında boşalan üyeliklere atamalar yapıldı.",
+  "anlam": "Ortaklık yapısı değişen ve sarsıntılı dönemden geçen bir şirkette iş yapıyorsan, alacaklarını ve risklerini güvenceye almak için durumu yakından izle.",
+  "sayfa": "pergamon-status-sirketinde-jak-eskinazi-gorevinden-ayrildi-b9623c"
+ },
+ {
+  "id": "startupx.com.tr/teknopark-ve-ar-ge-firmalari-icin-girisim-sermayesi-yatiriminda-son-gun",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-31T09:19:21+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "StartupX",
+    "baslik": "Teknopark ve Ar-Ge Firmaları İçin Girişim Sermayesi Yatırımında Son Gün",
+    "link": "https://startupx.com.tr/teknopark-ve-ar-ge-firmalari-icin-girisim-sermayesi-yatiriminda-son-gun",
+    "tarih": "2026-12-31T09:19:21+00:00"
+   }
+  ],
+  "baslik": "Ar-ge ve teknopark firmaları için girişim sermayesi yatırım süresi doluyor",
+  "kisa": "Mükelleflerin vergi avantajlarını koruması için fon yatırımlarını yıl sonuna kadar tamamlaması gerekiyor.",
+  "ozet": "Teknopark ve ar-ge indiriminden yararlanan şirketler için girişim sermayesi yatırım yükümlülüğünde süre bugün sona eriyor. Yeni düzenlemeyle alt sınır 5 milyon liraya çıkarılırken, işlemlerin 31 Aralık 2026 tarihine kadar bitirilmesi şartı aranıyor. Şirketler bu adımı atmazsa vergi avantajlarını kaybedecek ve cezayla karşılaşacak.",
+  "anlam": "Sen de bir ar-ge veya teknopark firması yönetiyorsan, vergi indirimi hakkını kaybetmemek için muhasebe kaydının ötesine geçip yatırımlarını hemen netleştir.",
+  "sayfa": "ar-ge-ve-teknopark-firmalari-icin-girisim-sermayesi-yatirim-fad0d7"
+ },
+ {
+  "id": "ekonomim.com/is-dunyasi/turk-sirketi-avrupada-buyuk-satin-almaya-imza-atti-haberi-940904",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-31T08:58:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Türk şirketi Avrupa'da büyük satın almaya imza attı",
+    "link": "https://www.ekonomim.com/is-dunyasi/turk-sirketi-avrupada-buyuk-satin-almaya-imza-atti-haberi-940904",
+    "tarih": "2026-12-31T08:58:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "webrazzi.com/2026/12/31/pudu-2-milyar-dolari-asan-degerleme-uzerinden-150-milyon-dolar-yatirim-aldi",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2026-12-31T07:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Webrazzi",
+    "baslik": "Pudu, 2 milyar doları aşan değerleme üzerinden 150 milyon dolar yatırım aldı",
+    "link": "https://webrazzi.com/2026/12/31/pudu-2-milyar-dolari-asan-degerleme-uzerinden-150-milyon-dolar-yatirim-aldi/",
+    "tarih": "2026-12-31T07:00:00+00:00"
+   }
+  ],
+  "baslik": "Pudu sirketi 150 milyon dolar yatirim alarak degerini buyuttu",
+  "kisa": "Servis robotlari ureten girisim, yeni finansman turuyla beraber iki milyar dolarin uzerinde bir piyasa degerine ulasti.",
+  "ozet": "Felix Zhang tarafindan 2016 yilinda kurulan robot ureticisi Pudu, gerceklestirdigi son turda 150 milyon dolar fon topladi. Bu gelisme sonucunda sirketin toplam degerlemesi iki milyar dolar sinirini gecti. Elde edilen kaynak; arastirma gelistirme calismalarini ilerletmek, uretim hacmini yukseltmek ve uluslararasi alanda yayilmak amaciyla degerlendirilecek. Marka, teslimat ve temizlik gibi farkli alanlarda faaliyet gosteren cesitli robotik sistemler uretiyor.",
+  "anlam": "Benzer bir teknoloji uretmiyorsan bu haber seni dogrudan ilgilendirmiyor, bu yuzden bugunluk akisini degistirmeni gerektirecek bir durum yok.",
+  "sayfa": "pudu-sirketi-150-milyon-dolar-yatirim-alarak-degerini-buyutt-6e73c5"
+ },
+ {
+  "id": "ekonomim.com/sirketler/italyan-teknoloji-devi-gebzeli-sirketin-yuzde-51ini-satin-aldi-haberi-940859",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-31T06:53:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "İtalyan teknoloji devi, Gebzeli şirketin yüzde 51'ini satın aldı",
+    "link": "https://www.ekonomim.com/sirketler/italyan-teknoloji-devi-gebzeli-sirketin-yuzde-51ini-satin-aldi-haberi-940859",
+    "tarih": "2026-12-31T06:53:00+00:00"
+   }
+  ],
+  "baslik": "İtalyan teknoloji firması Gebzeli VTEK'in hisselerini devraldı",
+  "kisa": "Circle, liman yazılımları geliştiren Türk şirketinin çoğunluk payına ortak oldu.",
+  "ozet": "İtalya merkezli Circle, Gebze'de liman ve terminallere yazılım üreten VTEK şirketinin yüzde 51 payını 950 bin dolar ödeyerek satın aldı. Toplam değeri 4,5 milyon dolar olarak belirlenen VTEK'in kalan hisselerinin de gelecekteki hedeflere bağlı olarak 2030 yılına kadar devredilmesi planlanıyor.",
+  "anlam": "Liman veya lojistik alanında yazılım geliştiriyorsan, yabancı teknoloji oyuncularının bu pazarla yakından ilgilendiğini bilerek büyüme planı yap.",
+  "sayfa": "italyan-teknoloji-firmasi-gebzeli-vtek-in-hisselerini-devral-aeeac9"
+ },
+ {
+  "id": "startupx.com.tr/kansere-karsi-gelistirilen-yerli-yapay-zek-yatirimcisina-da-kazandirdi",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2026-12-31T06:33:59+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "StartupX",
+    "baslik": "Kansere karşı geliştirilen yerli yapay zekâ, yatırımcısına da kazandırdı",
+    "link": "https://startupx.com.tr/kansere-karsi-gelistirilen-yerli-yapay-zek-yatirimcisina-da-kazandirdi",
+    "tarih": "2026-12-31T06:33:59+00:00"
+   }
+  ],
+  "baslik": "Yerli sağlık teknolojisi girişimi Mamosis yatırımcısına ödeme yaptı",
+  "kisa": "Meme kanseri teşhisi için yapay zekâ geliştiren şirket, kitle fonlaması katılımcılarına nakit getiri sağladı.",
+  "ozet": "Sağlık alanında yapay zekâ yazılımları geliştiren Mamosis girişimi, yatırımcısına kazanç sağlayan bir hamle gerçekleştirdi. Şirketin ana ortağı Pera, kitle fonlamasıyla ortak olan kişilere hisselerini satarak nakde çevirme şansı tanıdı. Erken teşhis yazılımıyla tanınan şirket, uluslararası alanda ödüller alıp yeni iş birliklerine imza atıyor.",
+  "anlam": "Kitle fonlamasıyla bir girişime ortak olduysan, parayı ne zaman ve nasıl geri alabileceğini bugünden düşünmek gerektiğini bu örnekten görebilirsin.",
+  "sayfa": "yerli-saglik-teknolojisi-girisimi-mamosis-yatirimcisina-odem-4a4924"
+ },
+ {
+  "id": "egedesonsoz.com/egeli-madencilerden-17-milyar-dolarlik-ihracat",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-31T05:57:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Egeli madencilerden 1,7 milyar dolarlık ihracat",
+    "link": "https://www.egedesonsoz.com/egeli-madencilerden-17-milyar-dolarlik-ihracat",
+    "tarih": "2026-12-31T05:57:00+00:00"
+   }
+  ],
+  "baslik": "Ege Maden İhracatçıları Birliği ihracatını bir milyar yedi yüz milyon dolara çıkardı",
+  "kisa": "EMİB, 2026 yılında ihracatını yüzde 23 artırarak Ege İhracatçı Birlikleri bünyesinde rekor kırdı.",
+  "ozet": "Ege Maden İhracatçıları Birliği, 2026 yılındaki ihracatını 1 milyar 700 milyon dolara yükseltti. Çeşitli ülkelerde fuarlar düzenleyip sektörel ticaret heyetleri organize eden birlik, 71 firmanın uluslararası etkinliklere katılmasına öncülük etti. Türk doğal taşını dünyaya tanıtan EMİB, 2027 yılında ise 2 milyar dolarlık ihracat hedefine ulaşmayı amaçlıyor.",
+  "anlam": "Madencilik veya doğal taş sektöründe faaliyet gösteriyorsan, birliğin düzenlediği yurt dışı fuar ve heyetlere katılarak yeni pazarlar bulma imkânlarını araştır.",
+  "sayfa": "ege-maden-ihracatcilari-birligi-ihracatini-bir-milyar-yedi-y-3b51c6"
+ },
+ {
+  "id": "egedesonsoz.com/hurda-plastik-kagit-izmirli-sirketin-gelecegi-mahkemede",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-31T05:55:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Hurda, plastik, kağıt... İzmirli şirketin geleceği mahkemede!",
+    "link": "https://www.egedesonsoz.com/hurda-plastik-kagit-izmirli-sirketin-gelecegi-mahkemede",
+    "tarih": "2026-12-31T05:55:00+00:00"
+   }
+  ],
+  "baslik": "Izmir merkezli sirket icin mahkemeden gecici konkordato karari",
+  "kisa": "Ilgili ticaret mahkemesi, yapilan basvurunun ardindan sirkete uc aylik gecici mühlet taninmasina hukum kildi.",
+  "ozet": "Izmir 3. Asliye Ticaret Mahkemesi, sirket tarafindan yapilan konkordato basvurusundaki evraklarin tam oldugunu belirledi. Inceleme sonucunda ilgili kurum icin 24 Aralik 2026 tarihinden itibaren gecerli olmak uzere uc aylik gecici sure tanindi. Surec boyunca sirketin durumunu denetlemesi adina bagimsiz denetci Cem Çeliker gecici komiser olarak atandi. Alacaklilarin karara itiraz etmesi icin yedi gunluk yasal sure taninirken durusma tarihi 19 Mart 2027 olarak belirlendi.",
+  "anlam": "Piyasada vadeli calisiyorsan alacaklarini yakindan takip et, musterilerinin resmi sureclerini ogrenmek icin bugun hesap özetlerini kontrol et.",
+  "sayfa": "izmir-merkezli-sirket-icin-mahkemeden-gecici-konkordato-kara-e7d3da"
+ },
+ {
+  "id": "egedesonsoz.com/konkordato-ilan-etmisti-izmirli-tur-sirketi-icin-kritik-karar",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-31T05:30:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Konkordato ilan etmişti... İzmirli tur şirketi için kritik karar!",
+    "link": "https://www.egedesonsoz.com/konkordato-ilan-etmisti-izmirli-tur-sirketi-icin-kritik-karar",
+    "tarih": "2026-12-31T05:30:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2026/12/31/azim-celik-insaat-iflas-etti",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2026-12-31T03:50:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Azim Çelik İnşaat iflas etti",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/31/azim-celik-insaat-iflas-etti",
+    "tarih": "2026-12-31T03:50:20+00:00"
+   }
+  ],
+  "baslik": "Azim Çelik İnşaat hakkında mahkeme tarafından iflas kararı verildi",
+  "kisa": "İzmirli inşaat firmasının konkordato talebi reddedilirken şirket iflasa sürüklendi.",
+  "ozet": "İzmir 2. Asliye Ticaret Mahkemesi, yüzlerce vatandaşı mağdur ettiği iddia edilen Azim Çelik İnşaat'ın konkordato talebini geri çevirerek iflasına hükmetti. Şirket avukatı Cengiz Varol, kararın henüz kesinleşmediğini ve istinaf yoluna başvuracaklarını belirtti. Daha önce yürütülen soruşturmada şirketin 55 vatandaşın toplam 155 milyon lira zararına yol açtığı öne sürülmüştü.",
+  "anlam": "İnşaat sektöründe peşin iş yaparken firmaların mali durumlarını ve hukuki geçmişlerini çok dikkatli incele.",
+  "sayfa": "azim-celik-insaat-hakkinda-mahkeme-tarafindan-iflas-karari-v-c3e2f7"
  }
 ]
