@@ -1927,21 +1927,6 @@
   "sayfa": "besiad-baglanti-elemanlari-ihracatini-yeni-pazarlarla-yukari-69e662"
  },
  {
-  "id": "dunya.com/ekonomi/rusyaya-demir-yolu-ile-meyve-ihracati-haberi-852188",
-  "kategori": "ege",
-  "puan": 3,
-  "tarih": "2026-12-25T07:27:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Dünya",
-    "baslik": "Rusya'ya demir yolu ile meyve ihracatı",
-    "link": "https://www.dunya.com/ekonomi/rusyaya-demir-yolu-ile-meyve-ihracati-haberi-852188",
-    "tarih": "2026-12-25T07:27:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "ekonomim.com/sektorler/made-in-europe-kimya-sanayisinin-stratejik-gundemi-oldu-haberi-939758",
   "kategori": "ege",
   "puan": 3,
@@ -4101,6 +4086,12 @@
     "baslik": "Google Gemini uygulamasına ait kodların siber saldırıda ele geçirildiğini açıkladı",
     "link": "https://www.izgazete.net/google-gemini-uygulamasina-ait-kodlarin-siber-saldirida-ele-gecirildigini-acikladi",
     "tarih": "2026-12-29T15:31:00+00:00"
+   },
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+    "link": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905",
+    "tarih": "2026-12-31T19:49:00+00:00"
    }
   ],
   "baslik": "Google siber saldırı sonucu Gemini yapay zekâ kodlarının çalındığını açıkladı",
@@ -4943,7 +4934,11 @@
     "tarih": "2026-12-31T08:58:00+00:00"
    }
   ],
-  "deneme": 2
+  "baslik": "Prive Holding, Fransız frigorifik kasa üreticisi Lamberet'i bünyesine kattı",
+  "kisa": "Mahkeme, 694 çalışandan 650'sini ve üç fabrikayı koruyan Türk grubunun teklifini Alman rakibine tercih etti.",
+  "ozet": "Fransa'da 92 yıldır faaliyet gösteren frigorifik kasa üreticisi Lamberet, Türk Prive Holding'e geçti. Lyon Ekonomik Faaliyetler Mahkemesi, Alman Schmitz Cargobull'un ortaklı satın alma teklifini reddetti. Prive Holding'in kabul edilen teklifi, 694 çalışandan 650'sinin işini ve üç fabrikanın faaliyetlerini koruyor.",
+  "anlam": "Bu satın alma günlük işini doğrudan etkilemez; ancak Türk şirketlerinin Avrupa'da fabrika ve işçi devralabildiğini gösteriyor.",
+  "sayfa": "prive-holding-fransiz-frigorifik-kasa-ureticisi-lamberet-i-b-90bf20"
  },
  {
   "id": "webrazzi.com/2026/12/31/pudu-2-milyar-dolari-asan-degerleme-uzerinden-150-milyon-dolar-yatirim-aldi",
@@ -5013,6 +5008,12 @@
     "baslik": "Egeli madencilerden 1,7 milyar dolarlık ihracat",
     "link": "https://www.egedesonsoz.com/egeli-madencilerden-17-milyar-dolarlik-ihracat",
     "tarih": "2026-12-31T05:57:00+00:00"
+   },
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Egeli madenciler 2026’da ihracatını yüzde 23 artırdı",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2027/01/01/egeli-madenciler-2026da-ihracatini-yuzde-23-artirdi",
+    "tarih": "2027-01-01T03:50:22+00:00"
    }
   ],
   "baslik": "Ege Maden İhracatçıları Birliği ihracatını bir milyar yedi yüz milyon dolara çıkardı",
@@ -5091,7 +5092,7 @@
     "tarih": "2026-12-31T17:11:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "dunya.com/sektorler/bilim-ve-teknoloji/is-dunyasinda-yeni-tartisma-hata-yapan-yapay-zekanin-sorumlulugunu-kim-ustlenecek-haberi-852765",
@@ -5106,7 +5107,7 @@
     "tarih": "2026-12-31T13:23:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "bloomberght.com/timden-abye-made-in-eu-cagrisi-turkiye-disarida-birakilmamali-3799352",
@@ -5164,5 +5165,58 @@
   "ozet": "İzmir İl Tarım ve Orman Müdürlüğü ev sahipliğinde gerçekleştirilen toplantıda, kentteki çiğ süt sektörünün bugünkü durumu ve pazarlama adımları ele alındı. Birlik ve kooperatif yetkililerinin katıldığı buluşmada Tarım ve Orman Bakanlığı'nın yeni tip çiğ süt üretim sözleşmeleri detaylıca değerlendirildi. Toplantıda üreticilerin hak ettikleri kazancı alabilmesi ve sektördeki üretimin devamlılığı için iş birliğinin önemi aktarıldı.",
   "anlam": "İzmir'de süt üretimiyle uğraşıyorsan, yeni tip sözleşme kurallarını öğrenmek ve kooperatifinle görüşmek için bugün zaman ayır.",
   "sayfa": "izmir-il-tarim-ve-orman-mudurlugu-cig-sut-sektoru-toplantisi-b6501b"
+ },
+ {
+  "id": "ekonomim.com/sehirler/stratejist-mehmet-ogutcu-cografya-buyuk-bir-avantaj-ama-teknolojik-yetkinligin-yerini-tutmuyor-haberi-941036",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2027-01-01T07:45:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Stratejist Mehmet Öğütçü: “Coğrafya büyük bir avantaj ama teknolojik yetkinliğin yerini tutmuyor”",
+    "link": "https://www.ekonomim.com/sehirler/stratejist-mehmet-ogutcu-cografya-buyuk-bir-avantaj-ama-teknolojik-yetkinligin-yerini-tutmuyor-haberi-941036",
+    "tarih": "2027-01-01T07:45:00+00:00"
+   }
+  ],
+  "baslik": "Stratejist Mehmet Öğütçü Türk firmalarına Avrupa'da doğrudan tesis kurmayı önerdi",
+  "kisa": "Avrupa Birliği pazarındaki korumacı tedbirlere karşı bölge içinde fiziki varlık gösterilmesi gerektiği vurgulandı.",
+  "ozet": "Stratejist Mehmet Öğütçü, Avrupalı otoritelerin sanayi alanında korumacı kararlar aldığını ifade etti. Bu engelleri aşmak isteyen yerli işletmelerin Avrupa Birliği üyesi ülkelerde doğrudan tesis açması gerektiğini belirtti. Şirketlerin orada araştırma, imalat ve dağıtım ağı kurarak pazarda kalıcı olabileceğini vurguladı.",
+  "anlam": "Avrupa'ya satış yapıyorsan kapılar kapanmadan orada yerel bir ortak ya da küçük bir dağıtım merkezi kurmayı düşün.",
+  "sayfa": "stratejist-mehmet-ogutcu-turk-firmalarina-avrupa-da-dogrudan-cd0dcb"
+ },
+ {
+  "id": "yeniasir.com.tr/ekonomi/2027/01/01/2026da-152-milyon-dolarlik-cicek-ihrac-ettik",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-01T03:50:22+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "2026’da 152 milyon dolarlık çiçek ihraç ettik",
+    "link": "https://www.yeniasir.com.tr/ekonomi/2027/01/01/2026da-152-milyon-dolarlik-cicek-ihrac-ettik",
+    "tarih": "2027-01-01T03:50:22+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2027/01/01/izmir-gemileri-dunya-sularinda",
+  "kategori": "ege",
+  "puan": 4,
+  "tarih": "2027-01-01T03:50:22+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir gemileri dünya sularında",
+    "link": "https://www.yeniasir.com.tr/izmir/2027/01/01/izmir-gemileri-dunya-sularinda",
+    "tarih": "2027-01-01T03:50:22+00:00"
+   }
+  ],
+  "baslik": "İzmir merkezli Mercan Tekne ve kentteki üreticiler denizcilik ihracatını katladı",
+  "kisa": "Kentin gemi ve yat sektörü 2026'nın ilk 11 ayında 117 milyon doların üzerinde yurt dışı satışı yaptı.",
+  "ozet": "İzmir'in gemi ve yat ihracatı 2026'nın ilk 11 ayında yüzde 131 yükselerek 117 milyon doları geride bıraktı. Şehirdeki imalatçılardan Mercan Tekne, yıllık ürettiği 130 civarındaki teknenin yaklaşık yüzde 80'ini yurt dışındaki 46 ülkeye gönderiyor. TEKİMDER yöneticileri, kentin iklim şartları sayesinde yılın 10 ayında kesintisiz imalat yapılabildiğini ve bu durumun yurt dışı pazarlarda maliyet avantajı sağladığını belirtiyor.",
+  "anlam": "İmalat yapıyorsan bölgesel iklim şartlarını ve lojistik imkanları üretim takvimine dahil ederek maliyetlerini düşürebilirsin.",
+  "sayfa": "izmir-merkezli-mercan-tekne-ve-kentteki-ureticiler-denizcili-2533b4"
  }
 ]
