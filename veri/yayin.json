@@ -5092,7 +5092,7 @@
     "tarih": "2026-12-31T17:11:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "dunya.com/sektorler/bilim-ve-teknoloji/is-dunyasinda-yeni-tartisma-hata-yapan-yapay-zekanin-sorumlulugunu-kim-ustlenecek-haberi-852765",
@@ -5107,7 +5107,7 @@
     "tarih": "2026-12-31T13:23:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "bloomberght.com/timden-abye-made-in-eu-cagrisi-turkiye-disarida-birakilmamali-3799352",
@@ -5198,7 +5198,7 @@
     "tarih": "2027-01-01T03:50:22+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "yeniasir.com.tr/izmir/2027/01/01/izmir-gemileri-dunya-sularinda",
@@ -5218,5 +5218,259 @@
   "ozet": "İzmir'in gemi ve yat ihracatı 2026'nın ilk 11 ayında yüzde 131 yükselerek 117 milyon doları geride bıraktı. Şehirdeki imalatçılardan Mercan Tekne, yıllık ürettiği 130 civarındaki teknenin yaklaşık yüzde 80'ini yurt dışındaki 46 ülkeye gönderiyor. TEKİMDER yöneticileri, kentin iklim şartları sayesinde yılın 10 ayında kesintisiz imalat yapılabildiğini ve bu durumun yurt dışı pazarlarda maliyet avantajı sağladığını belirtiyor.",
   "anlam": "İmalat yapıyorsan bölgesel iklim şartlarını ve lojistik imkanları üretim takvimine dahil ederek maliyetlerini düşürebilirsin.",
   "sayfa": "izmir-merkezli-mercan-tekne-ve-kentteki-ureticiler-denizcili-2533b4"
+ },
+ {
+  "id": "donanimhaber.com/jeotermal-enerji-2027-de-sebekeleri-degistirmeye-hazirlaniyor--214915",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2027-01-01T17:30:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Jeotermal enerji 2027'de elektrik şebekesini değiştirmeye hazırlanıyor",
+    "link": "https://www.donanimhaber.com/jeotermal-enerji-2027-de-sebekeleri-degistirmeye-hazirlaniyor--214915",
+    "tarih": "2027-01-01T17:30:00+00:00"
+   }
+  ],
+  "baslik": "Jeotermal enerji veri merkezlerinin artan elektrik ihtiyacıyla gündemde",
+  "kisa": "Derin sondaj teknolojileriyle gelişen jeotermal enerji, 2027 yılında elektrik şebekelerini dönüştürmeye hazırlanıyor.",
+  "ozet": "Jeotermal enerji alanı, derin sondaj ve yeni nesil teknolojiler sayesinde büyük bir dönüşüm sürecine giriyor. Yapay zekâ veri merkezlerinin yükselen elektrik talebi, bu sektörün 2027 yılında hız kazanmasını sağlayacak.",
+  "anlam": "Bu haber doğrudan işini etkilemiyor, enerjideki bu yeni teknolojileri yakından izle.",
+  "sayfa": "jeotermal-enerji-veri-merkezlerinin-artan-elektrik-ihtiyaciy-6360fa"
+ },
+ {
+  "id": "bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-01T15:47:19+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Bloomberg HT",
+    "baslik": "Tarım Bakanlığı'ndan beyaz et üretiminin durdurulması ile ilgili açıklama",
+    "link": "https://www.bloomberght.com/tarim-bakanligi-ndan-beyaz-et-uretiminin-durdurulmasi-ile-ilgili-aciklama-3799427",
+    "tarih": "2027-01-01T15:47:19+00:00"
+   }
+  ],
+  "baslik": "Tarım ve Orman Bakanlığı beyaz et üretiminde kesinti beklenmediğini açıkladı",
+  "kisa": "Bakanlık, birliğin üretim durdurma kararının toplam arzı etkilemeyeceğini ve fiyatları izlediklerini belirtti.",
+  "ozet": "Tarım ve Orman Bakanlığı, Türkiye Kanatlı Hayvan Eti Üreticileri Merkez Birliğinin üretimi durdurma kararının arzda kesinti yaratmayacağını duyurdu. Açıklamada, birliğe üye işletmelerin toplam kapasitenin yüzde 1,1'ine denk geldiği vurgulandı. Aralık ayında ticari etlik tavuk işletmelerinde 155,5 milyon hayvan bulunduğu, kesim miktarlarının arttığı ve haksız fiyat artışlarına karşı önlem alındığı bildirildi.",
+  "anlam": "Tavukçulukla uğraşıyorsan küçük bir birliğin kararı piyasayı sarsmıyor, işine odaklan ve maliyetlerini koru.",
+  "sayfa": "tarim-ve-orman-bakanligi-beyaz-et-uretiminde-kesinti-beklenm-213222"
+ },
+ {
+  "id": "ekonomim.com/sirketler/roketsandan-2026da-ihracat-rekoru-1-milyar-dolar-asildi-haberi-941110",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2027-01-01T15:13:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "ROKETSAN'dan 2026'da ihracat rekoru: 1 milyar dolar aşıldı",
+    "link": "https://www.ekonomim.com/sirketler/roketsandan-2026da-ihracat-rekoru-1-milyar-dolar-asildi-haberi-941110",
+    "tarih": "2027-01-01T15:13:00+00:00"
+   }
+  ],
+  "baslik": "Roketsan 2026 yılında ihracatını 1 milyar doların üzerine çıkardı",
+  "kisa": "Roketsan, 40'tan fazla ülkeye ihracat yaparken 3 milyar dolarlık yatırım programına başladı.",
+  "ozet": "Roketsan, 2026 yılında dış satımını 1 milyar doların üstüne taşıdı. Ürünleri 40'tan fazla ülkede kullanılan kurum, 3 milyar dolarlık yatırım programını hayata geçirdi. TAYFUN Blok-3 füzesini Türk Silahlı Kuvvetleri envanterine veren şirket, 20 farklı savunma sisteminin de seri üretim teslimatını tamamladı.",
+  "anlam": "Savunma sanayiinde iş yapıyorsan, bu dev yatırım programının açacağı alt yüklenici fırsatlarını bugünden incele.",
+  "sayfa": "roketsan-2026-yilinda-ihracatini-1-milyar-dolarin-uzerine-ci-f397d5"
+ },
+ {
+  "id": "ekonomim.com/sektorler/otomotiv/bydnin-ihracati-rekor-kirdi-ana-pazarda-beklentiler-karsilanmadi-haberi-941102",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2027-01-01T14:25:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "BYD'nin ihracatı rekor kırdı, ana pazarda beklentiler karşılanmadı",
+    "link": "https://www.ekonomim.com/sektorler/otomotiv/bydnin-ihracati-rekor-kirdi-ana-pazarda-beklentiler-karsilanmadi-haberi-941102",
+    "tarih": "2027-01-01T14:25:00+00:00"
+   }
+  ],
+  "baslik": "BYD uluslararası alanda satış rekoru kırarken hedefini tutturamadı",
+  "kisa": "Çinli üretici yurt dışı sevkiyatlarında 1,8 milyonu aşmasına rağmen iç pazardaki yavaşlama yüzünden hedefinin gerisinde kaldı.",
+  "ozet": "Otomobil üreticisi BYD, sınır ötesi sevkiyatlarında tarihindeki en yüksek rakama ulaştı. Şirketin dış satımları ilk defa 1,8 milyon adedin üstüne çıktı. Buna karşın, iç piyasadaki talebin zayıf kalması yıllık satış planlarının gerçekleştirilememesine yol açtı.",
+  "anlam": "Haber doğrudan seni etkilemiyor, küresel bir otomotiv devinin pazar dengelerini anlatıyor.",
+  "sayfa": "byd-uluslararasi-alanda-satis-rekoru-kirarken-hedefini-tuttu-1fbc08"
+ },
+ {
+  "id": "donanimhaber.com/tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi--214921",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2027-01-01T13:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Tesla Optimus Gen 3 sahaya çıktı: İnsansı robotlar futbol oynadı",
+    "link": "https://www.donanimhaber.com/tesla-optimus-gen-3-sahaya-cikti-insansi-robotlar-futbol-oynadi--214921",
+    "tarih": "2027-01-01T13:00:00+00:00"
+   }
+  ],
+  "baslik": "Tesla Optimus Gen 3 insansı robotlar sahada futbol oynadı",
+  "kisa": "Tesla, sensörleri ve yapay zekâ sistemleriyle uzaktan kontrol olmadan hareket eden yeni robotlarının görüntüsünü paylaştı.",
+  "ozet": "Tesla, Optimus Gen 3 adlı insansı robotlarının futbol oynadığı yeni görüntüleri kamuoyuyla paylaştı. Robotlar, hareketlerini herhangi bir uzaktan kontrol olmaksızın kendi sensörleri ve yapay zekâ sistemleriyle gerçekleştirdi. Bu gelişme, robot teknolojilerinin otonom yeteneklerinin geldiği aşamayı gözler önüne serdi.",
+  "anlam": "Robotik ve otomasyon teknolojileri hızla gelişiyor; kendi işinde bu tarz çözümleri izlemek için vakit kaybetme.",
+  "sayfa": "tesla-optimus-gen-3-insansi-robotlar-sahada-futbol-oynadi-32acc5"
+ },
+ {
+  "id": "ekonomim.com/sirketler/borclari-servetini-katladi-patrona-muebbet-hapis-sirkete-iflas-haberi-941080",
+  "kategori": "kurucu",
+  "puan": 4,
+  "tarih": "2027-01-01T12:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "Borçları servetini katladı: Patrona müebbet hapis, şirkete iflas!",
+    "link": "https://www.ekonomim.com/sirketler/borclari-servetini-katladi-patrona-muebbet-hapis-sirkete-iflas-haberi-941080",
+    "tarih": "2027-01-01T12:00:00+00:00"
+   }
+  ],
+  "baslik": "Çin mahkemesi emlak şirketi Hengda hakkında iflas kararı verdi",
+  "kisa": "Hengda, 1,2 trilyon yuan borca karşı yalnızca 380 milyon yuan nakit varlıkla iflas etti.",
+  "ozet": "Çin mahkemesi, emlak sektöründeki Evergrande'nin ana kuruluşu Hengda için iflas kararı çıkardı. Şirketin 1,2 trilyon yuan borcuna karşılık elinde 380 milyon yuan nakit kaldı. Kurucu Xu Jiayin ise Ağustos 2026'da müebbet hapis cezası aldı.",
+  "anlam": "Borçla büyüyen büyük şirketlerin bile nasıl battığını görerek kendi işletmende borç yükünü ve nakit akışını sıkı takip et.",
+  "sayfa": "cin-mahkemesi-emlak-sirketi-hengda-hakkinda-iflas-karari-ver-266dc0"
+ },
+ {
+  "id": "dunya.com/sirketler/turk-telekomun-fiber-agi-613-bin-kilometreye-ulasti-2027de-yeni-yatirimlar-devreye-girecek-haberi-852852",
+  "kategori": "yatirim",
+  "puan": 4,
+  "tarih": "2027-01-01T10:49:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "Türk Telekom’un fiber ağı 613 bin kilometreye ulaştı: 2027’de yeni yatırımlar devreye girecek",
+    "link": "https://www.dunya.com/sirketler/turk-telekomun-fiber-agi-613-bin-kilometreye-ulasti-2027de-yeni-yatirimlar-devreye-girecek-haberi-852852",
+    "tarih": "2027-01-01T10:49:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2027/01/01/eshottan-izmire-dev-yatirim-hem-ulasim-hem-tasarruf-mujdesi",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-01T10:19:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "ESHOT'tan İzmir'e dev yatırım! Hem ulaşım hem tasarruf müjdesi...",
+    "link": "https://www.yeniasir.com.tr/izmir/2027/01/01/eshottan-izmire-dev-yatirim-hem-ulasim-hem-tasarruf-mujdesi",
+    "tarih": "2027-01-01T10:19:20+00:00"
+   }
+  ],
+  "baslik": "ESHOT 2026 yılında filo ve tasarruf yatırımlarını açıkladı",
+  "kisa": "İzmir'de toplu taşıma hizmeti veren ESHOT, atölye üretimleri ve akıllı sistemlerle önemli ölçüde tasarruf sağladı.",
+  "ozet": "İzmir Büyükşehir Belediyesi bünyesindeki ESHOT, 2026 yılında filo yenileme ve tasarruf çalışmalarına odaklandı. Atölyelerinde gerçekleştirdiği üretim ve onarımlarla 164,3 milyon liralık ekonomik katkı sağlayan kurum, yıl boyunca milyonlarca yolcu taşıdı. Ayrıca kadın şoför istihdamını artırarak filosundaki otobüs yaş ortalamasını düşürdü ve çevreci projelere imza attı.",
+  "anlam": "İzmir'de atölye veya toplu taşıma sektöründe iş yapıyorsan, belediyenin yerli üretim ve bakım ihalelerini yakından takip edebilirsin.",
+  "sayfa": "eshot-2026-yilinda-filo-ve-tasarruf-yatirimlarini-acikladi-419400"
+ },
+ {
+  "id": "yeniasir.com.tr/izmir/2027/01/01/izmir-direncli-evlere-kavusacak-izmirde-binlerce-konut-icin-dugmeye-basildi",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-01T10:19:20+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "İzmir dirençli evlere kavuşacak! İzmir'de binlerce konut için düğmeye basıldı!",
+    "link": "https://www.yeniasir.com.tr/izmir/2027/01/01/izmir-direncli-evlere-kavusacak-izmirde-binlerce-konut-icin-dugmeye-basildi",
+    "tarih": "2027-01-01T10:19:20+00:00"
+   }
+  ],
+  "baslik": "Egeşehir şirketi İzmir genelinde konut projelerine hız verdi",
+  "kisa": "İzmir Büyükşehir Belediyesi iştiraki, kentin farklı noktalarında binlerce konut ve kentsel dönüşüm faaliyeti yürütüyor.",
+  "ozet": "Egeşehir Yapı Planlama Müşavirlik ve Teknoloji AŞ, 2026 yılında planlanan kentsel dönüşüm ve sosyal konut hamlelerini sahaya taşıdı. Menemen, Çiğli, Uzundere ve Örnekköy bölgelerinde toplam 4 bin 866 konutluk yapım ve denetim süreci yönetildi. Bununla birlikte tarihi binaların restorasyonu ve sosyal donatı alanları için projeler hazırlandı.",
+  "anlam": "İzmir'de inşaat veya yapı denetim işiyle uğraşıyorsan, belediyenin bu dev bütçeli projelerini yakından takip etmende fayda var.",
+  "sayfa": "egesehir-sirketi-izmir-genelinde-konut-projelerine-hiz-verdi-f74c03"
+ },
+ {
+  "id": "egedesonsoz.com/apple-urunlerine-yeni-zam-yolda-iphone-ve-macbook-fiyatlari-artabilir",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2027-01-01T10:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Apple ürünlerine yeni zam yolda: iPhone ve MacBook fiyatları artabilir",
+    "link": "https://www.egedesonsoz.com/apple-urunlerine-yeni-zam-yolda-iphone-ve-macbook-fiyatlari-artabilir",
+    "tarih": "2027-01-01T10:00:00+00:00"
+   }
+  ],
+  "baslik": "Apple ürünlerinin maliyet artışı nedeniyle zamlanması bekleniyor",
+  "kisa": "Yapay zekâ yatırımlarının tetiklediği bellek krizi, popüler telefon ve bilgisayar modellerinin fiyatlarını yukarı çekebilir.",
+  "ozet": "Bileşen üreticileri kapasitelerini yapay zekâ sunucularına kaydırınca mobil bellek arzı daraldı. Samsung'un Apple'dan daha yüksek ücret talep ettiği ve bu durumun kabul edildiği ifade edildi. Artan maliyetlerin iPhone ile MacBook serilerinin satış etiketlerine zam olarak yansıyabileceği öngörülüyor.",
+  "anlam": "Teknolojik cihaz satışı yapıyorsan, önümüzdeki dönemde yeni gelecek stoklar için müşterilerine olası fiyat artışlarını şimdiden anlat.",
+  "sayfa": "apple-urunlerinin-maliyet-artisi-nedeniyle-zamlanmasi-beklen-4011b8"
+ },
+ {
+  "id": "dunya.com/ekonomi/193-ekonomiste-yapay-zekanin-istihdama-etkisi-soruldu-genc-calisanlar-daha-buyuk-risk-altinda-haberi-852847",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2027-01-01T09:50:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Dünya",
+    "baslik": "193 ekonomiste yapay zekanın istihdama etkisi soruldu: Genç çalışanlar daha büyük risk altında",
+    "link": "https://www.dunya.com/ekonomi/193-ekonomiste-yapay-zekanin-istihdama-etkisi-soruldu-genc-calisanlar-daha-buyuk-risk-altinda-haberi-852847",
+    "tarih": "2027-01-01T09:50:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "ekonomim.com/sehirler/izmir-turizminin-buyumesinin-yolu-nitelikli-turist-ve-dogrudan-ucuslardan-geciyor-haberi-941054",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-01T09:23:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "“İzmir turizminin büyümesinin yolu nitelikli turist ve doğrudan uçuşlardan geçiyor”",
+    "link": "https://www.ekonomim.com/sehirler/izmir-turizminin-buyumesinin-yolu-nitelikli-turist-ve-dogrudan-ucuslardan-geciyor-haberi-941054",
+    "tarih": "2027-01-01T09:23:00+00:00"
+   }
+  ],
+  "baslik": "Aydın Tokbaş İzmir turizminin büyümesi için nitelikli turist şart dedi",
+  "kisa": "Skal International İzmir Kulübü Başkanı Aydın Tokbaş, 2027 yılı için turizmde büyümenin yolunu açıkladı.",
+  "ozet": "İzmir'de turizm sektörünün 2027 yılından umutlu olduğu belirtildi. Skal International İzmir Kulübü Başkanı Aydın Tokbaş, kentteki turizm pastasından daha fazla pay almanın yolunun nitelikli turist çekmekten ve doğrudan uçuş sayısını artırmaktan geçtiğini vurguladı.",
+  "anlam": "İzmir'de otel veya kafe işletiyorsan, önümüzdeki dönemde doğrudan uçuşlarla gelen turist profilini hedefleyen planlar yapabilirsin.",
+  "sayfa": "aydin-tokbas-izmir-turizminin-buyumesi-icin-nitelikli-turist-e4669e"
+ },
+ {
+  "id": "egedesonsoz.com/egenin-raylarina-389-milyonluk-bakim",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-01T08:51:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "Ege'nin raylarına 389 milyonluk bakım!",
+    "link": "https://www.egedesonsoz.com/egenin-raylarina-389-milyonluk-bakim",
+    "tarih": "2027-01-01T08:51:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "egedesonsoz.com/izmirde-otoyol-ucretleri-artti",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-01T08:28:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmir’de otoyol ücretleri arttı!",
+    "link": "https://www.egedesonsoz.com/izmirde-otoyol-ucretleri-artti",
+    "tarih": "2027-01-01T08:28:00+00:00"
+   }
+  ],
+  "baslik": "Karayolları Genel Müdürlüğü köprü ve otoyol geçiş tarifelerini güncelledi",
+  "kisa": "Yeni yılın ilk gününde yürürlüğe giren zamlarla birlikte ülke genelindeki geçiş ücretleri yükseldi.",
+  "ozet": "Karayolları Genel Müdürlüğü tarafından yayımlanan tarifeye göre köprü ve otoyol geçiş ücretlerine yılın ilk gününde zam yapıldı. Yapılan hesaplamalara göre köprülerde ortalama yüzde 15,6, otoyollarda ise yüzde 19 oranında artış gerçekleşti. İstanbul'daki köprülerin otomobil geçiş maliyeti artarken, İzmir, Ankara ve Adana gibi farklı güzergahlardaki otoyol ücretleri de yeniden belirlendi.",
+  "anlam": "Şehirler arası yük taşıyor ya da sık seyahat ediyorsan, artan yol masraflarını bugünden bütçene yansıtmalısın.",
+  "sayfa": "karayollari-genel-mudurlugu-kopru-ve-otoyol-gecis-tarifeleri-824e9d"
  }
 ]
