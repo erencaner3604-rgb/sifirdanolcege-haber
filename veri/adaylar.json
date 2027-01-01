@@ -1,5 +1,35 @@
 [
  {
+  "baslik": "İzmir 2027'ye ışıl ışıl girdi! Yeni yılı sokaklarda karşıladılar",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/31/izmir-2027ye-isil-isil-girdi-yeni-yili-sokaklarda-karsiladilar",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-31T22:57:46+00:00"
+ },
+ {
+  "baslik": "MTSO, kentin lojistik avantajını ihracata dönüştürmeyi hedefliyor",
+  "link": "https://www.dunya.com/ekonomi/mtso-kentin-lojistik-avantajini-ihracata-donusturmeyi-hedefliyor-haberi-852788",
+  "kaynak": "Dünya",
+  "tarih": "2026-12-31T21:00:00+00:00"
+ },
+ {
+  "baslik": "İzmir'de ekipler kuş uçurtmuyor! 2027'ye dev güvenlik kalkanı",
+  "link": "https://www.yeniasir.com.tr/izmir/2026/12/31/izmirde-ekipler-kus-ucurtmuyor-2027ye-dev-guvenlik-kalkani",
+  "kaynak": "Yeni Asır",
+  "tarih": "2026-12-31T20:33:01+00:00"
+ },
+ {
+  "baslik": "Tek hedef Gemini değildi: Anthropic de siber saldırıya uğradı",
+  "link": "https://www.donanimhaber.com/tek-hedef-gemini-degildi-anthropic-de-siber-saldiriya-ugradi--214905",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-31T19:49:00+00:00"
+ },
+ {
+  "baslik": "İlginç araştırma: Bellek krizinde donanım hırsızlığı başladı",
+  "link": "https://www.donanimhaber.com/ilginc-arastirma-bellek-krizinde-donanim-hirsizligi-basladi--214896",
+  "kaynak": "Donanım Haber",
+  "tarih": "2026-12-31T19:05:00+00:00"
+ },
+ {
   "baslik": "EPDK’den akıllı sayaç alımlarına yeni kural: Tedarikçiler arasında 65-20-15 paylaşımı",
   "link": "https://www.izgazete.net/epdkden-akilli-sayac-alimlarina-yeni-kural-tedarikciler-arasinda-65-20-15-paylasimi",
   "kaynak": "İz Gazete",
@@ -6889,159 +6919,6 @@
   "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/25/aydinda-cakmakla-oyun-evi-kul-etti",
   "kaynak": "Yeni Asır",
   "tarih": "2026-12-25T03:50:17+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "İzmir'de Meryem Ana Evi'nde Noel ayini yapıldı",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirde-meryem-ana-evinde-noel-ayini-yapildi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-24T22:40:47+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Enerji iletim yatırımlarının aksamaması için genelge yayımlandı",
-  "link": "https://www.bloomberght.com/enerji-iletim-yatirimlarinin-aksamamasi-icin-genelge-yayimlandi-3798799",
-  "kaynak": "Bloomberg HT",
-  "tarih": "2026-12-24T22:11:38+00:00",
-  "ilgili": true,
-  "kategori": "yatirim",
-  "puan": 3
- },
- {
-  "baslik": "İZMİR HAVA DURUMU 25 ARALIK | İzmir dahil 12 il için alarm verildi! Meteoroloji’den kuvvetli yağış uyarısı",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmir-hava-durumu-25-aralik-izmir-dahil-12-il-icin-alarm-verildi-meteorolojiden-kuvvetli-yagis-uyarisi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-24T21:55:14+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Soba zehirlemesi Muğlalı çifti hayattan kopardı… Soruşturma sürüyor",
-  "link": "https://www.izgazete.net/soba-zehirlemesi-muglali-cifti-hayattan-kopardi-sorusturma-suruyor",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-24T21:11:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "İzmir’de 16 mahallede arazi toplulaştırması kararı!",
-  "link": "https://www.egedesonsoz.com/izmirde-16-mahallede-arazi-toplulastirmasi-karari",
-  "kaynak": "Ege'de Sonsöz",
-  "tarih": "2026-12-24T21:09:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "İnşaatta yeni yatırımlar yön değiştiriyor: Fabrikalar küçülüyor, ticarette ‘alan’ büyüyor",
-  "link": "https://www.dunya.com/sektorler/emlak/insaatta-yeni-yatirimlar-yon-degistiriyor-fabrikalar-kuculuyor-ticarette-alan-buyuyor-haberi-852128",
-  "kaynak": "Dünya",
-  "tarih": "2026-12-24T21:00:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "Özlale’den çarpıcı iddia: Fatma Betül Sayan Kaya’nın bir fonu daha vardı!",
-  "link": "https://www.izgazete.net/ozlaleden-carpici-iddia-fatma-betul-sayan-kayanin-bir-fonu-daha-vardi",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-24T20:42:00+00:00",
-  "ilgili": false,
-  "kategori": "yatirim",
-  "puan": 1
- },
- {
-  "baslik": "İzmirli boya devinden satış kararı",
-  "link": "https://www.egedesonsoz.com/izmirli-boya-devinden-satis-karari",
-  "kaynak": "Ege'de Sonsöz",
-  "tarih": "2026-12-24T20:40:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 4
- },
- {
-  "baslik": "Foça’ya göçmen operasyonu: 40 kişi yakalandı!",
-  "link": "https://www.izgazete.net/focaya-gocmen-operasyonu-40-kisi-yakalandi",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-24T20:21:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Milli Savunma Bakanı Güler’de İzmir iş dünyasına savunma sanayisi için çağrı",
-  "link": "https://www.izgazete.net/milli-savunma-bakani-gulerde-izmir-is-dunyasina-savunma-sanayisi-icin-cagri",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-24T19:59:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 4
- },
- {
-  "baslik": "Anthropic pazar değerinde SpaceX’i geçti",
-  "link": "https://www.donanimhaber.com/anthropic-rekor-seviyelere-ulasti--214632",
-  "kaynak": "Donanım Haber",
-  "tarih": "2026-12-24T19:45:00+00:00",
-  "ilgili": false,
-  "kategori": "yapay-zeka",
-  "puan": 1
- },
- {
-  "baslik": "Prof. Dr. Sözbilir’den deprem uyarısı: İzmir’deki tehlike 40 faylık!",
-  "link": "https://www.izgazete.net/prof-dr-sozbilirden-deprem-uyarisi-izmirdeki-tehlike-40-faylik",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-24T19:42:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "İzmir deprem masası ikinci kez buluştu, kira yardımının arttırılmasını istedi",
-  "link": "https://www.izgazete.net/izmir-deprem-masasi-ikinci-kez-bulustu-kira-yardiminin-arttirilmasini-istedi",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-24T19:34:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "AK Parti Genel Sekreteri İnan İzmir'de konuştu: Seçilme yaşını 18'e biz indirdik",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/ak-parti-genel-sekreteri-inan-izmirde-konustu-secilme-yasini-18e-biz-indirdik",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-24T19:23:44+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "İzmirlileri ürküten görüntü! Mahalle yolu çatladı, ulaşım durduruldu",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/24/izmirlileri-urkuten-goruntu-mahalle-yolu-catladi-ulasim-durduruldu",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-24T19:23:44+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "8 yaşındaki DMD hastası Rüzgar’a itfaiyeden sürpriz",
-  "link": "https://www.izgazete.net/8-yasindaki-dmd-hastasi-ruzgara-itfaiyeden-surpriz",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-24T19:14:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "İzmir Selçuk’ta Noel ayini: Hz. İsa için dua edildi",
-  "link": "https://www.izgazete.net/izmir-selcukta-noel-ayini-hz-isa-icin-dua-edildi",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-24T19:07:00+00:00",
   "ilgili": false,
   "kategori": "ege",
   "puan": 1
