@@ -2426,21 +2426,6 @@
   "sayfa": "sirketler-2027-hedefleri-icin-yapilarini-gozden-geciriyor-632780"
  },
  {
-  "id": "dunya.com/ekonomi/yasedden-yatirim-ve-made-in-europe-mesaji-turkiyenin-potansiyeli-daha-yuksek-haberi-852277",
-  "kategori": "yatirim",
-  "puan": 3,
-  "tarih": "2026-12-26T09:17:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Dünya",
-    "baslik": "YASED'den yatırım ve 'Made in Europe' mesajı: Türkiye'nin potansiyeli daha yüksek",
-    "link": "https://www.dunya.com/ekonomi/yasedden-yatirim-ve-made-in-europe-mesaji-turkiyenin-potansiyeli-daha-yuksek-haberi-852277",
-    "tarih": "2026-12-26T09:17:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "yeniasir.com.tr/izmir/2026/12/26/izsudan-600-milyon-liralik-yatirim-izmirde-40-yillik-hatlar-yenileniyor",
   "kategori": "ege",
   "puan": 3,
@@ -5331,7 +5316,7 @@
     "tarih": "2027-01-01T10:49:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "yeniasir.com.tr/izmir/2027/01/01/eshottan-izmire-dev-yatirim-hem-ulasim-hem-tasarruf-mujdesi",
@@ -5403,7 +5388,7 @@
     "tarih": "2027-01-01T09:50:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "ekonomim.com/sehirler/izmir-turizminin-buyumesinin-yolu-nitelikli-turist-ve-dogrudan-ucuslardan-geciyor-haberi-941054",
@@ -5437,7 +5422,7 @@
     "tarih": "2027-01-01T08:51:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "egedesonsoz.com/izmirde-otoyol-ucretleri-artti",
@@ -5471,7 +5456,7 @@
     "tarih": "2027-01-02T05:51:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "yeniasir.com.tr/ege/aydin/2027/01/02/aydinin-enginar-sultani",
@@ -5491,5 +5476,43 @@
   "ozet": "Aydın'ın Efeler ilçesine bağlı Gölhisar Mahallesi'nde yaşayan Dilayda Bilge, kurduğu Gurme Enginar işletmesiyle altı yıldır yerel sakız enginarını tüm ülkeye satıyor. Salgın döneminde sosyal medya ve e-ticaret kanallarını kullanarak işini kuran Bilge, Aydın enginarının aldığı coğrafi işaret tescilinin önemine değindi. Genç girişimci, kriz dönemlerinin sunduğu fırsatları değerlendirerek dünya çapında bir marka olmayı hedeflediğini belirtti.",
   "anlam": "Tarladaki ürününü sadece aracıya vermek yerine internetten doğrudan tüketiciye satmayı deneyebilirsin.",
   "sayfa": "aydinli-uretici-dilayda-bilge-enginari-internetten-turkiye-y-1304e4"
+ },
+ {
+  "id": "ekonomim.com/is-dunyasi/iki-turk-sirketi-rusyadaki-giyim-yatirimi-icin-800-bin-dolara-anlasti-haberi-941225",
+  "kategori": "yatirim",
+  "puan": 3,
+  "tarih": "2027-01-02T10:46:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ekonomim",
+    "baslik": "İki Türk şirketi Rusya'daki giyim yatırımı için 800 bin dolara anlaştı",
+    "link": "https://www.ekonomim.com/is-dunyasi/iki-turk-sirketi-rusyadaki-giyim-yatirimi-icin-800-bin-dolara-anlasti-haberi-941225",
+    "tarih": "2027-01-02T10:46:00+00:00"
+   }
+  ],
+  "baslik": "Soho Giyim Rusya pazarındaki şirketini Test Giyim'e satıyor",
+  "kisa": "Anlaşmayla birlikte Emiliano Zapata markasının bağlı olduğu firma Rusya'daki tüm hisselerini elden çıkardı.",
+  "ozet": "Soho Giyim, Rusya'da yer alan yüzde 100 oranındaki iştirakini Test Giyim şirketine devretmek üzere el sıkıştı. İşlemin toplam bedeli 800 bin dolar olarak belirlendi. Devir hamlesinde bölgede yükselen jeopolitik riskler ile düşen satış grafiklerinin payı olduğu açıklandı.",
+  "anlam": "Yurt dışında iş yapıyorsan bölgesel krizleri yakından izle ve zarar büyümeden çıkış planını hazır tut.",
+  "sayfa": "soho-giyim-rusya-pazarindaki-sirketini-test-giyim-e-satiyor-34347a"
+ },
+ {
+  "id": "donanimhaber.com/yapay-zek-destekli-siber-saldirilar-dort-ayda-91-kat-artti--214943",
+  "kategori": "yapay-zeka",
+  "puan": 3,
+  "tarih": "2027-01-02T10:00:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Donanım Haber",
+    "baslik": "Yapay zekâ destekli siber saldırılar dört ayda 91 kat arttı",
+    "link": "https://www.donanimhaber.com/yapay-zek-destekli-siber-saldirilar-dort-ayda-91-kat-artti--214943",
+    "tarih": "2027-01-02T10:00:00+00:00"
+   }
+  ],
+  "baslik": "Yapay zekâ tabanlı siber saldırılar nedeniyle güvenlik şirketleri tıkanma noktasına geldi",
+  "kisa": "Saldırı hızının ve sayısının hızla yükselmesi, uzmanların haftada 80 saat çalışmasına yol açıyor.",
+  "ozet": "Temmuz-Kasım 2026 döneminde yapay zekâ kaynaklı siber saldırılar 91 kat yükseldi. Hedefe sızma süresi 2025'te ortalama 29 dakikaya gerileyerek bir önceki yıla göre yüzde 65 kısaldı. Güvenlik uzmanı Ed Skoudis, firmaların kapasitelerini aştığını, uzmanların haftada 80 saate kadar mesai yaptığını ve bazı şirketlerin yeni müşteri alamadığını aktardı.",
+  "anlam": "Şirket bilgisayarlarındaki şifreleri hemen bugün karmaşıklaştır ve iki adımlı doğrulamayı aç, saldırganlar artık çok daha hızlı.",
+  "sayfa": "yapay-zeka-tabanli-siber-saldirilar-nedeniyle-guvenlik-sirke-fb989e"
  }
 ]
