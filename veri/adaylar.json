@@ -1,99 +1,300 @@
 [
  {
+  "baslik": "İzmir’de sanat dolu bir yıl! 2026’da binlerce kişi kültür ve sanatla buluştu",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/izmirde-sanat-dolu-bir-yil-2026da-binlerce-kisi-kultur-ve-sanatla-bulustu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T06:27:06+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Meteoroloji açıkladı: Yılın ilk haftası kuvvetli yağış etkili olacak... İzmir'de bugün hava nasıl olacak?",
+  "link": "https://www.izgazete.net/meteoroloji-acikladi-yilin-ilk-haftasi-kuvvetli-yagis-etkili-olacak-izmirde-bugun-hava-nasil-olacak",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T06:14:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir'in senet raporu: 9 milyarlık protesto!",
+  "link": "https://www.egedesonsoz.com/izmirin-senet-raporu-9-milyarlik-protesto",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2027-01-02T05:51:00+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 3
+ },
+ {
+  "baslik": "Sağlık araştırmalarına yeni düzenleme: Yapay zeka çalışmaları da kapsamda",
+  "link": "https://www.dunya.com/saglik/saglik-arastirmalarina-yeni-duzenleme-yapay-zeka-calismalari-da-kapsamda-haberi-852894",
+  "kaynak": "Dünya",
+  "tarih": "2027-01-02T05:46:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "Rönesans'ın İzmir'deki dev projesine hafta sonu izni!",
+  "link": "https://www.egedesonsoz.com/ronesansin-izmirdeki-dev-projesine-hafta-sonu-izni",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2027-01-02T05:44:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir’de trafik kovalamacası… Drift yaptı, aracını polislerin üzerine sürdü",
+  "link": "https://www.izgazete.net/izmirde-trafik-kovalamacasi-drift-yapti-aracini-polislerin-uzerine-surdu",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T05:44:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Mert’in metro hayali gerçek oldu",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/mertin-metro-hayali-gercek-oldu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir 2027’ye ışıl ışıl girdi",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/izmir-2027ye-isil-isil-girdi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Ehliyetlerine el konuldu",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/ehliyetlerine-el-konuldu",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Vali Ustaoğlu’ndan polislere ziyaret",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/vali-ustaoglundan-polislere-ziyaret",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Alkollü araç kullananlara rekor ceza",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/alkollu-arac-kullananlara-rekor-ceza",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir huzurevine yeni bina müjdesi",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/izmir-huzurevine-yeni-bina-mujdesi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Zürafa ile minik maymun güvende",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/zurafa-ile-minik-maymun-guvende",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Aydın’ın enginar sultanı",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2027/01/02/aydinin-enginar-sultani",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": true,
+  "kategori": "ege",
+  "puan": 3
+ },
+ {
+  "baslik": "Bir ömürlük emek bir tabak kuru pilav",
+  "link": "https://www.yeniasir.com.tr/ege/manisa/2027/01/02/bir-omurluk-emek-bir-tabak-kuru-pilav",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "kurucu",
+  "puan": 2
+ },
+ {
+  "baslik": "Hem müşterileri rahatsız etti hem de iki kişiyi bıçakladı",
+  "link": "https://www.yeniasir.com.tr/ege/aydin/2027/01/02/hem-musterileri-rahatsiz-etti-hem-de-iki-kisiyi-bicakladi",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Sahadan mezara acı yolculuk",
+  "link": "https://www.yeniasir.com.tr/ege/denizli/2027/01/02/sahadan-mezara-aci-yolculuk",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
   "baslik": "SON DAKİKA: İZMİR'İN 23 İLÇESİNE METEOROLOJİ'DEN UYARI! SEL, YILDIRIM VE FIRTINA GELİYOR! O SAATLERE DİKKAT",
   "link": "https://www.yeniasir.com.tr/izmir/2027/01/01/son-dakika-izmirin-23-ilcesine-meteorolojiden-uyari-sel-yildirim-ve-firtina-geliyor-o-saatlere-dikkat",
   "kaynak": "Yeni Asır",
-  "tarih": "2027-01-01T21:51:31+00:00"
+  "tarih": "2027-01-01T21:51:31+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Fatma Betül Sayan Kaya'nın ev hapsini ihlal ettiği yönündeki paylaşımlara soruşturma başlatıldı",
   "link": "https://www.izgazete.net/fatma-betul-sayan-kayanin-ev-hapsini-ihlal-ettigi-yonundeki-paylasimlara-sorusturma-baslatildi",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T21:09:00+00:00"
+  "tarih": "2027-01-01T21:09:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
  },
  {
   "baslik": "İzmir'de uyuşturucu operasyonu! 2 kişi gözaltına alındı",
   "link": "https://www.yeniasir.com.tr/izmir/2027/01/01/izmirde-uyusturucu-operasyonu-2-kisi-gozaltina-alindi",
   "kaynak": "Yeni Asır",
-  "tarih": "2027-01-01T21:03:19+00:00"
+  "tarih": "2027-01-01T21:03:19+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "İzmir Gayrimenkul Satış İcra Dairesi Taşınmazın Gazete Veya İnternet Haber Sitesi İlanı",
   "link": "https://www.izgazete.net/izmir-gayrimenkul-satis-icra-dairesi-tasinmazin-gazete-veya-internet-haber-sitesi-ilani",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T21:00:00+00:00"
+  "tarih": "2027-01-01T21:00:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Anthropic kullanıcı verilerinin korunmasına ilişkin hatalar nedeniyle özür diledi",
   "link": "https://www.izgazete.net/anthropic-kullanici-verilerinin-korunmasina-iliskin-hatalar-nedeniyle-ozur-diledi",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T20:38:00+00:00"
+  "tarih": "2027-01-01T20:38:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
  },
  {
   "baslik": "Aydın'da korkutan kaza kamerada: Karşı şeride geçen otomobil devrildi",
   "link": "https://www.izgazete.net/aydinda-korkutan-kaza-kamerada-karsi-seride-gecen-otomobil-devrildi",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T20:18:00+00:00"
+  "tarih": "2027-01-01T20:18:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "İzmir'de polisten kaçarken 2 araca çarpan ehliyetsiz sürücüye 421 bin liralık ceza",
   "link": "https://www.izgazete.net/izmirde-polisten-kacarken-2-araca-carpan-ehliyetsiz-surucuye-421-bin-liralik-ceza",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T19:27:00+00:00"
+  "tarih": "2027-01-01T19:27:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "İnternetten buldu, imzayı attı: CHP'li Gümrükçü'nün ehliyet mesaisi başladı",
   "link": "https://www.izgazete.net/internetten-buldu-imzayi-atti-chpli-gumrukcunun-ehliyet-mesaisi-basladi",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T19:01:00+00:00"
+  "tarih": "2027-01-01T19:01:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Gebze-İzmir Otoyolu'nda 568 milyonluk açık iddiası!",
   "link": "https://www.egedesonsoz.com/gebze-izmir-otoyolunda-568-milyonluk-acik-iddiasi",
   "kaynak": "Ege'de Sonsöz",
-  "tarih": "2027-01-01T18:37:00+00:00"
+  "tarih": "2027-01-01T18:37:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Bellek krizine rağmen yapay zekâ bilgisayarlarının sayısı artıyor",
   "link": "https://www.donanimhaber.com/yapay-zek-bilgisayarlarin-artis--214914",
   "kaynak": "Donanım Haber",
-  "tarih": "2027-01-01T18:30:00+00:00"
+  "tarih": "2027-01-01T18:30:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
  },
  {
   "baslik": "Gebze müteahhitlerinden ortak üretim modeli",
   "link": "https://www.ekonomim.com/sehirler/gebze-muteahhitlerinden-ortak-uretim-modeli-haberi-941121",
   "kaynak": "Ekonomim",
-  "tarih": "2027-01-01T18:20:00+00:00"
+  "tarih": "2027-01-01T18:20:00+00:00",
+  "ilgili": false,
+  "kategori": "kurucu",
+  "puan": 2
  },
  {
   "baslik": "ASRİAD Kocaeli yeni yılda etki alanını genişletecek",
   "link": "https://www.ekonomim.com/sehirler/asriad-kocaeli-yeni-yilda-etki-alanini-genisletecek-haberi-941120",
   "kaynak": "Ekonomim",
-  "tarih": "2027-01-01T18:17:00+00:00"
+  "tarih": "2027-01-01T18:17:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
  },
  {
   "baslik": "3 bin 280 TL'lik Gebze-İzmir otoyol faturasına isyan etti... Arslan: Vatandaş kamulaştırmadan gişeye kadar bedel ödüyor",
   "link": "https://www.izgazete.net/3-bin-280-tllik-gebze-izmir-otoyol-faturasina-isyan-etti-arslan-vatandas-kamulastirmadan-giseye-kadar-bedel-oduyor",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T18:17:00+00:00"
+  "tarih": "2027-01-01T18:17:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Manisa’da motosiklet refüje çarptı: 24 yaşındaki genç kurtarılamadı",
   "link": "https://www.izgazete.net/manisada-motosiklet-refuje-carpti-24-yasindaki-genc-kurtarilamadi",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T17:44:00+00:00"
+  "tarih": "2027-01-01T17:44:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Motosiklet kazasında hayatını kaybeden 18 yaşındaki genç toprağa verildi",
   "link": "https://www.izgazete.net/motosiklet-kazasinda-hayatini-kaybeden-18-yasindaki-genc-topraga-verildi",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T17:36:00+00:00"
+  "tarih": "2027-01-01T17:36:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "İzmir'de uyuşturucu operasyonu: 2 kişi gözaltına alındı",
   "link": "https://www.izgazete.net/izmirde-uyusturucu-operasyonu-2-kisi-gozaltina-alindi",
   "kaynak": "İz Gazete",
-  "tarih": "2027-01-01T17:33:00+00:00"
+  "tarih": "2027-01-01T17:33:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
  },
  {
   "baslik": "Jeotermal enerji 2027'de elektrik şebekesini değiştirmeye hazırlanıyor",
@@ -6240,258 +6441,6 @@
   "tarih": "2026-12-26T07:01:46+00:00",
   "ilgili": false,
   "kategori": "yatirim",
-  "puan": 1
- },
- {
-  "baslik": "Bira devinin kapasite artışı bakanlık masasında",
-  "link": "https://www.egedesonsoz.com/bira-devinin-kapasite-artisi-bakanlik-masasinda",
-  "kaynak": "Ege'de Sonsöz",
-  "tarih": "2026-12-26T06:38:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "İzmir’de dev ulaşım hamlesi! Yeni tünel, köprü ve kavşaklar geliyor: Buca’dan Karşıyaka’ya büyük dönüşüm",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/izmirde-dev-ulasim-hamlesi-yeni-tunel-kopru-ve-kavsaklar-geliyor-bucadan-karsiyakaya-buyuk-donusum",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T06:32:51+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 2
- },
- {
-  "baslik": "İZMİR'DE ULAŞIM DEĞİŞTİ: İzmir’de dijital kart dönemi! Kullanım rekor seviyeye ulaştı",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/izmirde-ulasim-degisti-izmirde-dijital-kart-donemi-kullanim-rekor-seviyeye-ulasti",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T06:17:09+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 2
- },
- {
-  "baslik": "İZMİR'DE KUVVETLİ SAĞANAK ALARMI 26 ARALIK | İZMİR HAVA DURUMU",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/izmirde-kuvvetli-saganak-alarmi-26-aralik-izmir-hava-durumu",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T05:34:30+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Borsa, altın ve döviz haftayı yükselişle kapattı",
-  "link": "https://www.egedesonsoz.com/altin-haftayi-artida-kapatti",
-  "kaynak": "Ege'de Sonsöz",
-  "tarih": "2026-12-26T05:25:00+00:00",
-  "ilgili": false,
-  "kategori": "yatirim",
-  "puan": 1
- },
- {
-  "baslik": "Bu fotoğraftan bir hafta sonra: İzmir'e özel kentsel dönüşüm desteği yayımlandı, hibe ve kredi şartları belli oldu",
-  "link": "https://www.dunya.com/sektorler/emlak/bu-fotograftan-bir-hafta-sonra-izmire-ozel-kentsel-donusum-destegi-yayimlandi-hibe-ve-kredi-sartlari-belli-oldu-haberi-852257",
-  "kaynak": "Dünya",
-  "tarih": "2026-12-26T05:21:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 4
- },
- {
-  "baslik": "Çin'de yapay zeka ile ilgili dikkat çeken hazırlık",
-  "link": "https://www.bloomberght.com/cin-de-yapay-zeka-ile-ilgili-dikkat-ceken-hazirlik-3798980",
-  "kaynak": "Bloomberg HT",
-  "tarih": "2026-12-26T05:20:55+00:00",
-  "ilgili": false,
-  "kategori": "yapay-zeka",
-  "puan": 2
- },
- {
-  "baslik": "2026’nın Altın Kalite Ödülü ÜLKEA’nın oldu",
-  "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/26/2026nin-altin-kalite-odulu-ulkeanin-oldu",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": true,
-  "kategori": "kurucu",
-  "puan": 2
- },
- {
-  "baslik": "EBSO Vakfı Kadınlar Birliği’nde yeni dönem: Hedef bin bursiyer",
-  "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/26/ebso-vakfi-burs-destegini-bine-cikaracak",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "Elektrik şebekesi yatırımlarına kamulaştırma desteği",
-  "link": "https://www.yeniasir.com.tr/ekonomi/2026/12/26/elektrik-sebekesi-yatirimlarina-kamulastirma-destegi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "yatirim",
-  "puan": 2
- },
- {
-  "baslik": "İzmir Türkiye’nin silikon vadisi olacak!",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/izmir-turkiyenin-silikon-vadisi-olacak",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 4
- },
- {
-  "baslik": "Ege’nin incisi dünya pazarında büyüyor",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/egenin-incisi-dunya-pazarinda-buyuyor",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 4
- },
- {
-  "baslik": "İzmirim Kart başvurusu nerede yapılır? Nasıl yapılır?",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/izmirim-kart-basvurusu-nerede-yapilir-nasil-yapilir",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 2
- },
- {
-  "baslik": "Menemen’e iki yeni İZBAN istasyonu geliyor",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/menemene-iki-yeni-izban-istasyonu-geliyor",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "Bakanlardan İzmir çıkarması! 155 eğitim kurumu bugün açılıyor...",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/bakanlardan-izmir-cikarmasi-155-egitim-kurumu-bugun-aciliyor",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Başkan Erdoğan Konak'ta İzmirlilerle buluşacak: Müjdelerle dolu tarihi buluşmaya saatler kaldı...",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/baskan-erdogan-konakta-izmirlilerle-bulusacak-mujdelerle-dolu-tarihi-bulusmaya-saatler-kaldi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "Cemil Tugay: ’Başkan sensin ama burayı tek yönetemezsin’ diye baskı yaptılar",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/cemil-tugay-baskan-sensin-ama-burayi-tek-yonetemezsin-diye-baski-yaptilar",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Ege’de dev operasyon: Adaletten kaçamadılar",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/egede-dev-operasyon-adaletten-kacamadilar",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Uyuyan eşini öldüren sahsa ağırlaştırılmış müebbet",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/uyuyan-esini-olduren-sahsa-agirlastirilmis-muebbet",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Mahalleyi tehdit eden kayalara AFAD müdahalesi",
-  "link": "https://www.yeniasir.com.tr/ege/manisa/2026/12/26/mahalleyi-tehdit-eden-kayalara-afad-mudahalesi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Aydın’da TOKİ heyecanı! 5 bin kişi yeni yuvasını bekliyor...",
-  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/26/aydinda-toki-heyecani-5-bin-kisi-yeni-yuvasini-bekliyor",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Menteşe Arasta Çarşısı’nda esnafın yağmurla mücadelesi",
-  "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/26/mentese-arasta-carsisinda-esnafin-yagmurla-mucadelesi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Kleopatra Koyu’ndaki izinsiz yapılar kaldırıldı",
-  "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/26/kleopatra-koyundaki-izinsiz-yapilar-kaldirildi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Hastaneye sevk sırasında kalbi durarak can verdi",
-  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/26/hastaneye-sevk-sirasinda-kalbi-durarak-can-verdi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Aydın’da yılbaşı öncesi sahte alkol baskını",
-  "link": "https://www.yeniasir.com.tr/ege/aydin/2026/12/26/aydinda-yilbasi-oncesi-sahte-alkol-baskini",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Otomobil şarampole uçtu sürücüyü itfaiye kurtardı",
-  "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/26/otomobil-sarampole-uctu-surucuyu-itfaiye-kurtardi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Bodrum’da alkollü ve ehliyetsiz sürücü dehşeti",
-  "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/26/bodrumda-alkollu-ve-ehliyetsiz-surucu-dehseti",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Uyuşturucu madde satıcılarına ekipler fırsat vermedi",
-  "link": "https://www.yeniasir.com.tr/ege/mugla/2026/12/26/uyusturucu-madde-saticilarina-ekipler-firsat-vermedi",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T03:50:22+00:00",
-  "ilgili": false,
-  "kategori": "ege",
   "puan": 1
  }
 ]

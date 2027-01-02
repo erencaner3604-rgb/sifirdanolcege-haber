@@ -2529,21 +2529,6 @@
   "sayfa": "volt-teknoloji-kaan-savas-ucagi-icin-kritik-sistemler-uretiy-192617"
  },
  {
-  "id": "egedesonsoz.com/bira-devinin-kapasite-artisi-bakanlik-masasinda",
-  "kategori": "ege",
-  "puan": 3,
-  "tarih": "2026-12-26T06:38:00+00:00",
-  "kaynaklar": [
-   {
-    "kaynak": "Ege'de Sonsöz",
-    "baslik": "Bira devinin kapasite artışı bakanlık masasında",
-    "link": "https://www.egedesonsoz.com/bira-devinin-kapasite-artisi-bakanlik-masasinda",
-    "tarih": "2026-12-26T06:38:00+00:00"
-   }
-  ],
-  "deneme": 3
- },
- {
   "id": "yeniasir.com.tr/izmir/2026/12/25/izmirde-kentsel-donusum-mujdesi-resmi-gazetede-yayimlandi",
   "kategori": "ege",
   "puan": 4,
@@ -5198,7 +5183,7 @@
     "tarih": "2027-01-01T03:50:22+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "yeniasir.com.tr/izmir/2027/01/01/izmir-gemileri-dunya-sularinda",
@@ -5346,7 +5331,7 @@
     "tarih": "2027-01-01T10:49:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "yeniasir.com.tr/izmir/2027/01/01/eshottan-izmire-dev-yatirim-hem-ulasim-hem-tasarruf-mujdesi",
@@ -5418,7 +5403,7 @@
     "tarih": "2027-01-01T09:50:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "ekonomim.com/sehirler/izmir-turizminin-buyumesinin-yolu-nitelikli-turist-ve-dogrudan-ucuslardan-geciyor-haberi-941054",
@@ -5452,7 +5437,7 @@
     "tarih": "2027-01-01T08:51:00+00:00"
    }
   ],
-  "deneme": 1
+  "deneme": 2
  },
  {
   "id": "egedesonsoz.com/izmirde-otoyol-ucretleri-artti",
@@ -5472,5 +5457,39 @@
   "ozet": "Karayolları Genel Müdürlüğü tarafından yayımlanan tarifeye göre köprü ve otoyol geçiş ücretlerine yılın ilk gününde zam yapıldı. Yapılan hesaplamalara göre köprülerde ortalama yüzde 15,6, otoyollarda ise yüzde 19 oranında artış gerçekleşti. İstanbul'daki köprülerin otomobil geçiş maliyeti artarken, İzmir, Ankara ve Adana gibi farklı güzergahlardaki otoyol ücretleri de yeniden belirlendi.",
   "anlam": "Şehirler arası yük taşıyor ya da sık seyahat ediyorsan, artan yol masraflarını bugünden bütçene yansıtmalısın.",
   "sayfa": "karayollari-genel-mudurlugu-kopru-ve-otoyol-gecis-tarifeleri-824e9d"
+ },
+ {
+  "id": "egedesonsoz.com/izmirin-senet-raporu-9-milyarlik-protesto",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-02T05:51:00+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Ege'de Sonsöz",
+    "baslik": "İzmir'in senet raporu: 9 milyarlık protesto!",
+    "link": "https://www.egedesonsoz.com/izmirin-senet-raporu-9-milyarlik-protesto",
+    "tarih": "2027-01-02T05:51:00+00:00"
+   }
+  ],
+  "deneme": 1
+ },
+ {
+  "id": "yeniasir.com.tr/ege/aydin/2027/01/02/aydinin-enginar-sultani",
+  "kategori": "ege",
+  "puan": 3,
+  "tarih": "2027-01-02T03:50:22+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Yeni Asır",
+    "baslik": "Aydın’ın enginar sultanı",
+    "link": "https://www.yeniasir.com.tr/ege/aydin/2027/01/02/aydinin-enginar-sultani",
+    "tarih": "2027-01-02T03:50:22+00:00"
+   }
+  ],
+  "baslik": "Aydınlı üretici Dilayda Bilge enginarı internetten Türkiye'ye ulaştırıyor",
+  "kisa": "Efeler'de kurulan Gurme Enginar işletmesi yerel sakız enginarını e-ticaretle pazarlayarak büyümeyi sürdürüyor.",
+  "ozet": "Aydın'ın Efeler ilçesine bağlı Gölhisar Mahallesi'nde yaşayan Dilayda Bilge, kurduğu Gurme Enginar işletmesiyle altı yıldır yerel sakız enginarını tüm ülkeye satıyor. Salgın döneminde sosyal medya ve e-ticaret kanallarını kullanarak işini kuran Bilge, Aydın enginarının aldığı coğrafi işaret tescilinin önemine değindi. Genç girişimci, kriz dönemlerinin sunduğu fırsatları değerlendirerek dünya çapında bir marka olmayı hedeflediğini belirtti.",
+  "anlam": "Tarladaki ürününü sadece aracıya vermek yerine internetten doğrudan tüketiciye satmayı deneyebilirsin.",
+  "sayfa": "aydinli-uretici-dilayda-bilge-enginari-internetten-turkiye-y-1304e4"
  }
 ]
