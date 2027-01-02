@@ -1,5 +1,149 @@
 [
  {
+  "baslik": "Muğla'da karnından 50 taş çıkarılan hasta sağlığına kavuştu",
+  "link": "https://www.izgazete.net/muglada-karnindan-50-tas-cikarilan-hasta-sagligina-kavustu",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T19:35:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Çocuklara ekransız kodlama öğreten mıknatıslı eğitim seti girişim: CodeeBot",
+  "link": "https://egirisim.com/2027/01/02/cocuklara-ekransiz-kodlama-ogreten-miknatisli-egitim-seti-girisim-codeebot/",
+  "kaynak": "Egirişim",
+  "tarih": "2027-01-02T19:29:25+00:00",
+  "ilgili": true,
+  "kategori": "kurucu",
+  "puan": 3
+ },
+ {
+  "baslik": "Kazım: Yarım Kalan film ekibi İzmir'de seyirciyle buluştu",
+  "link": "https://www.izgazete.net/kazim-yarim-kalan-film-ekibi-izmirde-seyirciyle-bulustu-ozcan-alper-en-buyuk-destekcimiz-ailesiydi",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T18:49:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "YENİ Parti paylaştı... Fon vurgununda 23 tahliye!",
+  "link": "https://www.egedesonsoz.com/yeni-parti-paylasti-fon-vurgununda-23-tahliye",
+  "kaynak": "Ege'de Sonsöz",
+  "tarih": "2027-01-02T18:40:00+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir Otoyolu'nda operasyon: 80 bin 200 hapla yakalandılar",
+  "link": "https://www.izgazete.net/izmir-otoyolunda-operasyon-80-bin-200-hapla-yakalandilar",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T17:47:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "İzmir'deki ABD Konsolosluk Ajansında personel sayısı azaltıldı, randevular ertelendi",
+  "link": "https://www.izgazete.net/izmirdeki-abd-konsolosluk-ajansinda-personel-sayisi-azaltildi-randevular-ertelendi",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T17:21:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Cumhurbaşkanı Erdoğan, Trump'la telefonda görüştü",
+  "link": "https://www.bloomberght.com/cumhurbaskani-erdogan-abd-baskani-trump-la-telefonda-gorustu-3799452",
+  "kaynak": "Bloomberg HT",
+  "tarih": "2027-01-02T17:19:02+00:00",
+  "ilgili": false,
+  "kategori": "yatirim",
+  "puan": 1
+ },
+ {
+  "baslik": "Domates yüklü tır iki otomobilin üzerine devrildi: 4 kişi yaralandı",
+  "link": "https://www.izgazete.net/domates-yuklu-tir-iki-otomobilin-uzerine-devrildi-4-kisi-yaralandi",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T17:14:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Marmaris’te sağanak etkisiyle yola kayalar düştü",
+  "link": "https://www.izgazete.net/marmariste-saganak-etkisiyle-yola-kayalar-dustu",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T16:59:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Manisa’da iki otomobil çarpıştı: 4 kişi yaralandı",
+  "link": "https://www.izgazete.net/manisada-iki-otomobil-carpisti-4-kisi-yaralandi",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T16:56:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Bodrum'da trafik kazasında hayatını kaybeden 18 yaşındaki Şevket Alpu toprağa verildi",
+  "link": "https://www.izgazete.net/bodrumda-trafik-kazasinda-hayatini-kaybeden-18-yasindaki-sevket-alpu-topraga-verildi",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T16:38:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "SON DAKİKA: İzmirli genç öğretmenden acı haber! Anıl şirin hayatını kaybetti",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/son-dakika-izmirli-genc-ogretmenden-aci-haber-anil-sirin-hayatini-kaybetti",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T16:36:17+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Jandarma yapay zekayla ses taklidi yoluyla dolandırıcılığa karşı uyarı yaptı",
+  "link": "https://www.izgazete.net/jandarma-yapay-zekayla-ses-taklidi-yoluyla-dolandiriciliga-karsi-uyari-yapti",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T15:39:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
+  "baslik": "\"İzmir spor şehri\"",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/izmir-spor-sehri",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T15:22:12+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 1
+ },
+ {
+  "baslik": "Manisa'da otopark hizmetlerinde dijital dönüşüm hamlesi",
+  "link": "https://www.izgazete.net/manisada-otopark-hizmetlerinde-dijital-donusum-hamlesi",
+  "kaynak": "İz Gazete",
+  "tarih": "2027-01-02T15:22:00+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
+ },
+ {
+  "baslik": "Uzayda dev yapay zeka ağı kuruluyor: 88 bin uyduya onay",
+  "link": "https://www.donanimhaber.com/uzayda-dev-yapay-zeka-agi-kuruluyor-88-bin-uyduya-onay--214950",
+  "kaynak": "Donanım Haber",
+  "tarih": "2027-01-02T15:00:00+00:00",
+  "ilgili": false,
+  "kategori": "yapay-zeka",
+  "puan": 2
+ },
+ {
   "baslik": "İZSU İNDİRİMLİ SU TARİFESİ 2027 |İzmir'de indirimli su tarifesi başladı! İşte yeni tarife...",
   "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/izsu-indirimli-su-tarifesi-2027-izmirde-indirimli-su-tarifesi-basladi-iste-yeni-tarife",
   "kaynak": "Yeni Asır",
@@ -7,6 +151,15 @@
   "ilgili": false,
   "kategori": "ege",
   "puan": 1
+ },
+ {
+  "baslik": "İZSU İNDİRİMLİ SU TARİFESİ 2027 |İzmir'de indirimli su tarifesi başladı! İşte yeni rakamlar...",
+  "link": "https://www.yeniasir.com.tr/izmir/2027/01/02/izsu-indirimli-su-tarifesi-2027-izmirde-indirimli-su-tarifesi-basladi-iste-yeni-rakamlar",
+  "kaynak": "Yeni Asır",
+  "tarih": "2027-01-02T14:22:59+00:00",
+  "ilgili": false,
+  "kategori": "ege",
+  "puan": 2
  },
  {
   "baslik": "Küresel hisse senetlerinde yapay zekâ damgası",
@@ -6126,141 +6279,6 @@
   "tarih": "2026-12-26T20:18:00+00:00",
   "ilgili": false,
   "kategori": "yatirim",
-  "puan": 1
- },
- {
-  "baslik": "İzmir Selçuk'ta kayıp alarmı: Motosikleti bulundu, kendisinden haber yok",
-  "link": "https://www.izgazete.net/izmir-selcukta-kayip-alarmi-motosikleti-bulundu-kendisinden-haber-yok",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-26T19:24:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Göztepe ISONEM'de yeni dönem: Başantrenörlük koltuğuna deneyimli isim Ahmet Kandemir oturdu",
-  "link": "https://www.izgazete.net/goztepe-isonemde-yeni-donem-basantrenorluk-koltuguna-deneyimli-isim-ahmet-kandemir-oturdu",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-26T18:42:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Cemil Tugay'dan Özgür Özel'e: 'Rekor kıracağız’ diyolar, alabiliyorsanız alın göreyim",
-  "link": "https://www.izgazete.net/cemil-tugaydan-ozgur-ozele-rekor-kiracagiz-diyolar-alabiliyorsaniz-alin-goreyim",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-26T18:05:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "İzmir Büyükşehir Belediye Başkanı Cemil Tugay: İzmir kalkınma hamlesini büyütecek",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/izmir-buyuksehir-belediye-baskani-cemil-tugay-izmir-kalkinma-hamlesini-buyutecek",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T17:50:40+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "Muğla'da emeklilerden eylem çağrısı: İktidarın 25'inci bütçesinde yine halk yok",
-  "link": "https://www.izgazete.net/muglada-emeklilerden-eylem-cagrisi-iktidarin-25inci-butcesinde-yine-halk-yok",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-26T17:04:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Nobel ödüllü bilim insanı Geoffrey Hinton: Yapay zekayı anlamak giderek zorlaştı",
-  "link": "https://www.izgazete.net/nobel-odullu-bilim-insani-geoffrey-hinton-yapay-zekayi-anlamak-giderek-zorlasti",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-26T16:51:00+00:00",
-  "ilgili": false,
-  "kategori": "yapay-zeka",
-  "puan": 2
- },
- {
-  "baslik": "2008 krizini bilen yatırımcıdan Netflix'e uyarı: Büyük ve aptalca bir anlaşma...",
-  "link": "https://www.dunya.com/sektorler/bilim-ve-teknoloji/2008-krizini-bilen-yatirimcidan-netflixe-uyari-buyuk-ve-aptalca-bir-anlasma-haberi-852297",
-  "kaynak": "Dünya",
-  "tarih": "2026-12-26T16:12:00+00:00",
-  "ilgili": false,
-  "kategori": "yatirim",
-  "puan": 1
- },
- {
-  "baslik": "Erdoğan, İzmirli taksicilerle buluştu: Taleplerini tek tek not aldırdı",
-  "link": "https://www.egedesonsoz.com/erdogan-izmirli-taksicilerle-bulustu-taleplerini-tek-tek-not-aldirdi",
-  "kaynak": "Ege'de Sonsöz",
-  "tarih": "2026-12-26T15:51:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Özgür Özel: Erdoğan İzmir'de büyük bir hezimet yaşadı",
-  "link": "https://www.izgazete.net/ozgur-ozel-erdogan-izmirde-buyuk-bir-hezimet-yasadi",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-26T15:26:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Özgener’den Erdoğan’a ‘Menemen’ için talep: Biz hazırız efendim!",
-  "link": "https://www.egedesonsoz.com/ozgenerden-erdogana-menemen-icin-talep-biz-haziriz-efendim",
-  "kaynak": "Ege'de Sonsöz",
-  "tarih": "2026-12-26T15:24:00+00:00",
-  "ilgili": true,
-  "kategori": "ege",
-  "puan": 3
- },
- {
-  "baslik": "İzmir'de Erdoğan'ı karanfille karşıladılar! Yol boyunca sevgi gösterileri...",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/izmirde-erdogana-karanfilli-karsiladilar-yol-boyunca-sevgi-gosterileri",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T15:00:25+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 1
- },
- {
-  "baslik": "Samsung Galaxy Store'a yapay zeka destekli uygulama özeti geliyor",
-  "link": "https://www.donanimhaber.com/samsung-galaxy-store-a-yapay-zeka-destekli-uygulama-ozeti-geliyor--214694",
-  "kaynak": "Donanım Haber",
-  "tarih": "2026-12-26T15:00:00+00:00",
-  "ilgili": false,
-  "kategori": "yapay-zeka",
-  "puan": 2
- },
- {
-  "baslik": "Cumhurbaşkanı Erdoğan'dan 2027 mesajı: Rüzgar yatırım ve ihracat yapanın arkasından esecek",
-  "link": "https://www.dunya.com/gundem/cumhurbaskani-erdogandan-2027-mesaji-ruzgar-yatirim-ve-ihracat-yapanin-arkasindan-esecek-haberi-852295",
-  "kaynak": "Dünya",
-  "tarih": "2026-12-26T14:57:00+00:00",
-  "ilgili": false,
-  "kategori": "yatirim",
-  "puan": 1
- },
- {
-  "baslik": "Başkan Erdoğan: İzmir'in daha iyi yerlere geleceğine inanıyoruz",
-  "link": "https://www.yeniasir.com.tr/izmir/2026/12/26/baskan-erdogan-izmir-is-dunyasi-toplantisinda-konusuyor",
-  "kaynak": "Yeni Asır",
-  "tarih": "2026-12-26T14:52:30+00:00",
-  "ilgili": false,
-  "kategori": "ege",
-  "puan": 2
- },
- {
-  "baslik": "MİT'ten yasa dışı ödeme sistemlerinde Ege'ye uzanan operasyon: 18 site devre dışı bırakıldı, 1 kişi tutuklandı",
-  "link": "https://www.izgazete.net/mitten-yasa-disi-odeme-sistemlerinde-egeye-uzanan-operasyon-18-site-devre-disi-birakildi-1-kisi-tutuklandi",
-  "kaynak": "İz Gazete",
-  "tarih": "2026-12-26T14:41:00+00:00",
-  "ilgili": false,
-  "kategori": "ege",
   "puan": 1
  }
 ]

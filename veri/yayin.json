@@ -5456,7 +5456,7 @@
     "tarih": "2027-01-02T05:51:00+00:00"
    }
   ],
-  "deneme": 2
+  "deneme": 3
  },
  {
   "id": "yeniasir.com.tr/ege/aydin/2027/01/02/aydinin-enginar-sultani",
@@ -5514,5 +5514,24 @@
   "ozet": "Temmuz-Kasım 2026 döneminde yapay zekâ kaynaklı siber saldırılar 91 kat yükseldi. Hedefe sızma süresi 2025'te ortalama 29 dakikaya gerileyerek bir önceki yıla göre yüzde 65 kısaldı. Güvenlik uzmanı Ed Skoudis, firmaların kapasitelerini aştığını, uzmanların haftada 80 saate kadar mesai yaptığını ve bazı şirketlerin yeni müşteri alamadığını aktardı.",
   "anlam": "Şirket bilgisayarlarındaki şifreleri hemen bugün karmaşıklaştır ve iki adımlı doğrulamayı aç, saldırganlar artık çok daha hızlı.",
   "sayfa": "yapay-zeka-tabanli-siber-saldirilar-nedeniyle-guvenlik-sirke-fb989e"
+ },
+ {
+  "id": "egirisim.com/2027/01/02/cocuklara-ekransiz-kodlama-ogreten-miknatisli-egitim-seti-girisim-codeebot",
+  "kategori": "kurucu",
+  "puan": 3,
+  "tarih": "2027-01-02T19:29:25+00:00",
+  "kaynaklar": [
+   {
+    "kaynak": "Egirişim",
+    "baslik": "Çocuklara ekransız kodlama öğreten mıknatıslı eğitim seti girişim: CodeeBot",
+    "link": "https://egirisim.com/2027/01/02/cocuklara-ekransiz-kodlama-ogreten-miknatisli-egitim-seti-girisim-codeebot/",
+    "tarih": "2027-01-02T19:29:25+00:00"
+   }
+  ],
+  "baslik": "CodeeBot ekransız kodlama setini CES 2027 fuarında tanıtacak",
+  "kisa": "Mıknatıslı bloklarla çalışan ve kitlesel fonlamada 150 bin doları aşan eğitim seti Ocak ayında ziyaretçilerle buluşacak.",
+  "ozet": "CodeeBot, çocukların ekran kullanmadan programlama yapmasını sağlayan mıknatıslı eğitim setini CES 2027'de basına ve ziyaretçilere sunuyor. Parçaları bir araya getirerek motor ve sensör çalıştıran sistemde, ChatGPT tabanlı sesli rehber çocuklara yol gösteriyor. Daha önce Kickstarter üzerinden 150 bin doların üzerinde kaynak toplayan girişim, ürününü Venetian Expo alanında deneyime açacak.",
+  "anlam": "Çocuklara yönelik bir ürün geliştiriyorsan ailelerin ekran kaygısını çözen fiziksel tasarımlara kafa yorabilirsin.",
+  "sayfa": "codeebot-ekransiz-kodlama-setini-ces-2027-fuarinda-tanitacak-eb53c7"
  }
 ]
